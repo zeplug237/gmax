@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b35">
+  <title>Product specifications | GMAX Center CMR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="product-3d-viewer.js" defer></script>
+  <script src="product-specifications.js" defer></script>
+</head>
+<body>
+  <main class="macbook-spec-page product-spec-page">
+    <a id="product-detail-back" class="macbook-spec-back" href="index.html">Back to catalog</a>
+    <p id="product-detail-error" class="macbook-spec-error" role="alert" hidden></p>
+    <article id="product-detail-content" class="macbook-spec-content product-spec-content" hidden>
+      <div>
+        <p id="product-detail-eyebrow" class="eyebrow"></p>
+        <h1 id="product-detail-title"></h1>
+        <p id="product-detail-summary" class="macbook-spec-summary"></p>
+        <a id="product-detail-order" class="phone-order-button">ORDER NOW <span>↗</span></a>
+      </div>
+      <figure class="macbook-spec-photo product-spec-photo-pair">
+        <div class="product-spec-image">
+          <span>Original</span>
+          <img id="product-detail-image" alt="">
+        </div>
+        <div class="product-spec-image product-spec-image-3d">
+          <div class="product-3d-toolbar">
+            <span>Interactive 3D-style view</span>
+            <button class="product-3d-reset" type="button">Center</button>
+          </div>
+          <div class="product-3d-stage" tabindex="0" role="group">
+            <img id="product-detail-image-3d" alt="" draggable="false">
+          </div>
+          <p class="product-3d-hint">Drag or swipe to rotate. This photo cannot show unseen sides.</p>
+        </div>
+      </figure>
+      <section class="macbook-spec-list">
+        <h2>Full specifications</h2>
+        <ul id="product-detail-specs"></ul>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
