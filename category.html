@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b35">
+  <meta name="color-scheme" content="only light">
+  <meta name="supported-color-schemes" content="only light">
+  <meta name="darkreader-lock">
+  <meta name="description" content="Browse selected GMAX Center CMR products and specifications.">
+  <title>Catalog | GMAX Center CMR</title>
+  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="tablets.css?v=2">
+  <script src="script.js" defer></script>
+  <script src="category.js" defer></script>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Local help with tech, connectivity and home essentials.</span>
+      <a href="https://wa.me/23780320923" target="_blank" rel="noopener">Talk to a technician</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="GMAX Center CMR home">
+        <img class="brand-logo" src="assets/gmax-logo.svg" alt="GMAX Center CMR">
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation">
+        <span></span>
+        <span></span>
+      </button>
+      <nav id="main-nav" class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="networking.html">Networking</a>
+        <a href="phones.html">Phones</a>
+        <a href="tablets.html">iPads & Tablets</a>
+        <a href="computers.html">Computers</a>
+        <a href="smart-tvs.html">Smart TVs</a>
+        <a href="household-appliances.html">Home & Living</a>
+        <a href="accessories.html">Accessories</a>
+        <a class="nav-contact" href="contact.html">Contact us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="home-catalog-section category-page-section">
+      <div class="container">
+        <div class="category-page-topbar">
+          <a class="button button-dark category-return-btn" href="index.html">Return to main page</a>
+          <a class="text-link category-full-link" id="category-full-link" href="index.html">View full section</a>
+        </div>
+
+        <div class="home-catalog-heading">
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-dot"></span>
+              <span id="category-eyebrow">GMAX CATALOG</span>
+            </div>
+            <h1 class="category-page-title" id="category-title">Browse products</h1>
+          </div>
+          <p id="category-subtitle">Select any product photo or button to view full specifications and place an order.</p>
+        </div>
+
+        <div class="appliance-controls">
+          <label class="appliance-search">
+            <span aria-hidden="true">⌕</span>
+            <input id="category-local-search" type="search" placeholder="Search within this selection…" aria-label="Search within this selection">
+          </label>
+          <div id="category-subfilters" class="appliance-filter-row" role="group" aria-label="Filter selection" hidden></div>
+        </div>
+
+        <div class="appliance-result-count" id="category-count" aria-live="polite"></div>
+        <div id="category-grid"></div>
+        <p class="appliance-empty" id="category-empty" hidden>No products match that search. Try clearing the search box or choosing another filter.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="index.html">
+          <img class="brand-logo" src="assets/gmax-logo-light.svg" alt="GMAX Center CMR">
+        </a>
+        <p>Devices, connectivity and home essentials for home and business.</p>
+        <a class="footer-wa" href="https://wa.me/23780320923" target="_blank" rel="noopener">WhatsApp us</a>
+      </div>
+      <div class="footer-links">
+        <div>
+          <span class="footer-heading">EXPLORE</span>
+          <a href="networking.html">Networking & Starlink</a>
+          <a href="phones.html">Phones</a>
+          <a href="tablets.html">iPads & Tablets</a>
+          <a href="computers.html">Computers</a>
+          <a href="smart-tvs.html">Smart TVs</a>
+          <a href="household-appliances.html">Home & Living</a>
+        </div>
+        <div>
+          <span class="footer-heading">SAY HELLO</span>
+          <a href="contact.html">Contact us</a>
+          <a href="https://wa.me/23780320923" target="_blank" rel="noopener">+237 80320923</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span data-year>2026</span> GMAX Center CMR</span>
+      <span>Practical support for home and business <b>✳</b></span>
+      <a href="#top" class="back-top">Back to top</a>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/23780320923?text=Hello%20GMAX%20Center%20CMR%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener" aria-label="Chat with GMAX Center CMR on WhatsApp">
+    <svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M20.5 11.7a8.8 8.8 0 0 1-13 7.7L3 20.5l1.2-4.4a8.8 8.8 0 1 1 16.3-4.4Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+      <path d="M8 6.8c-.4-.2-.8 0-1 .4-.4.7-.6 1.4-.4 2.2.5 2.6 3.5 5.7 6.1 6.5.9.3 1.8.2 2.5-.4.5-.4.7-.9.4-1.2l-1.8-1c-.3-.2-.5-.1-.8.2l-.7.8c-1.3-.5-2.5-1.7-3-2.9l.7-.7c.2-.2.3-.5.1-.8l-1-1.8c-.2-.4-.5-.8-1.1-1.3Z" fill="currentColor"/>
+    </svg>
+    <span class="sr-only">WhatsApp</span>
+    <span>Chat with us</span>
+  </a>
+</body>
+</html>

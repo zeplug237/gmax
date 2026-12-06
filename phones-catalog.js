@@ -87,6 +87,18 @@
     document.querySelectorAll('.brand-filter').forEach(item => { const active = item === button; item.classList.toggle('active', active); item.setAttribute('aria-pressed', String(active)); });
     render();
   }));
+  const urlParams = typeof URLSearchParams === 'function' && typeof location !== 'undefined' ? new URLSearchParams(location.search) : null;
+  const initialQuery = urlParams ? (urlParams.get('q') || '').trim() : '';
+  const initialBrand = urlParams ? (urlParams.get('brand') || '').trim() : '';
+  if (initialQuery) search.value = initialQuery;
+  if (initialBrand) {
+    const buttons = document.querySelectorAll('.brand-filter');
+    const matched = Array.from(buttons).find(button => button.dataset.brand.toLowerCase() === initialBrand.toLowerCase());
+    if (matched) {
+      selectedBrand = matched.dataset.brand;
+      buttons.forEach(item => { const active = item === matched; item.classList.toggle('active', active); item.setAttribute('aria-pressed', String(active)); });
+    }
+  }
   search.addEventListener('input', render);
   render();
 })();

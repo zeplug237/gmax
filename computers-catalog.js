@@ -674,23 +674,6 @@
     return `order.html?kind=macbook&brand=Apple&category=${encodeURIComponent(mac.line)}&model=${encodeURIComponent(mac.model)}&size=${encodeURIComponent(mac.screenExact)}&options=${encodeURIComponent(defaultConfigs)}`;
   };
 
-  const searchInput = document.getElementById('computer-search');
-  const lineFilters = document.getElementById('computer-line-filters');
-  const chipFilters = document.getElementById('computer-chip-filters');
-  const sizeFilters = document.getElementById('computer-size-filters');
-  const countEl = document.getElementById('computer-count');
-  const gridEl = document.getElementById('computer-grid');
-
-  if (!gridEl) return;
-
-  const lines = ['All MacBooks', 'MacBook Neo', 'MacBook Air', 'MacBook Pro'];
-  const chips = ['All chips', 'Apple A18 Pro', 'Apple Silicon', 'Intel Core'];
-  const sizes = ['All sizes', '13" - 13.6"', '14.2"', '15" - 15.4"', '16" - 16.2"'];
-
-  let selectedLine = 'All MacBooks';
-  let selectedChip = 'All chips';
-  let selectedSize = 'All sizes';
-
   function safe(str) {
     if (!str) return '';
     return String(str)
@@ -700,7 +683,23 @@
       .replace(/"/g, '&quot;');
   }
 
-  function renderFilterGroup(container, items, datasetKey, selectedVal) {
+  const searchInput = document.getElementById('computer-search');
+  const lineFilters = document.getElementById('computer-line-filters');
+  const chipFilters = document.getElementById('computer-chip-filters');
+  const sizeFilters = document.getElementById('computer-size-filters');
+  const countEl = document.getElementById('computer-count');
+  const gridEl = document.getElementById('computer-grid');
+
+  if (gridEl) {
+    const lines = ['All MacBooks', 'MacBook Neo', 'MacBook Air', 'MacBook Pro'];
+    const chips = ['All chips', 'Apple A18 Pro', 'Apple Silicon', 'Intel Core'];
+    const sizes = ['All sizes', '13" - 13.6"', '14.2"', '15" - 15.4"', '16" - 16.2"'];
+
+    let selectedLine = 'All MacBooks';
+    let selectedChip = 'All chips';
+    let selectedSize = 'All sizes';
+
+    function renderFilterGroup(container, items, datasetKey, selectedVal) {
     if (!container) return;
     container.innerHTML = items.map(item => {
       const isActive = item.toLowerCase() === selectedVal.toLowerCase();
@@ -805,10 +804,15 @@
     });
 
     if (searchInput) {
+      const initialQuery = typeof URLSearchParams === 'function' && typeof location !== 'undefined' ? (new URLSearchParams(location.search).get('q') || '').trim() : '';
+      if (initialQuery && (!location.hash || location.hash === '#macbook-catalog')) {
+        searchInput.value = initialQuery;
+      }
       searchInput.addEventListener('input', render);
     }
 
-    render();
+      render();
+    }
   }
 
   // Each generation is listed as its own model with its own published configuration options.
@@ -831,13 +835,17 @@
     {family:'Surface Laptop',model:'Surface Laptop (7th Edition)',photo:'assets/computers/surface/surface-laptop-7.jpg',summary:'Copilot+ laptop with Snapdragon X processors in two screen sizes.',specs:['Display: 13.8-inch (2304 × 1536) or 15-inch (2496 × 1664), up to 120Hz','Processor: Snapdragon X Plus or X Elite, configuration-dependent','Memory: 16GB or 32GB','Storage: removable SSD options from 256GB to 1TB','Graphics: Qualcomm Adreno GPU']},
     {family:'Surface Book',model:'Surface Book (1st Gen)',photo:'assets/computers/surface/surface-book-3.jpg',summary:'Original 13.5-inch detachable Surface Book with optional discrete graphics base.',specs:['Display: 13.5-inch PixelSense, 3000 × 2000','Processor: 6th Gen Intel Core i5 or i7','Memory: 8GB or 16GB','Storage: SSD options from 128GB to 1TB','Graphics: Intel HD 520; selected base configurations add NVIDIA GeForce GPU']},
     {family:'Surface Book',model:'Surface Book 2',photo:'assets/computers/surface/surface-book-3.jpg',summary:'13.5-inch or 15-inch detachable laptop with optional NVIDIA graphics.',specs:['Display: 13.5-inch (3000 × 2000) or 15-inch (3240 × 2160)','Processor: 7th Gen dual-core or 8th Gen quad-core Intel Core i5/i7, by SKU','Memory: 8GB or 16GB','Storage: SSD options from 256GB to 1TB','Graphics: Intel HD/UHD or NVIDIA GTX 1050/1060, by model']},
+    {family:'Surface Book',model:'Surface Book 2 (13.5", Core i7 8th Gen · 2GB GTX 1050)',photo:'assets/computers/surface/surface-book-3.jpg',summary:'13.5-inch detachable Surface Book 2 powered by an 8th Gen Intel Core i7 processor and dedicated 2GB NVIDIA GeForce GTX 1050 graphics.',specs:['Display: 13.5-inch PixelSense Display, 3000 × 2000 (267 PPI), 3:2 aspect ratio, 1600:1 contrast, 10-point multi-touch G5','Processor: 8th Gen Intel Core i7-8650U quad-core (1.9GHz base, up to 4.2GHz Turbo Boost)','Graphics: NVIDIA GeForce GTX 1050 discrete GPU with 2GB GDDR5 memory (plus Intel UHD Graphics 620 integrated)','Memory: 8GB or 16GB 1866MHz LPDDR3 RAM','Storage: 256GB, 512GB or 1TB PCIe NVMe SSD','Ports: 2 × USB-A 3.1 Gen 1, 1 × USB-C (USB Power Delivery & DisplayPort), 3.5mm headphone jack, 2 × Surface Connect ports, full-size SDXC card reader','Cameras & audio: Windows Hello face authentication, 5.0MP front (1080p), 8.0MP rear autofocus (1080p), dual mics, front-facing stereo speakers with Dolby Audio','Wireless & OS: Wi-Fi 802.11a/b/g/n/ac, Bluetooth 4.1 · Windows 10 Pro (eligible for Windows 11 upgrade)','Battery & dimensions: Up to 17 hours video playback · 312 × 232 × 15–23mm · starting at 1.64kg (3.62 lbs) with base']},
     {family:'Surface Book',model:'Surface Book 3',photo:'assets/computers/surface/surface-book-3.jpg',summary:'13.5-inch or 15-inch detachable with 10th Gen Intel and NVIDIA graphics options.',specs:['Display: 13.5-inch (3000 × 2000) or 15-inch (3240 × 2160)','Processor: 10th Gen Intel Core i5-1035G7 or Core i7-1065G7','Memory: 8GB, 16GB or 32GB','Storage: 256GB, 512GB or 1TB SSD; selected 15-inch up to 2TB','Graphics: Iris Plus; optional GTX 1650/1660 Ti or Quadro RTX 3000, by SKU']},
+    {family:'Surface Book',model:'Surface Book 3 (13.5", Core i7 10th Gen · 4GB GTX 1650)',photo:'assets/computers/surface/surface-book-3.jpg',summary:'13.5-inch detachable Surface Book 3 with 10th Gen Intel Core i7-1065G7 and 4GB NVIDIA GeForce GTX 1650 Max-Q graphics.',specs:['Display: 13.5-inch PixelSense Display, 3000 × 2000 (267 PPI), 3:2 aspect ratio, 1600:1 contrast, 10-point multi-touch G5','Processor: 10th Gen Intel Core i7-1065G7 quad-core (1.3GHz base, up to 3.9GHz Turbo Boost)','Graphics: NVIDIA GeForce GTX 1650 with Max-Q Design, 4GB GDDR5 dedicated memory (plus Intel Iris Plus integrated)','Memory: 16GB or 32GB 3733MHz LPDDR4x RAM','Storage: 256GB, 512GB or 1TB removable PCIe SSD (select commercial editions up to 2TB)','Ports: 2 × USB-A 3.1 Gen 2, 1 × USB-C 3.1 Gen 2 (USB Power Delivery 3.0), 3.5mm headphone jack, 2 × Surface Connect ports, full-size SDXC card reader','Cameras & audio: Windows Hello face authentication, 5.0MP front (1080p), 8.0MP rear autofocus (1080p), dual far-field studio mics, stereo speakers with Dolby Atmos','Wireless & OS: Wi-Fi 6 (802.11ax), Bluetooth 5.0, TPM 2.0 · Windows 10 Pro (upgradeable to Windows 11)','Battery & dimensions: Up to 15.5 hours typical device usage · 312 × 232 × 15–23mm · approx. 1.64kg (3.62 lbs) with base']},
+    {family:'Surface Book',model:'Surface Book 3 (15", Core i7 10th Gen · 6GB GTX 1660 Ti)',photo:'assets/computers/surface/surface-book-3.jpg',summary:'15-inch detachable Surface Book 3 pairing a 10th Gen Intel Core i7-1065G7 with 6GB NVIDIA GeForce GTX 1660 Ti Max-Q graphics.',specs:['Display: 15-inch PixelSense Display, 3240 × 2160 (260 PPI), 3:2 aspect ratio, 1600:1 contrast, 10-point multi-touch G5','Processor: 10th Gen Intel Core i7-1065G7 quad-core (1.3GHz base, up to 3.9GHz Turbo Boost)','Graphics: NVIDIA GeForce GTX 1660 Ti with Max-Q Design, 6GB GDDR6 dedicated memory (plus Intel Iris Plus G7 integrated)','Memory: 16GB or 32GB 3733MHz LPDDR4x RAM','Storage: 256GB, 512GB, 1TB or 2TB removable PCIe SSD','Ports: 2 × USB-A 3.1 Gen 2, 1 × USB-C 3.1 Gen 2 (USB Power Delivery 3.0), 3.5mm headphone jack, 2 × Surface Connect ports, full-size SDXC card reader','Cameras & audio: Windows Hello face authentication, 5.0MP front (1080p), 8.0MP rear autofocus (1080p), dual far-field studio mics, stereo speakers with Dolby Atmos','Wireless & OS: Wi-Fi 6 (802.11ax), Bluetooth 5.0, built-in Xbox Wireless, TPM 2.0 · Windows 10 Pro (upgradeable to Windows 11)','Battery & dimensions: Up to 17.5 hours typical device usage · 343 × 251 × 15–23mm · approx. 1.91kg (4.20 lbs) with base']},
     {family:'Surface Laptop Studio',model:'Surface Laptop Studio (1st Gen)',photo:'assets/computers/surface/surface-laptop-studio-1.jpg',summary:'14.4-inch convertible creative laptop with 11th Gen Intel Core and optional NVIDIA graphics.',specs:['Display: 14.4-inch PixelSense Flow touchscreen, 2400 × 1600, up to 120Hz','Processor options: 11th Gen Intel Core i5-11300H or Core i7-11370H','Graphics: Intel Iris Xe (i5); GeForce RTX 3050 Ti 4GB or RTX A2000 4GB (i7 business models)','Memory: 16GB or 32GB LPDDR4x','Storage: removable SSD options from 256GB to 2TB','Connectivity: Wi-Fi 6, Bluetooth 5.1; 2 × Thunderbolt 4 USB-C, USB-A, headphone jack, Surface Connect','Battery/weight: up to 19 hours (Iris Xe) or 18 hours (NVIDIA); approx. 1.74–1.82kg']},
     {family:'Surface Laptop Studio',model:'Surface Laptop Studio 2',photo:'assets/computers/surface/surface-laptop-studio-2.png',summary:'14.4-inch 120Hz creative laptop with 13th Gen Intel Core and RTX graphics options.',specs:['Display: 14.4-inch HDR PixelSense Flow touchscreen, 2400 × 1600, up to 120Hz','Processor: 13th Gen Intel Core i7-13700H (consumer) or Core i7-13800H (commercial)','Graphics options: Intel Iris Xe; GeForce RTX 4050 6GB; RTX 4060 8GB; RTX 2000 Ada 8GB','Memory: 16GB, 32GB or 64GB LPDDR5x','Storage: removable Gen 4 SSD options, 512GB, 1TB or 2TB','Connectivity: Wi-Fi 6E, Bluetooth 5.3; 2 × USB-C/USB4/Thunderbolt 4, USB-A, microSDXC, headphone jack, Surface Connect','Battery/weight: up to 19 hours (Iris Xe) or up to 18 hours (NVIDIA); approx. 1.89–1.98kg']},
     {family:'Surface Studio',model:'Surface Studio (1st Gen)',photo:'assets/computers/surface/surface-studio-2-plus.jpg',summary:'28-inch adjustable all-in-one touchscreen desktop for creative work.',specs:['Display: 28-inch PixelSense, 4500 × 3000','Processor: 6th Gen Intel Core i5 or i7','Memory: 8GB, 16GB or 32GB','Storage: hybrid drive options vary by configuration','Graphics: NVIDIA GeForce GTX 965M or GTX 980M, by configuration']},
     {family:'Surface Studio',model:'Surface Studio 2',photo:'assets/computers/surface/surface-studio-2-plus.jpg',summary:'28-inch adjustable all-in-one with upgraded display and graphics.',specs:['Display: 28-inch PixelSense, 4500 × 3000, 10-point multitouch','Processor: 7th Gen Intel Core i7-7820HQ','Memory: 16GB or 32GB','Storage: 1TB or 2TB SSD','Graphics: NVIDIA GeForce GTX 1060 6GB or GTX 1070 8GB']},
     {family:'Surface Studio',model:'Surface Studio 2+',photo:'assets/computers/surface/surface-studio-2-plus.jpg',summary:'28-inch all-in-one updated with 11th Gen Intel and RTX graphics.',specs:['Display: 28-inch PixelSense, 4500 × 3000, 10-point multitouch','Processor: 11th Gen Intel Core i7-11370H','Memory: 32GB','Storage: 1TB SSD','Graphics: NVIDIA GeForce RTX 3060 Laptop GPU, 6GB']},
   ];
+  window.GMAX_PRODUCT_DATA.surface = { products: surfaceProducts };
   const surfaceGrid = document.getElementById('surface-grid');
   const surfaceSearch = document.getElementById('surface-search');
   const surfaceFilters = document.getElementById('surface-family-filters');
@@ -897,7 +905,13 @@
       renderSurfaceFilters();
       renderSurface();
     });
-    if (surfaceSearch) surfaceSearch.addEventListener('input', renderSurface);
+    if (surfaceSearch) {
+      const initialQuery = typeof URLSearchParams === 'function' && typeof location !== 'undefined' ? (new URLSearchParams(location.search).get('q') || '').trim() : '';
+      if (initialQuery && location.hash === '#surface-catalog') {
+        surfaceSearch.value = initialQuery;
+      }
+      surfaceSearch.addEventListener('input', renderSurface);
+    }
     renderSurface();
   }
 
@@ -1200,6 +1214,7 @@
   });
 
   const gamingGrid = document.getElementById('gaming-grid');
+  window.GMAX_PRODUCT_DATA.gaming = { products: gamingProducts };
   const gamingSearch = document.getElementById('gaming-search');
   const gamingFilters = document.getElementById('gaming-brand-filters');
   const gamingGpuFilters = document.getElementById('gaming-gpu-filters');
@@ -1280,7 +1295,13 @@
       renderGamingFilters(gamingGpuFilters, gpuNames, selectedGpu, 'gaming-gpu');
       renderGaming();
     });
-    if (gamingSearch) gamingSearch.addEventListener('input', renderGaming);
+    if (gamingSearch) {
+      const initialQuery = typeof URLSearchParams === 'function' && typeof location !== 'undefined' ? (new URLSearchParams(location.search).get('q') || '').trim() : '';
+      if (initialQuery && location.hash === '#gaming-machines') {
+        gamingSearch.value = initialQuery;
+      }
+      gamingSearch.addEventListener('input', renderGaming);
+    }
     renderGaming();
   }
 })();

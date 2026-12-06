@@ -1183,6 +1183,10 @@
     });
 
     if (applianceSearch) {
+      const initialQuery = typeof URLSearchParams === 'function' && typeof location !== 'undefined' ? (new URLSearchParams(location.search).get('q') || '').trim() : '';
+      if (initialQuery && (!location.hash || location.hash === '#home-appliances')) {
+        applianceSearch.value = initialQuery;
+      }
       applianceSearch.addEventListener('input', renderAppliances);
     }
     renderAppliances();
@@ -1266,6 +1270,10 @@
     });
 
     if (livingSearch) {
+      const initialQuery = typeof URLSearchParams === 'function' && typeof location !== 'undefined' ? (new URLSearchParams(location.search).get('q') || '').trim() : '';
+      if (initialQuery && location.hash === '#living-room-catalog') {
+        livingSearch.value = initialQuery;
+      }
       livingSearch.addEventListener('input', renderLiving);
     }
     renderLiving();

@@ -12,6 +12,7 @@
     tv: { scripts: ['smart-tvs-catalog.js'], back: ['smart-tvs.html#smart-tv-catalog', 'Back to Smart TVs'] },
     appliance: { scripts: ['home-living-catalog.js'], back: ['household-appliances.html#home-appliances', 'Back to Appliances'] },
     living: { scripts: ['home-living-catalog.js'], back: ['household-appliances.html#living-room-catalog', 'Back to Home & Living'] },
+    accessories: { scripts: ['accessories-catalog.js'], back: ['accessories.html#accessories-catalog', 'Back to Accessories'] },
     networking: { scripts: ['networking-products.js'], back: ['networking.html#network-products', 'Back to Networking'] }
   };
 
@@ -100,6 +101,17 @@
         photo: product.photo,
         specs: [`Category: ${product.category}`, `Dimensions: ${product.dimensions}`, ...(product.badge ? [`Model note: ${product.badge}`] : []), ...product.specs],
         orderUrl: `order.html?kind=living-room&category=${encodeURIComponent(product.category)}&model=${encodeURIComponent(product.name)}&dimensions=${encodeURIComponent(product.dimensions)}`
+      };
+    }
+
+    if (kindName === 'accessories') {
+      return {
+        title: `${product.brand} ${product.model}`,
+        eyebrow: `${product.brand} · ${product.category}`,
+        summary: product.summary,
+        photo: product.photo,
+        specs: [`Brand: ${product.brand}`, `Category: ${product.category}`, ...(product.badge ? [`Model note: ${product.badge}`] : []), ...product.specs],
+        orderUrl: `order.html?kind=accessories&category=${encodeURIComponent(product.category)}&model=${encodeURIComponent(product.brand + ' ' + product.model)}`
       };
     }
 

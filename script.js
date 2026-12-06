@@ -1,5 +1,169 @@
 const toggle = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.main-nav');
+if (nav) {
+  const navSubmenus = {
+    'networking.html': {
+      title: 'Networking & Starlink',
+      subtitle: 'Choose a networking equipment category or brand to browse.',
+      allLabel: 'View all Networking & Starlink',
+      items: [
+        { label: 'Routers', desc: 'Wi-Fi 5, Wi-Fi 6 & Wi-Fi 7 routers', href: 'category.html?section=networking&category=Router' },
+        { label: 'Switches', desc: 'Unmanaged & PoE Gigabit network switches', href: 'category.html?section=networking&category=Switch' },
+        { label: 'WAVLINK', desc: 'WAVLINK routers, outdoor APs & repeaters', href: 'category.html?section=networking&brand=WAVLINK' },
+        { label: 'Starlink', desc: 'Starlink kits, cables, mounts & power supplies', href: 'category.html?section=networking&brand=Starlink' }
+      ]
+    },
+    'phones.html': {
+      title: 'Phones',
+      subtitle: 'Select a phone brand to view available models and storage options.',
+      allLabel: 'View all Phones',
+      items: [
+        { label: 'Samsung', desc: 'Galaxy S, Z Fold & Z Flip series', href: 'category.html?section=phones&brand=Samsung' },
+        { label: 'iPhone', desc: 'Apple iPhone models & storage tiers', href: 'category.html?section=phones&brand=Apple' },
+        { label: 'Google Pixel', desc: 'Google Pixel Pro, Fold & standard models', href: 'category.html?section=phones&brand=Google' }
+      ]
+    },
+    'tablets.html': {
+      title: 'iPads & Tablets',
+      subtitle: 'Select Samsung tablets or Apple iPads.',
+      allLabel: 'View all iPads & Tablets',
+      items: [
+        { label: 'Samsung', desc: 'Samsung Galaxy Tab S & Galaxy Tab A series', href: 'category.html?section=tablets&brand=Samsung' },
+        { label: 'iPad', desc: 'Apple iPad Air & iPad Pro generations', href: 'category.html?section=tablets&brand=Apple' }
+      ]
+    },
+    'computers.html': {
+      title: 'Computers',
+      subtitle: 'Select a computer collection to explore specifications and models.',
+      allLabel: 'View all Computers',
+      items: [
+        { label: 'MacBooks', desc: 'MacBook Neo, MacBook Air & MacBook Pro', href: 'category.html?section=macbooks' },
+        { label: 'Microsoft Surface', desc: 'Surface Pro, Laptop, Book, Studio & Laptop Studio', href: 'category.html?section=surface' },
+        { label: 'Gaming / High Performance', desc: 'ASUS, Alienware, Acer, Lenovo, HP, MSI & Dell', href: 'category.html?section=gaming' }
+      ]
+    },
+    'smart-tvs.html': {
+      title: 'Smart TVs',
+      subtitle: 'Choose a Smart TV brand from 50" up to 115".',
+      allLabel: 'View all Smart TVs',
+      items: [
+        { label: 'LG', desc: 'LG UHD AI ThinQ, OLED & QNED MiniLED', href: 'category.html?section=tvs&brand=LG' },
+        { label: 'Samsung', desc: 'Crystal UHD, OLED, QLED & Neo QLED', href: 'category.html?section=tvs&brand=Samsung' },
+        { label: 'TCL', desc: 'TCL Google TV & QLED Smart TVs', href: 'category.html?section=tvs&brand=TCL' },
+        { label: 'Hisense', desc: 'VIDAA, Google TV, QLED, ULED & Mini-LED', href: 'category.html?section=tvs&brand=Hisense' }
+      ]
+    },
+    'household-appliances.html': {
+      title: 'Home & Living',
+      subtitle: 'Browse appliances and living essentials for your home.',
+      allLabel: 'View all Home & Living',
+      items: [
+        { label: 'Home Appliances', desc: 'Fridges, microwaves, washers, cookers, fans & ACs', href: 'category.html?section=appliances' }
+      ]
+    },
+    'accessories.html': {
+      title: 'Accessories',
+      subtitle: 'Choose headsets, fast chargers, power banks or portable power stations.',
+      allLabel: 'View all Accessories',
+      items: [
+        { label: 'Headsets', desc: 'Soundcore by Anker, Sony WH-1000XM3 to XM6 & oraimo', href: 'category.html?section=accessories&category=Headsets' },
+        { label: 'Chargers', desc: 'Anker 45W–160W GaN, iPhone (Apple) & Samsung chargers', href: 'category.html?section=accessories&category=Chargers' },
+        { label: 'Power Banks', desc: 'Anker 737, Prime, Zolo, MagGo & oraimo PowerJet', href: 'category.html?section=accessories&category=Power%20Banks' },
+        { label: 'Power Stations', desc: 'HiTHIUM HeroEE, ColaSolar, EcoFlow, Anker SOLIX C1000 & itel Power Tank', href: 'category.html?section=accessories&category=Power%20Stations' }
+      ]
+    }
+  };
+
+  const escapeMenuHtml = value => String(value || '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+
+  const drillPanel = document.createElement('section');
+  drillPanel.id = 'nav-drill-panel';
+  drillPanel.className = 'nav-drill-panel';
+  drillPanel.setAttribute('aria-label', 'Category menu');
+  drillPanel.hidden = true;
+  document.body.append(drillPanel);
+
+  let activeTrigger = null;
+
+  const closeDrillPanel = () => {
+    drillPanel.hidden = true;
+    drillPanel.innerHTML = '';
+    if (document.body && document.body.style) document.body.style.overflow = '';
+    if (activeTrigger) {
+      activeTrigger.setAttribute('aria-expanded', 'false');
+      activeTrigger = null;
+    }
+  };
+
+  const openDrillPanel = (href, config, trigger) => {
+    if (activeTrigger && activeTrigger !== trigger) {
+      activeTrigger.setAttribute('aria-expanded', 'false');
+    }
+    activeTrigger = trigger;
+    trigger.setAttribute('aria-expanded', 'true');
+
+    const backLabel = nav.classList.contains('open') ? 'Return to main menu' : 'Return to main page';
+    const cardsHtml = config.items.map(item => `
+      <a class="nav-drill-card" href="${item.href}">
+        <div>
+          <strong>${escapeMenuHtml(item.label)}</strong>
+          <small>${escapeMenuHtml(item.desc)}</small>
+        </div>
+        <span class="nav-drill-card-tag">Open</span>
+      </a>
+    `).join('');
+
+    drillPanel.innerHTML = `
+      <div class="container">
+        <div class="nav-drill-topbar">
+          <button type="button" class="nav-drill-back" id="nav-drill-back">${backLabel}</button>
+          <a class="nav-drill-all" href="${href}">${escapeMenuHtml(config.allLabel)}</a>
+        </div>
+        <div class="nav-drill-head">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> SUB MENU</div>
+          <h2>${escapeMenuHtml(config.title)}</h2>
+          <p>${escapeMenuHtml(config.subtitle)}</p>
+        </div>
+        <div class="nav-drill-grid">${cardsHtml}</div>
+      </div>
+    `;
+    drillPanel.hidden = false;
+    if (document.body && document.body.style) document.body.style.overflow = 'hidden';
+
+    const backBtn = document.getElementById('nav-drill-back');
+    if (backBtn) {
+      backBtn.addEventListener('click', () => {
+        const returnFocus = activeTrigger;
+        closeDrillPanel();
+        if (returnFocus && returnFocus.focus) returnFocus.focus();
+      });
+    }
+  };
+
+  Array.from(nav.children).forEach(link => {
+    if (link.tagName !== 'A') return;
+    const href = (link.getAttribute('href') || '').split('#')[0].split('?')[0];
+    const config = navSubmenus[href];
+    if (!config) return;
+
+    link.classList.add('nav-dropdown-trigger');
+    link.setAttribute('aria-haspopup', 'true');
+    link.setAttribute('aria-expanded', 'false');
+
+    link.addEventListener('click', event => {
+      event.preventDefault();
+      if (activeTrigger === link && !drillPanel.hidden) {
+        closeDrillPanel();
+      } else {
+        openDrillPanel(href, config, link);
+      }
+    });
+  });
+
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !drillPanel.hidden) closeDrillPanel();
+  });
+}
 if (toggle && nav) {
   toggle.addEventListener('click', () => {
     const open = toggle.getAttribute('aria-expanded') === 'true';
@@ -7,11 +171,14 @@ if (toggle && nav) {
     toggle.setAttribute('aria-label', open ? 'Open navigation' : 'Close navigation');
     nav.classList.toggle('open', !open);
   });
-  nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+  nav.addEventListener('click', event => {
+    const link = event.target.closest('a');
+    if (!link) return;
+    if (link.classList.contains('nav-dropdown-trigger')) return;
     nav.classList.remove('open');
     toggle.setAttribute('aria-expanded', 'false');
     toggle.setAttribute('aria-label', 'Open navigation');
-  }));
+  });
 }
 const revealObserver = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
   entries.forEach(entry => {
@@ -153,7 +320,7 @@ if (homeHeroArt) {
       brand: 'MICROSOFT',
       kicker: 'SURFACE FAMILY',
       headline: 'MICROSOFT\nSURFACE',
-      noteLabel: '24 Models',
+      noteLabel: '27 Models',
       noteText: 'Pro, Laptop, Book & Studio',
       href: 'computers.html#surface-catalog',
       cta: 'Explore',
@@ -369,4 +536,383 @@ document.querySelectorAll('.page-hero').forEach(hero => {
     hero.prepend(image);
   }
 });
+
+function ensureGlobalSearchStrip() {
+  if (document.getElementById('home-search-form')) return;
+  const header = document.querySelector('.site-header');
+  if (!header) return;
+  const strip = document.createElement('section');
+  strip.className = 'home-search-strip';
+  strip.setAttribute('aria-label', 'Search products');
+  strip.innerHTML = `
+    <div class="container home-search-wrap">
+      <form class="home-search-form" id="home-search-form" role="search">
+        <span class="home-search-icon" aria-hidden="true">⌕</span>
+        <input id="home-search-input" class="home-search-input" type="search" placeholder="What are you looking for ?" aria-label="What are you looking for ?" autocomplete="off">
+        <button type="submit" class="home-search-submit">Search</button>
+      </form>
+      <div class="home-search-results" id="home-search-results" hidden></div>
+    </div>
+  `;
+  header.insertAdjacentElement('afterend', strip);
+}
+
+ensureGlobalSearchStrip();
+
+const homeSearchForm = document.getElementById('home-search-form');
+const homeSearchInput = document.getElementById('home-search-input');
+const homeSearchResults = document.getElementById('home-search-results');
+if (homeSearchForm && homeSearchInput && homeSearchResults) {
+  const escapeHtml = value => String(value || '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+
+  const loadedScripts = new Set(
+    Array.from(document.querySelectorAll('script[src]')).map(s => (s.getAttribute('src') || '').split('?')[0])
+  );
+  const scriptPromises = new Map();
+
+  function loadCatalogScript(src) {
+    if (loadedScripts.has(src)) return Promise.resolve();
+    if (scriptPromises.has(src)) return scriptPromises.get(src);
+    const promise = new Promise(resolve => {
+      const script = document.createElement('script');
+      script.src = src;
+      script.async = false;
+      script.onload = () => {
+        loadedScripts.add(src);
+        resolve();
+      };
+      script.onerror = () => resolve();
+      document.head.append(script);
+    });
+    scriptPromises.set(src, promise);
+    return promise;
+  }
+
+  let catalogLoadPromise = null;
+  let cachedProductIndex = null;
+
+  function ensureAllCatalogsLoaded() {
+    if (catalogLoadPromise) return catalogLoadPromise;
+    const data = window.GMAX_PRODUCT_DATA || {};
+    const tasks = [];
+    if (!data.networking) tasks.push(loadCatalogScript('networking-products.js'));
+    if (!data.phone) {
+      tasks.push(
+        (window.GMAX_PHONE_IMAGES ? Promise.resolve() : loadCatalogScript('phone-images.js'))
+          .then(() => loadCatalogScript('phones-catalog.js'))
+      );
+    }
+    if (!data.tablet) tasks.push(loadCatalogScript('tablets-catalog.js'));
+    if (!data.macbook || !data.surface || !data.gaming) tasks.push(loadCatalogScript('computers-catalog.js'));
+    if (!data.tv) tasks.push(loadCatalogScript('smart-tvs-catalog.js'));
+    if (!data.appliance || !data.living) tasks.push(loadCatalogScript('home-living-catalog.js'));
+    if (!data.accessories) tasks.push(loadCatalogScript('accessories-catalog.js'));
+
+    catalogLoadPromise = Promise.all(tasks).then(() => {
+      cachedProductIndex = null;
+    });
+    return catalogLoadPromise;
+  }
+
+  function buildExactProductIndex() {
+    if (cachedProductIndex) return cachedProductIndex;
+    const data = window.GMAX_PRODUCT_DATA || {};
+    const items = [];
+
+    if (data.networking && Array.isArray(data.networking.products)) {
+      data.networking.products.forEach((p, idx) => {
+        const [brand, model, category, summary, specs, photo] = p;
+        const title = `${brand} ${model}`.trim();
+        items.push({
+          title,
+          subtitle: `${category} · ${summary}`,
+          badge: 'Networking',
+          photo,
+          href: `product-specifications.html?kind=networking&id=${idx}`,
+          catalogHref: 'networking.html#network-products',
+          searchText: `${title} ${category} ${summary} ${(specs || []).join(' ')}`.toLowerCase()
+        });
+      });
+    }
+
+    if (data.phone && Array.isArray(data.phone.products)) {
+      const photos = data.phone.photos || {};
+      data.phone.products.forEach((p, idx) => {
+        const photo = photos[p.model] ? photos[p.model].src : '';
+        items.push({
+          title: p.model,
+          subtitle: `${p.brand} · ${p.year} · ${p.display} · ${p.chipset}`,
+          badge: 'Phones',
+          photo,
+          href: `product-specifications.html?kind=phone&id=${idx}`,
+          catalogHref: 'phones.html#phone-catalog',
+          searchText: `${p.brand} ${p.model} ${p.year} ${p.display} ${p.chipset} ${p.camera} ${(p.storage || []).join(' ')} phone smartphone`.toLowerCase()
+        });
+      });
+    }
+
+    if (data.tablet && Array.isArray(data.tablet.products)) {
+      const photos = data.tablet.photos || {};
+      data.tablet.products.forEach((p, idx) => {
+        const photo = photos[p.model] ? photos[p.model].src : '';
+        items.push({
+          title: p.model,
+          subtitle: `${p.brand} · ${p.family} · ${p.display}`,
+          badge: 'iPads & Tablets',
+          photo,
+          href: `product-specifications.html?kind=tablet&id=${idx}`,
+          catalogHref: 'tablets.html#tablet-catalog',
+          searchText: `${p.brand} ${p.family} ${p.model} ${p.year} ${p.display} ${p.chipset} ${p.camera} ${(p.storage || []).join(' ')} tablet ipad`.toLowerCase()
+        });
+      });
+    }
+
+    if (data.macbook && Array.isArray(data.macbook.products)) {
+      data.macbook.products.forEach((p, idx) => {
+        items.push({
+          title: p.model,
+          subtitle: `Apple ${p.line} · ${p.chipFamily} · ${p.summary}`,
+          badge: 'MacBooks',
+          photo: p.photo,
+          href: `macbook-specifications.html?model=${idx}`,
+          catalogHref: 'computers.html#macbook-catalog',
+          searchText: `apple ${p.line} ${p.chipFamily} ${p.model} ${p.year} ${p.size} ${p.screenExact} ${p.badge || ''} ${p.summary} ${(p.specs || []).join(' ')} macbook laptop`.toLowerCase()
+        });
+      });
+    }
+
+    if (data.surface && Array.isArray(data.surface.products)) {
+      data.surface.products.forEach(p => {
+        const configOptions = (p.specs || []).filter(spec => /^(?:Processor|Graphics|Core i\d)/i.test(spec));
+        const detailQuery = new URLSearchParams({
+          family: p.family,
+          model: p.model,
+          photo: p.photo,
+          summary: p.summary,
+          specs: JSON.stringify(p.specs || []),
+          orderOptions: configOptions.join('|')
+        });
+        items.push({
+          title: `Microsoft ${p.model}`,
+          subtitle: `${p.family} · ${p.summary}`,
+          badge: 'Surface',
+          photo: p.photo,
+          href: `surface-details.html?${detailQuery.toString()}`,
+          catalogHref: 'computers.html#surface-catalog',
+          searchText: `microsoft ${p.family} ${p.model} ${p.summary} ${(p.specs || []).join(' ')}`.toLowerCase()
+        });
+      });
+    }
+
+    if (data.gaming && Array.isArray(data.gaming.products)) {
+      data.gaming.products.forEach(p => {
+        const detailQuery = new URLSearchParams({
+          brand: p.brand,
+          model: p.model,
+          gpu: p.gpu,
+          photo: p.photo,
+          specs: JSON.stringify(p.specs || [])
+        });
+        const specsText = (p.specs || []).map(row => row.join(' ')).join(' ');
+        items.push({
+          title: `${p.model} (${p.gpu})`,
+          subtitle: `${p.brand} · ${p.gpu}`,
+          badge: 'Gaming PC',
+          photo: p.photo,
+          href: `gaming-details.html?${detailQuery.toString()}`,
+          catalogHref: 'computers.html#gaming-machines',
+          searchText: `${p.brand} ${p.model} ${p.gpu} ${specsText} gaming computer laptop pc`.toLowerCase()
+        });
+      });
+    }
+
+    if (data.tv && Array.isArray(data.tv.products)) {
+      data.tv.products.forEach((p, idx) => {
+        const title = `${p.brand} ${p.model}`.trim();
+        items.push({
+          title,
+          subtitle: `${p.series} · ${p.size} · ${p.summary}`,
+          badge: 'Smart TVs',
+          photo: p.photo,
+          href: `product-specifications.html?kind=tv&id=${idx}`,
+          catalogHref: 'smart-tvs.html#smart-tv-catalog',
+          searchText: `${title} ${p.series} ${p.size} ${p.summary} ${(p.specs || []).join(' ')} tv smart tv television`.toLowerCase()
+        });
+      });
+    }
+
+    if (data.appliance && Array.isArray(data.appliance.products)) {
+      data.appliance.products.forEach((p, idx) => {
+        const title = `${p.brand} ${p.model}`.trim();
+        items.push({
+          title,
+          subtitle: `${p.category} · ${p.summary}`,
+          badge: 'Appliances',
+          photo: p.photo,
+          href: `product-specifications.html?kind=appliance&id=${idx}`,
+          catalogHref: 'household-appliances.html#home-appliances',
+          searchText: `${title} ${p.category} ${p.badge || ''} ${p.summary} ${(p.specs || []).join(' ')} appliance`.toLowerCase()
+        });
+      });
+    }
+
+    if (data.living && Array.isArray(data.living.products)) {
+      data.living.products.forEach((p, idx) => {
+        items.push({
+          title: p.name,
+          subtitle: `${p.category} · ${p.dimensions} · ${p.summary}`,
+          badge: 'Home & Living',
+          photo: p.photo,
+          href: `product-specifications.html?kind=living&id=${idx}`,
+          catalogHref: 'household-appliances.html#living-room-catalog',
+          searchText: `${p.name} ${p.category} ${p.dimensions} ${p.badge || ''} ${p.summary} ${(p.specs || []).join(' ')} furniture living`.toLowerCase()
+        });
+      });
+    }
+
+    if (data.accessories && Array.isArray(data.accessories.products)) {
+      data.accessories.products.forEach((p, idx) => {
+        const title = `${p.brand} ${p.model}`.trim();
+        items.push({
+          title,
+          subtitle: `${p.category} · ${p.summary}`,
+          badge: p.category,
+          photo: p.photo,
+          href: `product-specifications.html?kind=accessories&id=${idx}`,
+          catalogHref: 'accessories.html#accessories-catalog',
+          searchText: `${title} ${p.category} ${p.badge || ''} ${p.summary} ${(p.specs || []).join(' ')} accessories accessory headset headphone charger power bank powerbank power station powerstation`.toLowerCase()
+        });
+      });
+    }
+
+    cachedProductIndex = items;
+    return items;
+  }
+
+  function findExactProducts(rawQuery) {
+    const q = rawQuery.trim().toLowerCase();
+    if (!q) return [];
+    const tokens = q.split(/\s+/).filter(Boolean);
+    const items = buildExactProductIndex();
+    const scored = [];
+
+    for (const item of items) {
+      const titleLower = item.title.toLowerCase();
+      let tokenHits = 0;
+      for (const token of tokens) {
+        if (item.searchText.includes(token)) tokenHits += 1;
+      }
+      if (tokenHits === 0) continue;
+
+      let score = tokenHits === tokens.length ? 100 : tokenHits * 10;
+      if (titleLower === q) score += 200;
+      else if (titleLower.startsWith(q)) score += 120;
+      else if (titleLower.includes(q)) score += 80;
+      for (const token of tokens) {
+        if (titleLower.includes(token)) score += 18;
+      }
+      if (tokens.length > 1 && tokenHits < tokens.length) {
+        score -= (tokens.length - tokenHits) * 25;
+      }
+      if (score > 0) scored.push({ item, score, allMatched: tokenHits === tokens.length });
+    }
+
+    const strictMatches = scored.filter(entry => entry.allMatched);
+    const results = (strictMatches.length ? strictMatches : scored)
+      .sort((a, b) => b.score - a.score || a.item.title.localeCompare(b.item.title))
+      .map(entry => entry.item);
+
+    return results;
+  }
+
+  function renderHomeSearchResults(rawQuery, maxItems = 8) {
+    const q = rawQuery.trim();
+    if (!q) {
+      homeSearchResults.hidden = true;
+      homeSearchResults.innerHTML = '';
+      return [];
+    }
+    const matches = findExactProducts(q);
+    const shown = matches.slice(0, maxItems);
+    const whatsappHref = `https://wa.me/23780320923?text=${encodeURIComponent(`Hello GMAX Center CMR, I'm looking for: ${q}`)}`;
+
+    const statusText = matches.length
+      ? `${matches.length} exact product${matches.length === 1 ? '' : 's'} found for "${escapeHtml(q)}"`
+      : `No exact product matched "${escapeHtml(q)}"`;
+    const statusHtml = `<div class="home-search-status">${statusText}</div>`;
+
+    const itemsHtml = shown.map(item => `
+      <a class="home-search-result" href="${item.href}">
+        <span class="home-search-result-main">
+          ${item.photo ? `<img class="home-search-thumb" src="${escapeHtml(item.photo)}" alt="" loading="lazy">` : ''}
+          <span>
+            <strong>${escapeHtml(item.title)}</strong>
+            <small>${escapeHtml(item.subtitle)}</small>
+          </span>
+        </span>
+        <span class="home-search-result-badge">${escapeHtml(item.badge)}</span>
+      </a>
+    `).join('');
+
+    const askHtml = `
+      <a class="home-search-result" href="${whatsappHref}" target="_blank" rel="noopener">
+        <span class="home-search-result-main">
+          <span>
+            <strong>Ask GMAX on WhatsApp for "${escapeHtml(q)}"</strong>
+            <small>Get direct availability, pricing and setup advice from our team</small>
+          </span>
+        </span>
+        <span class="home-search-result-badge">WhatsApp</span>
+      </a>
+    `;
+
+    homeSearchResults.innerHTML = statusHtml + itemsHtml + askHtml;
+    homeSearchResults.hidden = false;
+    return matches;
+  }
+
+  let searchRenderToken = 0;
+  async function updateSearch(maxItems = 8) {
+    const q = homeSearchInput.value.trim();
+    if (!q) {
+      homeSearchResults.hidden = true;
+      homeSearchResults.innerHTML = '';
+      return [];
+    }
+    const token = ++searchRenderToken;
+    homeSearchResults.innerHTML = `<div class="home-search-status">Searching all GMAX products for "${escapeHtml(q)}"…</div>`;
+    homeSearchResults.hidden = false;
+    await ensureAllCatalogsLoaded();
+    if (token !== searchRenderToken) return [];
+    return renderHomeSearchResults(homeSearchInput.value, maxItems);
+  }
+
+  homeSearchInput.addEventListener('focus', () => {
+    ensureAllCatalogsLoaded();
+    if (homeSearchInput.value.trim()) updateSearch(8);
+  });
+  homeSearchInput.addEventListener('input', () => {
+    updateSearch(8);
+  });
+  homeSearchForm.addEventListener('submit', async event => {
+    event.preventDefault();
+    const q = homeSearchInput.value.trim();
+    if (!q) {
+      homeSearchInput.focus();
+      return;
+    }
+    const matches = await updateSearch(15);
+    if (matches && matches.length === 1) {
+      window.location.href = matches[0].href;
+    }
+  });
+  document.addEventListener('click', event => {
+    if (!homeSearchForm.contains(event.target) && !homeSearchResults.contains(event.target)) {
+      homeSearchResults.hidden = true;
+    }
+  });
+  homeSearchInput.addEventListener('keydown', event => {
+    if (event.key === 'Escape') homeSearchResults.hidden = true;
+  });
+}
 

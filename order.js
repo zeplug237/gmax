@@ -6,6 +6,7 @@
   const tvOrder = kind === 'tv';
   const networkingOrder = kind === 'networking';
   const applianceOrder = kind === 'appliance';
+  const accessoriesOrder = kind === 'accessories';
   const livingOrder = kind === 'living-room';
   const gamingOrder = kind === 'computer' && params.get('gaming') === '1';
   const surfaceOrder = kind === 'computer' && params.get('surface') === '1';
@@ -221,6 +222,26 @@
     appendUniqueOption(currentCat, true);
     orderIntro.querySelector('.eyebrow').lastChild.textContent = ' APPLIANCE ORDER';
     orderIntro.querySelector('h1').innerHTML = 'Let’s get your<br><em>appliances sorted.</em>';
+  } else if (accessoriesOrder) {
+    document.title = 'Place Your Accessory Order | GMAX Center CMR';
+    orderLabel.textContent = 'Accessory category';
+    modelLabel.textContent = 'Accessory model';
+    storage.setAttribute('aria-label', 'Accessory category');
+    setPlaceholder('Choose category');
+    if (backLink) {
+      backLink.textContent = 'Back to Accessories';
+      backLink.href = 'accessories.html';
+    }
+    if (footerBack) {
+      footerBack.textContent = 'Back to Accessories';
+      footerBack.href = 'accessories.html';
+    }
+    const categories = ['Headsets', 'Chargers', 'Power Banks', 'Power Stations'];
+    const currentCat = params.get('category') || 'Headsets';
+    categories.forEach(cat => appendUniqueOption(cat, cat.toLowerCase() === currentCat.toLowerCase()));
+    appendUniqueOption(currentCat, true);
+    orderIntro.querySelector('.eyebrow').lastChild.textContent = ' ACCESSORIES ORDER';
+    orderIntro.querySelector('h1').innerHTML = 'Let’s get your<br><em>accessory sorted.</em>';
   } else if (networkingOrder) {
     document.title = 'Place Your Equipment Order | GMAX Center CMR';
     orderLabel.textContent = 'Equipment type';
@@ -261,6 +282,8 @@
       ? 'living room & furniture'
       : applianceOrder
       ? 'home appliance'
+      : accessoriesOrder
+      ? 'accessory'
       : networkingOrder
       ? 'networking equipment'
       : 'phone';

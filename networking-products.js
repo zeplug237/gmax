@@ -144,6 +144,30 @@
     }
     render();
   });
+  const urlParams = typeof URLSearchParams === 'function' && typeof location !== 'undefined' ? new URLSearchParams(location.search) : null;
+  const initialQuery = urlParams ? (urlParams.get('q') || '').trim() : '';
+  const initialCategory = urlParams ? (urlParams.get('category') || '').trim() : '';
+  const initialBrand = urlParams ? (urlParams.get('brand') || '').trim() : '';
+  if (initialQuery) search.value = initialQuery;
+  if (initialCategory) {
+    const matchedCat = categories.find(c => c.toLowerCase() === initialCategory.toLowerCase());
+    if (matchedCat) {
+      selectedCategory = matchedCat;
+      filters.querySelectorAll('[data-category]').forEach(button => {
+        const active = button.dataset.category === matchedCat;
+        button.classList.toggle('active', active);
+        button.setAttribute('aria-pressed', String(active));
+      });
+    }
+  }
+  if (initialBrand) {
+    filters.querySelectorAll('[data-brand]').forEach(button => {
+      const active = button.dataset.brand.toLowerCase() === initialBrand.toLowerCase();
+      if (active) selectedBrand = button.dataset.brand;
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-pressed', String(active));
+    });
+  }
   search.addEventListener('input',render);
   render();
 })();

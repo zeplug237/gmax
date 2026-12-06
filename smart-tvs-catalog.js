@@ -1288,6 +1288,12 @@
 
   // Initial render of filters
   if (brandFilters && seriesFilters && sizeFilters) {
+    const urlParams = typeof URLSearchParams === 'function' && typeof location !== 'undefined' ? new URLSearchParams(location.search) : null;
+    const initialBrand = urlParams ? (urlParams.get('brand') || '').trim() : '';
+    if (initialBrand) {
+      const matchedBrand = brands.find(b => b.toLowerCase() === initialBrand.toLowerCase());
+      if (matchedBrand) selectedBrand = matchedBrand;
+    }
     renderFilterGroup(brandFilters, brands, 'brand', selectedBrand);
     updateSeriesOptions();
     renderFilterGroup(sizeFilters, sizes, 'size', selectedSize);
@@ -1318,6 +1324,8 @@
     });
 
     if (searchInput) {
+      const initialQuery = typeof URLSearchParams === 'function' && typeof location !== 'undefined' ? (new URLSearchParams(location.search).get('q') || '').trim() : '';
+      if (initialQuery) searchInput.value = initialQuery;
       searchInput.addEventListener('input', render);
     }
     render();
