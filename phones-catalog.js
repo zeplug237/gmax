@@ -25,6 +25,7 @@
     [18,'A20 Pro', [['Pro','6.3-inch OLED, 120 Hz','48 MP triple camera'],['Pro Max','6.9-inch OLED, 120 Hz','48 MP triple camera']], [['256','512','1 TB','2 TB'],['256','512','1 TB','2 TB']]]
   ];
   iphones.forEach(([year, chip, variants, capacities]) => variants.forEach(([suffix, screen, cam], i) => add('Apple',`iPhone ${year}${suffix ? ` ${suffix}` : ''}`,capacities[i].map(x=>`${x} GB`),screen,chip,cam,2000+year)));
+  add('Apple','iPhone Duo',['256 GB','512 GB','1 TB','2 TB'],'7.6-inch inner / 5.4-inch outer OLED, ProMotion up to 120 Hz','Apple A20 Pro','48 + 48 MP',2026);
 
   const pixel = [
     [6,'Google Tensor', [['','6.4-inch OLED','50 + 12 MP'],['Pro','6.7-inch OLED, 120 Hz','50 + 48 + 12 MP']], [['128','256'],['128','256','512']]],
@@ -46,7 +47,7 @@
 
   const families = [
     {brand:'Samsung',heading:'Samsung Galaxy S series',intro:'Galaxy S20 through S26: base, Plus and Ultra models.'},
-    {brand:'Apple',heading:'Apple iPhone',intro:'iPhone 11 through iPhone 18 Pro Max, including the main mini, Plus, Air and Pro family models.'},
+    {brand:'Apple',heading:'Apple iPhone',intro:'iPhone 11 through iPhone 18, including mini, Plus, Air, Pro and the foldable iPhone Duo.'},
     {brand:'Google',heading:'Google Pixel',intro:'Pixel 6a through Pixel 11 Pro Fold, including available A, Pro, XL and Fold models.'}
   ];
   const groups = document.getElementById('phone-groups');
@@ -60,7 +61,7 @@
 
   function render() {
     const query = search.value.trim().toLowerCase();
-    const visible = phones.filter(p => (selectedBrand === 'all' || p.brand === selectedBrand) && `${p.brand} ${p.model} ${p.storage.join(' ')}`.toLowerCase().includes(query));
+    const visible = phones.filter(p => (selectedBrand === 'all' || p.brand === selectedBrand) && `${p.brand} ${p.model} ${p.year} ${p.display} ${p.chipset} ${p.camera} ${p.storage.join(' ')}`.toLowerCase().includes(query));
     count.textContent = `${visible.length} phone models`;
     empty.hidden = visible.length > 0;
     groups.innerHTML = families.filter(f => selectedBrand === 'all' || f.brand === selectedBrand).map(f => {

@@ -76,108 +76,49 @@
     { brand: 'Apple', family: 'iPad Air', heading: 'Apple iPad Air', intro: 'iPad Air generations from 2019 through the 2026 M4 models.' },
     { brand: 'Apple', family: 'iPad Pro', heading: 'Apple iPad Pro', intro: 'Released iPad Pro generations from 2018 through the 2025 M5 models.' }
   ];
-  const appleSupportSource = 'https://support.apple.com/en-us/108043';
-  const samsungSources = {
-    s5e: 'https://www.samsungmobilepress.com/media-assets/galaxy_tabs5e',
-    s6: 'https://www.samsungmobilepress.com/media-assets/galaxy_tabs6',
-    s6Lite: 'https://www.samsungmobilepress.com/media-assets/galaxy_tabs6_lite',
-    s7: 'https://www.samsungmobilepress.com/media-assets/galaxy_tabs7',
-    s7Plus: 'https://www.samsungmobilepress.com/media-assets/galaxy_tabs7_plus',
-    s7Fe: 'https://www.samsungmobilepress.com/media-assets/galaxy_tab_s7_fe',
-    s8: 'https://img.us.news.samsung.com/us/wp-content/uploads/2022/02/09101705/Galaxy-Tab-S8_Silver_R30-scaled.jpg',
-    s8Plus: 'https://www.samsungmobilepress.com/media-assets/galaxy-tab-s8-plus',
-    s9: 'https://www.samsungmobilepress.com/media-assets/galaxy-tab-s9',
-    s9Plus: 'https://www.samsungmobilepress.com/media-assets/galaxy-tab-s9plus',
-    s9Ultra: 'https://www.samsungmobilepress.com/media-assets/galaxy-tab-s9-ultra',
-    s9Fe: 'https://www.samsungmobilepress.com/media-assets/galaxy-tab-s9-fe',
-    s9FePlus: 'https://www.samsungmobilepress.com/media-assets/galaxy-tab-s9-fe-plus',
-    s10Lite: 'https://www.samsungmobilepress.com/media-assets/galaxy-tab-s10-lite',
-    s10Fe: 'https://www.samsungmobilepress.com/media-assets/galaxy-tab-s10-fe',
-    s10FePlus: 'https://www.samsung.com/us/tablets/galaxy-tab-s10-fe/buy/galaxy-tab-s10-fe-plus-blue-128gb-sku-sm-x620nlbaxar/',
-    s10Plus: 'https://www.samsung.com/us/tablets/galaxy-tab-s10/buy/galaxy-tab-s10-plus-256gb-moonstone-gray-wi-fi-sm-x820nzaaxar/',
-    s10Ultra: 'https://www.samsung.com/us/tablets/compare/',
-    s11: 'https://www.samsungmobilepress.com/media-assets/galaxy-tab-s11',
-    s11Ultra: 'https://www.samsungmobilepress.com/media-assets/galaxy-tab-s11-ultra',
-    s12: 'https://www.samsung.com/us/tablets/galaxy-tab-s12/',
-    a11Plus: 'https://www.samsung.com/us/tablets/galaxy-tab-a11-plus/'
-  };
-  const glotelhoSources = {
-    galaxyTabA9: 'https://glotelho.cm/product/tablette-samsung-galaxy-tab-a9-2023-64-go-4go-ram-8-7-5100-mah-8mp-2mp-1nano-sim-garantie-24-mois-boitier-de-recharge-original-samsung-25w-65254',
-    galaxyTabA9Plus: 'https://glotelho.cm/product/tablette-samsung-galaxy-tab-a9-2023-64-go-4go-ram-11-7040-mah-8mp-5mp-1nano-sim-garantie-24-mois-boitier-de-recharge-original-samsung-25w-65255',
-    galaxyTabA11: 'https://glotelho.cm/product/samsung-galaxy-tab-a11-64-go-4go-ram-67583',
-    galaxyTabA11Plus: 'https://glotelho.cm/product/tablette-samsung-galaxy-tab-a11-plus-5g-128go-6go-ram-garantie-24-mois-70430',
-    ipadAir3: 'https://glotelho.cm/product/tablette-ipad-air-wifi-cellulaire-10-5-pouces-64-go-gris-sideral-2019-28091',
-    ipadAirM2_11: 'https://glotelho.cm/product/apple-ipad-air-2024-apple-m2-1-to-8-go-ram-11-wifi-cellulaire-5e-generation-12-mp-12-mp-7606-mah-65504',
-    ipadAirM2_13: 'https://glotelho.cm/product/apple-ipad-air-2024-13-wi-fi-apple-m2-512-go-8-go-ram-12-mp-12-mp-9705-mah-12-mois-de-garantie-65456',
-    ipadAirM4_13: 'https://glotelho.cm/product/tablette-apple-ipad-air-13-m4-256go-wifi-cellular-5g-75230',
-    ipadProM5_11: 'https://glotelho.cm/product/tablette-apple-ipad-pro-11-m5-cellular-wifi-256go-12go-ram-garantie-18-mois-74771',
-    ipadProM5_13: 'https://glotelho.cm/product/apple-ipad-pro-13-2025-512-go-12-go-ram-70306'
-  };
-  const commonsSource = (file, source, credit, license = 'CC BY-SA 4.0') => ({
-    src: `assets/tablets/samsung/commons/${file}`,
-    source,
-    credit,
-    license,
-    licenseUrl: license === 'CC0'
-      ? 'https://creativecommons.org/publicdomain/zero/1.0/'
-      : license === 'CC BY 4.0'
-        ? 'https://creativecommons.org/licenses/by/4.0/'
-        : 'https://creativecommons.org/licenses/by-sa/4.0/'
-  });
-  const applePhoto = file => ({
-    src: `assets/tablets/apple/${file}`,
-    source: appleSupportSource,
-    credit: 'Apple Support product image'
-  });
-  const samsungPhoto = (file, source) => ({
-    src: `assets/tablets/samsung/official/${file}`,
-    source,
-    credit: 'Samsung product image'
-  });
-  const glotelhoPhoto = (file, source) => ({
-    src: `assets/tablets/glotelho/${file}`,
-    source,
-    credit: 'Glotelho product photo'
-  });
+  const commonsPhoto = file => ({ src: `assets/tablets/samsung/commons/${file}` });
+  const applePhoto = file => ({ src: `assets/tablets/apple/${file}` });
+  const samsungPhoto = file => ({ src: `assets/tablets/samsung/official/${file}` });
+  const glotelhoPhoto = file => ({ src: `assets/tablets/glotelho/${file}` });
   const tabletPhotos = {
-    'Samsung Galaxy Tab S5e': samsungPhoto('galaxy-tab-s5e.jpg', samsungSources.s5e),
-    'Samsung Galaxy Tab S6': samsungPhoto('galaxy-tab-s6.jpg', samsungSources.s6),
-    'Samsung Galaxy Tab S6 Lite (2020)': samsungPhoto('galaxy-tab-s6-lite.jpg', samsungSources.s6Lite),
-    'Samsung Galaxy Tab S6 Lite (2022)': samsungPhoto('galaxy-tab-s6-lite.jpg', samsungSources.s6Lite),
-    'Samsung Galaxy Tab S6 Lite (2024)': samsungPhoto('galaxy-tab-s6-lite.jpg', samsungSources.s6Lite),
-    'Samsung Galaxy Tab S7': samsungPhoto('galaxy-tab-s7.jpg', samsungSources.s7),
-    'Samsung Galaxy Tab S7+': samsungPhoto('galaxy-tab-s7-plus.jpg', samsungSources.s7Plus),
-    'Samsung Galaxy Tab S7 FE': samsungPhoto('galaxy-tab-s7-fe.jpg', samsungSources.s7Fe),
-    'Samsung Galaxy Tab S8': samsungPhoto('galaxy-tab-s8.jpg', samsungSources.s8),
-    'Samsung Galaxy Tab S8+': samsungPhoto('galaxy-tab-s8-plus.jpg', samsungSources.s8Plus),
-    'Samsung Galaxy Tab S8 Ultra': commonsSource('galaxy-tab-s8-ultra.jpg', 'https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Tab_S8_Ultra.jpg', 'Photo by Dylan240', 'CC0'),
-    'Samsung Galaxy Tab A9': glotelhoPhoto('galaxy-tab-a9.jpg', glotelhoSources.galaxyTabA9),
-    'Samsung Galaxy Tab A9+': glotelhoPhoto('galaxy-tab-a9-plus.jpg', glotelhoSources.galaxyTabA9Plus),
-    'Samsung Galaxy Tab A11': glotelhoPhoto('galaxy-tab-a11.jpg', glotelhoSources.galaxyTabA11),
-    'Samsung Galaxy Tab S9': samsungPhoto('galaxy-tab-s9.jpg', samsungSources.s9),
-    'Samsung Galaxy Tab S9+': samsungPhoto('galaxy-tab-s9-plus.jpg', samsungSources.s9Plus),
-    'Samsung Galaxy Tab S9 Ultra': samsungPhoto('galaxy-tab-s9-ultra.jpg', samsungSources.s9Ultra),
-    'Samsung Galaxy Tab S9 FE': samsungPhoto('galaxy-tab-s9-fe.jpg', samsungSources.s9Fe),
-    'Samsung Galaxy Tab S9 FE+': samsungPhoto('galaxy-tab-s9-fe-plus.jpg', samsungSources.s9FePlus),
-    'Samsung Galaxy Tab S10 Lite': samsungPhoto('galaxy-tab-s10-lite.jpg', samsungSources.s10Lite),
-    'Samsung Galaxy Tab S10 FE': samsungPhoto('galaxy-tab-s10-fe.jpg', samsungSources.s10Fe),
-    'Samsung Galaxy Tab S10 FE+': samsungPhoto('galaxy-tab-s10-fe-plus.jpg', samsungSources.s10FePlus),
-    'Samsung Galaxy Tab S10+': samsungPhoto('galaxy-tab-s10-plus.jpg', samsungSources.s10Plus),
-    'Samsung Galaxy Tab S10 Ultra': samsungPhoto('galaxy-tab-s10-ultra.jpg', samsungSources.s10Ultra),
-    'Samsung Galaxy Tab S11': samsungPhoto('galaxy-tab-s11.jpg', samsungSources.s11),
-    'Samsung Galaxy Tab S11 Ultra': samsungPhoto('galaxy-tab-s11-ultra-official.jpg', samsungSources.s11Ultra),
-    'Samsung Galaxy Tab S12+': samsungPhoto('galaxy-tab-s12-plus.jpg', samsungSources.s12),
-    'Samsung Galaxy Tab S12 Ultra': samsungPhoto('galaxy-tab-s12-ultra.jpg', samsungSources.s12),
-    'Samsung Galaxy Tab A11+': glotelhoPhoto('galaxy-tab-a11-plus.jpg', glotelhoSources.galaxyTabA11Plus),
-    'Apple iPad Air (3rd generation)': glotelhoPhoto('ipad-air-3-2019.jpg', glotelhoSources.ipadAir3),
+    'Samsung Galaxy Tab S5e': samsungPhoto('galaxy-tab-s5e.jpg'),
+    'Samsung Galaxy Tab S6': samsungPhoto('galaxy-tab-s6.jpg'),
+    'Samsung Galaxy Tab S6 Lite (2020)': samsungPhoto('galaxy-tab-s6-lite.jpg'),
+    'Samsung Galaxy Tab S6 Lite (2022)': samsungPhoto('galaxy-tab-s6-lite.jpg'),
+    'Samsung Galaxy Tab S6 Lite (2024)': samsungPhoto('galaxy-tab-s6-lite.jpg'),
+    'Samsung Galaxy Tab S7': samsungPhoto('galaxy-tab-s7.jpg'),
+    'Samsung Galaxy Tab S7+': samsungPhoto('galaxy-tab-s7-plus.jpg'),
+    'Samsung Galaxy Tab S7 FE': samsungPhoto('galaxy-tab-s7-fe.jpg'),
+    'Samsung Galaxy Tab S8': samsungPhoto('galaxy-tab-s8.jpg'),
+    'Samsung Galaxy Tab S8+': samsungPhoto('galaxy-tab-s8-plus.jpg'),
+    'Samsung Galaxy Tab S8 Ultra': commonsPhoto('galaxy-tab-s8-ultra.jpg'),
+    'Samsung Galaxy Tab A9': glotelhoPhoto('galaxy-tab-a9.jpg'),
+    'Samsung Galaxy Tab A9+': glotelhoPhoto('galaxy-tab-a9-plus.jpg'),
+    'Samsung Galaxy Tab A11': glotelhoPhoto('galaxy-tab-a11.jpg'),
+    'Samsung Galaxy Tab S9': samsungPhoto('galaxy-tab-s9.jpg'),
+    'Samsung Galaxy Tab S9+': samsungPhoto('galaxy-tab-s9-plus.jpg'),
+    'Samsung Galaxy Tab S9 Ultra': samsungPhoto('galaxy-tab-s9-ultra.jpg'),
+    'Samsung Galaxy Tab S9 FE': samsungPhoto('galaxy-tab-s9-fe.jpg'),
+    'Samsung Galaxy Tab S9 FE+': samsungPhoto('galaxy-tab-s9-fe-plus.jpg'),
+    'Samsung Galaxy Tab S10 Lite': samsungPhoto('galaxy-tab-s10-lite.jpg'),
+    'Samsung Galaxy Tab S10 FE': samsungPhoto('galaxy-tab-s10-fe.jpg'),
+    'Samsung Galaxy Tab S10 FE+': samsungPhoto('galaxy-tab-s10-fe-plus.png'),
+    'Samsung Galaxy Tab S10+': samsungPhoto('galaxy-tab-s10-plus.jpg'),
+    'Samsung Galaxy Tab S10 Ultra': samsungPhoto('galaxy-tab-s10-ultra.jpg'),
+    'Samsung Galaxy Tab S11': samsungPhoto('galaxy-tab-s11.png'),
+    'Samsung Galaxy Tab S11 Ultra': samsungPhoto('galaxy-tab-s11-ultra-official.jpg'),
+    'Samsung Galaxy Tab S12+': samsungPhoto('galaxy-tab-s12-plus.png'),
+    'Samsung Galaxy Tab S12 Ultra': samsungPhoto('galaxy-tab-s12-ultra.png'),
+    'Samsung Galaxy Tab A11+': glotelhoPhoto('galaxy-tab-a11-plus.jpg'),
+    'Apple iPad Air (3rd generation)': glotelhoPhoto('ipad-air-3-2019.jpg'),
     'Apple iPad Air (4th generation)': applePhoto('ipad-air-4-2020.png'),
     'Apple iPad Air (5th generation)': applePhoto('ipad-air-5-2022.png'),
-    'Apple iPad Air 11-inch (M2)': glotelhoPhoto('ipad-air-m2-2024-11.jpg', glotelhoSources.ipadAirM2_11),
-    'Apple iPad Air 13-inch (M2)': glotelhoPhoto('ipad-air-m2-2024-13.jpg', glotelhoSources.ipadAirM2_13),
+    'Apple iPad Air 11-inch (M2)': glotelhoPhoto('ipad-air-m2-2024-11.jpg'),
+    'Apple iPad Air 13-inch (M2)': glotelhoPhoto('ipad-air-m2-2024-13.jpg'),
     'Apple iPad Air 11-inch (M3)': applePhoto('ipad-air-m3-2025-11.png'),
     'Apple iPad Air 13-inch (M3)': applePhoto('ipad-air-m3-2025-13.png'),
     'Apple iPad Air 11-inch (M4)': applePhoto('ipad-air-m4-2026-11.png'),
-    'Apple iPad Air 13-inch (M4)': glotelhoPhoto('ipad-air-m4-2026-13.jpg', glotelhoSources.ipadAirM4_13),
+    'Apple iPad Air 13-inch (M4)': glotelhoPhoto('ipad-air-m4-2026-13.jpg'),
     'Apple iPad Pro 11-inch (1st generation)': applePhoto('ipad-pro-2018-11.png'),
     'Apple iPad Pro 12.9-inch (3rd generation)': applePhoto('ipad-pro-2018-12-9.png'),
     'Apple iPad Pro 11-inch (2nd generation)': applePhoto('ipad-pro-2020-11.png'),
@@ -188,8 +129,8 @@
     'Apple iPad Pro 12.9-inch (6th generation)': applePhoto('ipad-pro-2022-12-9.png'),
     'Apple iPad Pro 11-inch (M4)': applePhoto('ipad-pro-m4-2024-11.png'),
     'Apple iPad Pro 13-inch (M4)': applePhoto('ipad-pro-m4-2024-13.png'),
-    'Apple iPad Pro 11-inch (M5)': glotelhoPhoto('ipad-pro-m5-2025-11.jpg', glotelhoSources.ipadProM5_11),
-    'Apple iPad Pro 13-inch (M5)': glotelhoPhoto('ipad-pro-m5-2025-13.jpg', glotelhoSources.ipadProM5_13),
+    'Apple iPad Pro 11-inch (M5)': glotelhoPhoto('ipad-pro-m5-2025-11.jpg'),
+    'Apple iPad Pro 13-inch (M5)': glotelhoPhoto('ipad-pro-m5-2025-13.jpg'),
   };
   window.GMAX_PRODUCT_DATA = window.GMAX_PRODUCT_DATA || {};
   window.GMAX_PRODUCT_DATA.tablet = { products: tablets, photos: tabletPhotos };

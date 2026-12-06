@@ -68,30 +68,32 @@ assert(detailPage.includes('product-3d-viewer.js'), 'The shared specifications p
 assert(detailPage.includes('class="product-3d-stage"') && detailPage.includes('class="product-3d-reset"'), 'The tablet detail page must expose rotation and center controls');
 assert(detailScript.includes('window.initializeProduct3dViewer'), 'The tablet detail page must initialize the interactive image viewer');
 assert(viewerScript.includes("stage.addEventListener('pointermove'") && viewerScript.includes("stage.addEventListener('keydown'"), 'The image viewer must support pointer and keyboard rotation');
-assert(!groups.innerHTML.includes('gsmarena.com'), 'Do not render watermarked GSMArena photos');
+assert(!groups.innerHTML.includes('http://') && !groups.innerHTML.includes('https://'), 'Tablet cards must not render external photo source links');
 const photoFigures = groups.innerHTML.match(/<figure class="tablet-card-photo"[\s\S]*?<\/figure>/g) || [];
 const photoCards = photoFigures.filter(figure => figure.includes('class="tablet-product-photo"'));
 assert.strictEqual(photoCards.length, 50, 'Expected model-matched photos for all tablet models');
 const illustrationCards = photoFigures.filter(figure => figure.includes('Illustration · not a product photo'));
 assert.strictEqual(illustrationCards.length, 0, 'All catalog models must use verified product photos');
 const photoMappings = Object.values(sandbox.window.GMAX_PRODUCT_DATA.tablet.photos);
-const glotelhoPhotos = photoMappings.filter(photo => photo.source.includes('https://glotelho.cm/product/'));
-assert.strictEqual(glotelhoPhotos.length, 10, 'Expected Glotelho photos only for verified exact-model matches');
-const samsungPressPhotos = photoMappings.filter(photo => photo.source.includes('https://www.samsungmobilepress.com/media-assets/'));
-assert.strictEqual(samsungPressPhotos.length, 18, 'Expected exact-model Samsung Mobile Press sources for official product photos');
-for (const [model, filename, gallery] of [
-  ['Samsung Galaxy Tab S6', 'galaxy-tab-s6.jpg', 'galaxy_tabs6'],
-  ['Samsung Galaxy Tab S7', 'galaxy-tab-s7.jpg', 'galaxy_tabs7'],
-  ['Samsung Galaxy Tab S7+', 'galaxy-tab-s7-plus.jpg', 'galaxy_tabs7_plus'],
-  ['Samsung Galaxy Tab S7 FE', 'galaxy-tab-s7-fe.jpg', 'galaxy_tab_s7_fe'],
-  ['Samsung Galaxy Tab S8+', 'galaxy-tab-s8-plus.jpg', 'galaxy-tab-s8-plus'],
-  ['Samsung Galaxy Tab S9+', 'galaxy-tab-s9-plus.jpg', 'galaxy-tab-s9plus']
+assert.strictEqual(photoMappings.length, 50, 'Expected one local photo mapping for each tablet model');
+for (const photo of photoMappings) {
+  assert(typeof photo.src === 'string' && photo.src.startsWith('assets/'), 'Tablet photos must use local assets');
+  assert(!Object.hasOwn(photo, 'source'), 'Tablet photo records must not include external source references');
+  assert(fs.existsSync(path.resolve(__dirname, '..', photo.src)), `Missing local tablet photo: ${photo.src}`);
+}
+for (const [model, filename] of [
+  ['Samsung Galaxy Tab S6', 'galaxy-tab-s6.jpg'],
+  ['Samsung Galaxy Tab S7', 'galaxy-tab-s7.jpg'],
+  ['Samsung Galaxy Tab S7+', 'galaxy-tab-s7-plus.jpg'],
+  ['Samsung Galaxy Tab S7 FE', 'galaxy-tab-s7-fe.jpg'],
+  ['Samsung Galaxy Tab S8+', 'galaxy-tab-s8-plus.jpg'],
+  ['Samsung Galaxy Tab S9+', 'galaxy-tab-s9-plus.jpg']
 ]) {
   const figure = photoCards.find(card => card.includes(`data-model="${model}"`));
   assert(figure, `Missing verified product photo for ${model}`);
   assert(figure.includes(`src="assets/tablets/samsung/official/${filename}"`), `Unexpected photo asset for ${model}`);
   assert(figure.includes('product-specifications.html?kind=tablet&id='), `Photo does not open specifications for ${model}`);
-  assert.strictEqual(sandbox.window.GMAX_PRODUCT_DATA.tablet.photos[model].source, `https://www.samsungmobilepress.com/media-assets/${gallery}`, `Unexpected photo source for ${model}`);
+  assert.strictEqual(sandbox.window.GMAX_PRODUCT_DATA.tablet.photos[model].src, `assets/tablets/samsung/official/${filename}`, `Unexpected local photo for ${model}`);
 }
 for (const figure of photoCards) {
   const image = figure.match(/<img class="tablet-product-photo" data-model="([^"]+)" src="([^"]+)" alt="([^"]+)"/);

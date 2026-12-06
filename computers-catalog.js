@@ -28,10 +28,8 @@
         'Battery & Portability: 36.5Wh battery (up to 16h video streaming) · Ultra-light 1.22 kg (2.7 lbs) fanless design',
         'Camera & Audio: 1080p FaceTime HD camera · Dual side-firing Spatial Audio speakers · Color-matched Magic Keyboard'
       ],
-      photo: 'assets/macbooks/macbook-neo-13-2026.jpg',
-      fallbackPhoto: 'https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/macbook-neo-13-inch-a18-pro.png',
+      photo: 'assets/macbooks/macbook-neo-13-2026.png',
       badge: 'New 2026 · A18 Pro',
-      ref: 'https://www.apple.com/macbook-neo/'
     },
 
     // -----------------------------------------------------------------------
@@ -56,9 +54,7 @@
         'Battery & Weight: 50.3Wh lithium-polymer battery (up to 12h web) · 1.25 kg (2.75 lbs)'
       ],
       photo: 'assets/macbooks/macbook-air-13-2018.jpg',
-      fallbackPhoto: 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/5998/5998800_sd.jpg',
       badge: 'Retina Display · Touch ID',
-      ref: 'https://support.apple.com/en-us/111956'
     },
     {
       line: 'MacBook Air',
@@ -79,9 +75,7 @@
         'Battery & Weight: 49.9Wh battery (up to 12h wireless web, 13h Apple TV app movie playback) · 1.25 kg'
       ],
       photo: 'assets/macbooks/macbook-air-13-2019.jpg',
-      fallbackPhoto: 'https://cdsassets.apple.com/live/SZLF0YNV/images/sp/111948_mba-2019.jpg',
       badge: 'True Tone Retina',
-      ref: 'https://support.apple.com/en-us/111955'
     },
     {
       line: 'MacBook Air',
@@ -102,9 +96,7 @@
         'Battery & Weight: 49.9Wh battery (up to 11h web, 12h movies) · 1.29 kg (2.8 lbs)'
       ],
       photo: 'assets/macbooks/macbook-air-13-2020-intel.jpg',
-      fallbackPhoto: 'https://crdms.images.consumerreports.org/f_auto,w_1200/prod/products/cr/models/401006-12-to-13-inch-laptops-apple-macbook-air-13-inch-2020-10012440.png',
       badge: 'Magic Keyboard · Quad-Core',
-      ref: 'https://support.apple.com/en-us/111954'
     },
     {
       line: 'MacBook Air',
@@ -125,9 +117,7 @@
         'Camera & Wireless: 720p FaceTime HD camera with M1 advanced image signal processor (ISP) · Wi-Fi 6 · Bluetooth 5.0'
       ],
       photo: 'assets/macbooks/macbook-air-13-m1-2020.jpg',
-      fallbackPhoto: 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6489/6489687_sd.jpg',
       badge: 'Apple M1 Chip · Fanless',
-      ref: 'https://support.apple.com/en-us/111883'
     },
     {
       line: 'MacBook Air',
@@ -148,9 +138,7 @@
         'Design & Battery: Ultra-thin 11.3mm aluminum unibody · 52.6Wh battery (up to 18 hours) · 1.24 kg (2.7 lbs)'
       ],
       photo: 'assets/macbooks/macbook-air-13-m2-2022.jpg',
-      fallbackPhoto: 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6509/6509650_sd.jpg',
       badge: 'Apple M2 · MagSafe 3',
-      ref: 'https://support.apple.com/en-us/111867'
     },
     {
       line: 'MacBook Air',
@@ -171,9 +159,7 @@
         'Form Factor: Incredibly thin 11.5mm profile · 1.51 kg (3.3 lbs) · Fanless, dead-silent operation'
       ],
       photo: 'assets/macbooks/macbook-air-15-m2-2023.jpg',
-      fallbackPhoto: 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6534/6534606_sd.jpg',
       badge: '15.3" Liquid Retina · 6 Speakers',
-      ref: 'https://support.apple.com/en-us/111866'
     },
     {
       line: 'MacBook Air',
@@ -194,9 +180,7 @@
         'Battery & Weight: 52.6Wh battery (up to 18 hours) · 1.24 kg · Available in Midnight with breakthrough anodization seal'
       ],
       photo: 'assets/macbooks/macbook-air-13-m3-2024.jpg',
-      fallbackPhoto: 'https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/mba_13_m3_2024_hero.png',
       badge: 'Apple M3 · Dual Displays',
-      ref: 'https://support.apple.com/en-us/118671'
     },
     {
       line: 'MacBook Air',
@@ -217,9 +201,7 @@
         'Battery & Finish: 66.5Wh battery (up to 18h) · 1.51 kg · Midnight with fingerprint-reducing seal, Starlight, Space Gray & Silver'
       ],
       photo: 'assets/macbooks/macbook-air-15-m3-2024.jpg',
-      fallbackPhoto: 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6565/6565842_sd.jpg',
       badge: '15.3" M3 · Dual Monitors',
-      ref: 'https://support.apple.com/en-us/118670'
     },
     {
       line: 'MacBook Air',
@@ -240,9 +222,7 @@
         'Chassis & Weight: 11.3mm featherlight aluminum unibody · 1.24 kg · Fanless whisper-silent architecture'
       ],
       photo: 'assets/macbooks/macbook-air-13-m4-2025.jpg',
-      fallbackPhoto: 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6565/6565839_sd.jpg',
       badge: 'Apple M4 · 16GB Baseline',
-      ref: 'https://www.apple.com/macbook-air/'
     },
     {
       line: 'MacBook Air',
@@ -263,9 +243,7 @@
         'Battery & Weight: 66.5Wh battery (up to 18h runtime) · 1.51 kg · Anodized fingerprint-resistant aluminum unibody'
       ],
       photo: 'assets/macbooks/macbook-air-15-m4-2025.jpg',
-      fallbackPhoto: 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6565/6565846_sd.jpg',
       badge: '15.3" M4 · Apple Intelligence',
-      ref: 'https://www.apple.com/macbook-air/'
     },
 
     // -----------------------------------------------------------------------
@@ -290,9 +268,7 @@
         'Battery & Weight: 58.0Wh lithium-polymer battery (up to 10h web/iTunes) · 1.37 kg (3.02 lbs)'
       ],
       photo: 'assets/macbooks/macbook-pro-13-2018.jpg',
-      fallbackPhoto: 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6489/6489840_sd.jpg',
       badge: 'Touch Bar · 4 × TB3',
-      ref: 'https://support.apple.com/en-us/111953'
     },
     {
       line: 'MacBook Pro',
@@ -313,9 +289,7 @@
         'Battery & Weight: 83.6Wh battery (up to 10 hours) · 87W USB-C power adapter · 1.83 kg (4.02 lbs)'
       ],
       photo: 'assets/macbooks/macbook-pro-15-2018.jpg',
-      fallbackPhoto: 'https://cdsassets.apple.com/live/SZLF0YNV/images/sp/111941_sp776-mbp15touch-silver.jpeg',
       badge: '6-Core Intel i9 · Radeon Pro',
-      ref: 'https://support.apple.com/en-us/111952'
     },
     {
       line: 'MacBook Pro',
@@ -336,9 +310,7 @@
         'Battery & Weight: 58.2Wh battery (up to 10h web/movies) · 1.37 kg (3.02 lbs)'
       ],
       photo: 'assets/macbooks/macbook-pro-13-2019.jpg',
-      fallbackPhoto: 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6489/6489836_sd.jpg',
       badge: 'Touch Bar Standard · 500 Nits',
-      ref: 'https://support.apple.com/en-us/111951'
     },
     {
       line: 'MacBook Pro',
@@ -359,9 +331,7 @@
         'Battery & Weight: 83.6Wh battery (up to 10h) · 87W USB-C power brick · 1.83 kg (4.02 lbs)'
       ],
       photo: 'assets/macbooks/macbook-pro-15-2019.jpg',
-      fallbackPhoto: 'https://cdsassets.apple.com/live/SZLF0YNV/images/sp/111941_sp776-mbp15touch-space.jpeg',
       badge: '8-Core i9 · 5.0GHz Turbo',
-      ref: 'https://support.apple.com/en-us/111950'
     },
     {
       line: 'MacBook Pro',
@@ -382,9 +352,7 @@
         'Battery & Ports: Maximum-allowed 100Wh battery (up to 11h web) · 96W USB-C charger · 4 × Thunderbolt 3 · 2.0 kg'
       ],
       photo: 'assets/macbooks/macbook-pro-16-2019-intel.jpg',
-      fallbackPhoto: 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6471/6471145_sd.jpg',
       badge: '16" Retina · 100Wh Battery',
-      ref: 'https://support.apple.com/en-us/111949'
     },
     {
       line: 'MacBook Pro',
@@ -405,9 +373,7 @@
         'Battery & Weight: 58.0Wh lithium-polymer battery (up to 10 hours) · 61W USB-C adapter · 1.4 kg (3.1 lbs)'
       ],
       photo: 'assets/macbooks/macbook-pro-13-2020-intel.jpg',
-      fallbackPhoto: 'https://cdsassets.apple.com/live/SZLF0YNV/images/sp/111339_sp818-mbp13touch-silver-select-202005.png',
       badge: '10th-Gen Intel · 32GB RAM',
-      ref: 'https://support.apple.com/en-us/111339'
     },
     {
       line: 'MacBook Pro',
@@ -428,9 +394,7 @@
         'Battery Life: 58.2Wh battery delivering up to 20 hours of movie playback (longest Mac battery life at launch) · 1.4 kg'
       ],
       photo: 'assets/macbooks/macbook-pro-13-m1-2020.jpg',
-      fallbackPhoto: 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6489/6489696_sd.jpg',
       badge: 'Apple M1 · 20h Battery',
-      ref: 'https://support.apple.com/en-us/111882'
     },
     {
       line: 'MacBook Pro',
@@ -451,9 +415,7 @@
         'Battery & Charging: 70Wh battery (up to 17h) · Fast charge 50% in 30 minutes with 96W adapter · 1.6 kg (3.5 lbs)'
       ],
       photo: 'assets/macbooks/macbook-pro-14-m1-2021.jpg',
-      fallbackPhoto: 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6544/6544232_sd.jpg',
       badge: 'Liquid Retina XDR · M1 Pro/Max',
-      ref: 'https://support.apple.com/en-us/111902'
     },
     {
       line: 'MacBook Pro',
@@ -474,9 +436,7 @@
         'Battery & Power: 100Wh battery (up to 21 hours) · 140W USB-C GaN power adapter with MagSafe 3 · 2.1 kg (4.7 lbs)'
       ],
       photo: 'assets/macbooks/macbook-pro-16-m1-2021.jpg',
-      fallbackPhoto: 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6572/6572631_sd.jpg',
       badge: '16.2" XDR Mini-LED · 100Wh',
-      ref: 'https://support.apple.com/en-us/111901'
     },
     {
       line: 'MacBook Pro',
@@ -497,9 +457,7 @@
         'Battery & Weight: 58.2Wh battery (up to 20h video playback) · 67W USB-C adapter · 1.4 kg (3.0 lbs)'
       ],
       photo: 'assets/macbooks/macbook-pro-13-m2-2022.jpg',
-      fallbackPhoto: 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6509/6509654_sd.jpg',
       badge: 'Apple M2 · Touch Bar',
-      ref: 'https://support.apple.com/en-us/111868'
     },
     {
       line: 'MacBook Pro',
@@ -520,9 +478,7 @@
         'Battery Life: 70Wh battery providing up to 18 hours of Apple TV playback · 1.6 kg (3.5 lbs)'
       ],
       photo: 'assets/macbooks/macbook-pro-14-m2-2023.jpg',
-      fallbackPhoto: 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6455/6455369_sd.jpg',
       badge: 'M2 Pro/Max · HDMI 2.1 8K',
-      ref: 'https://support.apple.com/en-us/111864'
     },
     {
       line: 'MacBook Pro',
@@ -543,9 +499,7 @@
         'Dimensions & Weight: Precision CNC aluminum chassis · 2.15 kg (4.7 lbs)'
       ],
       photo: 'assets/macbooks/macbook-pro-16-m2-2023.jpg',
-      fallbackPhoto: 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6550/6550202_sd.jpg',
       badge: '16.2" M2 Max · 22h Battery',
-      ref: 'https://support.apple.com/en-us/111863'
     },
     {
       line: 'MacBook Pro',
@@ -566,9 +520,7 @@
         'Battery Life: 70Wh/72.4Wh battery offering up to 22 hours of movie playback · 1.55 kg - 1.62 kg'
       ],
       photo: 'assets/macbooks/macbook-pro-14-m3-2023.jpg',
-      fallbackPhoto: 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6568/6568121_sd.jpg',
       badge: 'Space Black · M3 Family',
-      ref: 'https://support.apple.com/en-us/111861'
     },
     {
       line: 'MacBook Pro',
@@ -589,9 +541,7 @@
         'Battery & Power: 100Wh battery (up to 22 hours) · 140W USB-C GaN fast adapter · 2.14 kg (4.7 lbs)'
       ],
       photo: 'assets/macbooks/macbook-pro-16-m3-2023.jpg',
-      fallbackPhoto: 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6568/6568113_sd.jpg',
       badge: '16.2" M3 Max · 128GB RAM',
-      ref: 'https://support.apple.com/en-us/111862'
     },
     {
       line: 'MacBook Pro',
@@ -612,9 +562,7 @@
         'Battery Life: Up to 24 hours of battery life (the longest ever in a 14-inch Mac) · 1.55 kg - 1.62 kg'
       ],
       photo: 'assets/macbooks/macbook-pro-14-m4-2024.jpg',
-      fallbackPhoto: 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6602/6602741_sd.jpg',
       badge: 'Thunderbolt 5 · 24h Battery',
-      ref: 'https://www.apple.com/macbook-pro/'
     },
     {
       line: 'MacBook Pro',
@@ -635,9 +583,7 @@
         'Battery & Power: 100Wh battery (up to 24 hours of continuous playback) · 140W fast GaN adapter · 2.14 kg'
       ],
       photo: 'assets/macbooks/macbook-pro-16-m4-2024.jpg',
-      fallbackPhoto: 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6602/6602738_sd.jpg',
       badge: '16.2" M4 Max · Thunderbolt 5',
-      ref: 'https://www.apple.com/macbook-pro/'
     },
     {
       line: 'MacBook Pro',
@@ -659,9 +605,7 @@
         'Battery: Up to 22 hours of video streaming; fast-charge capable with a compatible USB-C power adapter'
       ],
       photo: 'assets/macbooks/macbook-pro-14-m5-pro-2026.jpg',
-      fallbackPhoto: 'https://www.apple.com/newsroom/images/2026/03/apple-introduces-macbook-pro-with-all-new-m5-pro-and-m5-max/article/Apple-MacBook-Pro-M5-Pro-and-M5-Max-Capture-One-260303_big.jpg.large.jpg',
       badge: 'M5 Pro · Thunderbolt 5',
-      ref: 'https://www.apple.com/macbook-pro/specs/'
     },
     {
       line: 'MacBook Pro',
@@ -683,9 +627,7 @@
         'Battery: Up to 24 hours of video streaming; fast-charge capable with a compatible USB-C power adapter'
       ],
       photo: 'assets/macbooks/macbook-pro-16-m5-pro-2026.jpg',
-      fallbackPhoto: 'https://www.apple.com/newsroom/images/2026/03/apple-introduces-macbook-pro-with-all-new-m5-pro-and-m5-max/article/Apple-MacBook-Pro-M5-Pro-and-M5-Max-LM-Studio-and-Autodesk-Maya-260303_big.jpg.large.jpg',
       badge: '16.2" M5 Pro · Thunderbolt 5',
-      ref: 'https://www.apple.com/macbook-pro/specs/'
     },
     {
       line: 'MacBook Pro',
@@ -707,12 +649,12 @@
         'Battery: Up to 24 hours of video streaming; fast-charge capable with a compatible USB-C power adapter'
       ],
       photo: 'assets/macbooks/macbook-pro-14-m6-2026.jpg',
-      fallbackPhoto: 'https://www.apple.com/newsroom/images/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/article/Apple-MacBook-Pro-14-in-with-M6-hero-261027_big.jpg.large.jpg',
       badge: 'New 2026 · M6',
-      ref: 'https://www.apple.com/macbook-pro/specs/'
     }
   ];
 
+  // Expose MacBook data before the catalog-only early return so the standalone
+  // specifications page can look up its selected model too.
   window.macbookProducts = macbookProducts;
   window.GMAX_PRODUCT_DATA = window.GMAX_PRODUCT_DATA || {};
   window.GMAX_PRODUCT_DATA.macbook = { products: macbookProducts };
@@ -732,7 +674,6 @@
     return `order.html?kind=macbook&brand=Apple&category=${encodeURIComponent(mac.line)}&model=${encodeURIComponent(mac.model)}&size=${encodeURIComponent(mac.screenExact)}&options=${encodeURIComponent(defaultConfigs)}`;
   };
 
-  // DOM Elements
   const searchInput = document.getElementById('computer-search');
   const lineFilters = document.getElementById('computer-line-filters');
   const chipFilters = document.getElementById('computer-chip-filters');
@@ -762,8 +703,9 @@
   function renderFilterGroup(container, items, datasetKey, selectedVal) {
     if (!container) return;
     container.innerHTML = items.map(item => {
-      const active = item.toLowerCase() === selectedVal.toLowerCase() ? ' active' : '';
-      return `<button type="button" class="appliance-filter${active}" data-${datasetKey}="${safe(item)}">${safe(item)}</button>`;
+      const isActive = item.toLowerCase() === selectedVal.toLowerCase();
+      const active = isActive ? ' active' : '';
+      return `<button type="button" class="appliance-filter${active}" data-${datasetKey}="${safe(item)}" aria-pressed="${isActive}">${safe(item)}</button>`;
     }).join('');
   }
 
@@ -808,7 +750,7 @@
         <figure class="appliance-photo">
           <a class="macbook-spec-toggle" href="macbook-specifications.html?model=${macbookProducts.indexOf(mac)}" target="_blank" rel="noopener" aria-label="Open specifications for ${safe(mac.model)} in a new tab">
             <div class="appliance-image">
-              <img src="${safe(mac.photo)}" alt="${safe(mac.model)}" loading="lazy" onerror="if(this.src!=='${safe(mac.fallbackPhoto)}'){this.src='${safe(mac.fallbackPhoto)}';}">
+              <img src="${safe(mac.photo)}" alt="${safe(mac.model)}" loading="lazy" onerror="this.remove()">
             </div>
           </a>
         </figure>
@@ -867,5 +809,478 @@
     }
 
     render();
+  }
+
+  // Each generation is listed as its own model with its own published configuration options.
+  const surfaceProducts = [
+    {family:'Surface Pro',model:'Surface Pro 3',photo:'assets/computers/surface/surface-pro-11.jpg',summary:'12-inch detachable 2-in-1 with 3:2 ClearType display.',specs:['Display: 12-inch, 2160 × 1440','Processor: 4th Gen Intel Core i3, i5 or i7','Memory/storage: 4GB with 64/128GB; 8GB with 256/512GB','Graphics: Intel HD Graphics, varies by processor','Ports: USB 3.0, Mini DisplayPort, microSD']},
+    {family:'Surface Pro',model:'Surface Pro 4',photo:'assets/computers/surface/surface-pro-11.jpg',summary:'12.3-inch PixelSense detachable with a higher-resolution screen.',specs:['Display: 12.3-inch, 2736 × 1824','Processor options: Core m3-6Y30; Core i5-6300U; Core i7-6650U (6th Gen)','Memory: 4GB, 8GB or 16GB','Storage: SSD options from 128GB to 1TB','Graphics by processor: HD Graphics 515 (m3), HD Graphics 520 (i5), Iris Graphics 540 (i7)']},
+    {family:'Surface Pro',model:'Surface Pro (5th Gen)',photo:'assets/computers/surface/surface-pro-11.jpg',summary:'2017 Surface Pro with 7th Gen Intel processor options.',specs:['Display: 12.3-inch PixelSense, 2736 × 1824','Processor: 7th Gen Intel Core m3, i5 or i7','Memory: 4GB, 8GB or 16GB','Storage: SSD options from 128GB to 1TB','Graphics: Intel HD 615 or Iris Plus 640, by CPU']},
+    {family:'Surface Pro',model:'Surface Pro 6',photo:'assets/computers/surface/surface-pro-11.jpg',summary:'12.3-inch 2-in-1 updated with 8th Gen Intel quad-core processors.',specs:['Display: 12.3-inch PixelSense, 2736 × 1824','Processor: 8th Gen Intel Core i5 or i7','Memory: 8GB or 16GB','Storage: SSD options from 128GB to 1TB','Graphics: Intel UHD 620 (i5) or Iris Plus 640 (i7)']},
+    {family:'Surface Pro',model:'Surface Pro 7',photo:'assets/computers/surface/surface-pro-11.jpg',summary:'12.3-inch 2-in-1 with USB-C and 10th Gen Intel processors.',specs:['Display: 12.3-inch PixelSense, 2736 × 1824','Processor: 10th Gen Intel Core i3, i5 or i7','Memory: 4GB, 8GB or 16GB','Storage: removable SSD options from 128GB to 1TB','Graphics: Intel UHD (i3) or Iris Plus (i5/i7)']},
+    {family:'Surface Pro',model:'Surface Pro 7+',photo:'assets/computers/surface/surface-pro-11.jpg',summary:'Business refresh with 11th Gen Intel and a removable SSD.',specs:['Display: 12.3-inch PixelSense, 2736 × 1824','Processor: 11th Gen Intel Core i3, i5 or i7','Memory: 8GB, 16GB or 32GB','Storage: removable SSD options from 128GB to 1TB','Graphics: Intel UHD (i3) or Iris Xe (i5/i7)']},
+    {family:'Surface Pro',model:'Surface Pro 8',photo:'assets/computers/surface/surface-pro-11.jpg',summary:'Redesigned 13-inch Pro with thinner bezels and a 120Hz display.',specs:['Display: 13-inch PixelSense Flow, 2880 × 1920, up to 120Hz','Processor: 11th Gen Intel Core i5 or i7','Memory: 8GB, 16GB or 32GB','Storage: removable SSD options from 128GB to 1TB','Graphics: Intel Iris Xe']},
+    {family:'Surface Pro',model:'Surface Pro 9',photo:'assets/computers/surface/surface-pro-11.jpg',summary:'13-inch Pro offered in Intel and 5G ARM versions.',specs:['Display: 13-inch PixelSense Flow, 2880 × 1920, up to 120Hz','Processor: Intel Core i5-1235U/i7-1255U; 5G version uses Microsoft SQ3','Memory: 8/16/32GB (Intel); 8/16GB (SQ3)','Storage: removable SSD options from 128GB to 1TB','Graphics: Intel Iris Xe or Qualcomm Adreno, by version']},
+    {family:'Surface Pro',model:'Surface Pro 10 for Business',photo:'assets/computers/surface/surface-pro-11.jpg',summary:'Commercial 13-inch Pro with Intel Core Ultra processors.',specs:['Display: 13-inch PixelSense Flow, 2880 × 1920, up to 120Hz','Processor: Intel Core Ultra 5 135U or Core Ultra 7 165U','Memory: 8GB, 16GB or 32GB','Storage: removable SSD options from 256GB to 1TB','Graphics: Intel Graphics']},
+    {family:'Surface Pro',model:'Surface Pro (11th Edition)',photo:'assets/computers/surface/surface-pro-11.jpg',summary:'13-inch Copilot+ 2-in-1 in Snapdragon and business Intel editions.',specs:['Display: 13-inch PixelSense Flow, 2880 × 1920, up to 120Hz','Processor: Snapdragon X Plus/X Elite; business Intel Core Ultra 5 236V/238V or Ultra 7 266V/268V','Memory: configuration-dependent, up to 32GB','Storage: removable SSD, configuration-dependent','Graphics: Qualcomm Adreno or Intel Arc, by processor']},
+    {family:'Surface Laptop',model:'Surface Laptop 2',photo:'assets/computers/surface/surface-laptop-7.jpg',summary:'13.5-inch clamshell with separate Core i5 and i7 configurations.',specs:['Display: 13.5-inch PixelSense, 2256 × 1504','Core i5 configuration: 8th Gen i5-8250U with Intel UHD Graphics 620','Core i7 configuration: 8th Gen i7-8650U with Intel UHD Graphics 620','Memory options: 8GB or 16GB','Storage options: 128GB, 256GB, 512GB or 1TB SSD']},
+    {family:'Surface Laptop',model:'Surface Laptop 3',photo:'assets/computers/surface/surface-laptop-7.jpg',summary:'13.5-inch and 15-inch versions with generation-specific Intel or AMD options.',specs:['Display: 13.5-inch (2256 × 1504) or 15-inch (2496 × 1664)','Processor: 10th Gen Intel Core i5/i7 (13.5-inch); AMD Ryzen 5/7 Surface Edition (15-inch consumer)','Memory: 8GB or 16GB','Storage: removable SSD; capacity varies by configuration','Graphics: Intel Iris Plus or Radeon Vega, by version']},
+    {family:'Surface Laptop',model:'Surface Laptop 4',photo:'assets/computers/surface/surface-laptop-7.jpg',summary:'13.5-inch and 15-inch models with Intel or AMD Ryzen configurations.',specs:['Display: 13.5-inch (2256 × 1504) or 15-inch (2496 × 1664)','Processor: 11th Gen Intel Core i5/i7 or AMD Ryzen 5/7 Microsoft Surface Edition','Memory: 8GB, 16GB or 32GB, depending on model','Storage: removable SSD options from 256GB to 1TB','Graphics: Intel Iris Xe or AMD Radeon, by version']},
+    {family:'Surface Laptop',model:'Surface Laptop 5',photo:'assets/computers/surface/surface-laptop-7.jpg',summary:'13.5-inch or 15-inch premium laptop with 12th Gen Intel processors.',specs:['Display: 13.5-inch (2256 × 1504) or 15-inch (2496 × 1664)','Processor: 12th Gen Intel Core i5 or i7','Memory: 8GB, 16GB or 32GB','Storage: removable SSD options from 256GB to 1TB','Graphics: Intel Iris Xe']},
+    {family:'Surface Laptop',model:'Surface Laptop 6 for Business',photo:'assets/computers/surface/surface-laptop-7.jpg',summary:'Business laptop in 13.5-inch and 15-inch sizes with Intel Core Ultra.',specs:['Display: 13.5-inch or 15-inch PixelSense touchscreen','Processor: Intel Core Ultra 5 135H or Core Ultra 7 165H','Memory: 8GB, 16GB or 32GB','Storage: removable SSD, configuration-dependent','Graphics: Intel Arc or Intel Graphics, by CPU']},
+    {family:'Surface Laptop',model:'Surface Laptop (7th Edition)',photo:'assets/computers/surface/surface-laptop-7.jpg',summary:'Copilot+ laptop with Snapdragon X processors in two screen sizes.',specs:['Display: 13.8-inch (2304 × 1536) or 15-inch (2496 × 1664), up to 120Hz','Processor: Snapdragon X Plus or X Elite, configuration-dependent','Memory: 16GB or 32GB','Storage: removable SSD options from 256GB to 1TB','Graphics: Qualcomm Adreno GPU']},
+    {family:'Surface Book',model:'Surface Book (1st Gen)',photo:'assets/computers/surface/surface-book-3.jpg',summary:'Original 13.5-inch detachable Surface Book with optional discrete graphics base.',specs:['Display: 13.5-inch PixelSense, 3000 × 2000','Processor: 6th Gen Intel Core i5 or i7','Memory: 8GB or 16GB','Storage: SSD options from 128GB to 1TB','Graphics: Intel HD 520; selected base configurations add NVIDIA GeForce GPU']},
+    {family:'Surface Book',model:'Surface Book 2',photo:'assets/computers/surface/surface-book-3.jpg',summary:'13.5-inch or 15-inch detachable laptop with optional NVIDIA graphics.',specs:['Display: 13.5-inch (3000 × 2000) or 15-inch (3240 × 2160)','Processor: 7th Gen dual-core or 8th Gen quad-core Intel Core i5/i7, by SKU','Memory: 8GB or 16GB','Storage: SSD options from 256GB to 1TB','Graphics: Intel HD/UHD or NVIDIA GTX 1050/1060, by model']},
+    {family:'Surface Book',model:'Surface Book 3',photo:'assets/computers/surface/surface-book-3.jpg',summary:'13.5-inch or 15-inch detachable with 10th Gen Intel and NVIDIA graphics options.',specs:['Display: 13.5-inch (3000 × 2000) or 15-inch (3240 × 2160)','Processor: 10th Gen Intel Core i5-1035G7 or Core i7-1065G7','Memory: 8GB, 16GB or 32GB','Storage: 256GB, 512GB or 1TB SSD; selected 15-inch up to 2TB','Graphics: Iris Plus; optional GTX 1650/1660 Ti or Quadro RTX 3000, by SKU']},
+    {family:'Surface Laptop Studio',model:'Surface Laptop Studio (1st Gen)',photo:'assets/computers/surface/surface-laptop-studio-1.jpg',summary:'14.4-inch convertible creative laptop with 11th Gen Intel Core and optional NVIDIA graphics.',specs:['Display: 14.4-inch PixelSense Flow touchscreen, 2400 × 1600, up to 120Hz','Processor options: 11th Gen Intel Core i5-11300H or Core i7-11370H','Graphics: Intel Iris Xe (i5); GeForce RTX 3050 Ti 4GB or RTX A2000 4GB (i7 business models)','Memory: 16GB or 32GB LPDDR4x','Storage: removable SSD options from 256GB to 2TB','Connectivity: Wi-Fi 6, Bluetooth 5.1; 2 × Thunderbolt 4 USB-C, USB-A, headphone jack, Surface Connect','Battery/weight: up to 19 hours (Iris Xe) or 18 hours (NVIDIA); approx. 1.74–1.82kg']},
+    {family:'Surface Laptop Studio',model:'Surface Laptop Studio 2',photo:'assets/computers/surface/surface-laptop-studio-2.png',summary:'14.4-inch 120Hz creative laptop with 13th Gen Intel Core and RTX graphics options.',specs:['Display: 14.4-inch HDR PixelSense Flow touchscreen, 2400 × 1600, up to 120Hz','Processor: 13th Gen Intel Core i7-13700H (consumer) or Core i7-13800H (commercial)','Graphics options: Intel Iris Xe; GeForce RTX 4050 6GB; RTX 4060 8GB; RTX 2000 Ada 8GB','Memory: 16GB, 32GB or 64GB LPDDR5x','Storage: removable Gen 4 SSD options, 512GB, 1TB or 2TB','Connectivity: Wi-Fi 6E, Bluetooth 5.3; 2 × USB-C/USB4/Thunderbolt 4, USB-A, microSDXC, headphone jack, Surface Connect','Battery/weight: up to 19 hours (Iris Xe) or up to 18 hours (NVIDIA); approx. 1.89–1.98kg']},
+    {family:'Surface Studio',model:'Surface Studio (1st Gen)',photo:'assets/computers/surface/surface-studio-2-plus.jpg',summary:'28-inch adjustable all-in-one touchscreen desktop for creative work.',specs:['Display: 28-inch PixelSense, 4500 × 3000','Processor: 6th Gen Intel Core i5 or i7','Memory: 8GB, 16GB or 32GB','Storage: hybrid drive options vary by configuration','Graphics: NVIDIA GeForce GTX 965M or GTX 980M, by configuration']},
+    {family:'Surface Studio',model:'Surface Studio 2',photo:'assets/computers/surface/surface-studio-2-plus.jpg',summary:'28-inch adjustable all-in-one with upgraded display and graphics.',specs:['Display: 28-inch PixelSense, 4500 × 3000, 10-point multitouch','Processor: 7th Gen Intel Core i7-7820HQ','Memory: 16GB or 32GB','Storage: 1TB or 2TB SSD','Graphics: NVIDIA GeForce GTX 1060 6GB or GTX 1070 8GB']},
+    {family:'Surface Studio',model:'Surface Studio 2+',photo:'assets/computers/surface/surface-studio-2-plus.jpg',summary:'28-inch all-in-one updated with 11th Gen Intel and RTX graphics.',specs:['Display: 28-inch PixelSense, 4500 × 3000, 10-point multitouch','Processor: 11th Gen Intel Core i7-11370H','Memory: 32GB','Storage: 1TB SSD','Graphics: NVIDIA GeForce RTX 3060 Laptop GPU, 6GB']},
+  ];
+  const surfaceGrid = document.getElementById('surface-grid');
+  const surfaceSearch = document.getElementById('surface-search');
+  const surfaceFilters = document.getElementById('surface-family-filters');
+  const surfaceCount = document.getElementById('surface-count');
+
+  if (surfaceGrid && surfaceFilters) {
+    const surfaceFamilies = ['All Surface devices', ...new Set(surfaceProducts.map(item => item.family))];
+    let selectedSurfaceFamily = 'All Surface devices';
+
+    function renderSurfaceFilters() {
+      surfaceFilters.innerHTML = surfaceFamilies.map(family => {
+        const isActive = selectedSurfaceFamily === family;
+        const active = isActive ? ' active' : '';
+        return `<button type="button" class="appliance-filter${active}" data-surface-family="${safe(family)}" aria-pressed="${isActive}">${safe(family)}</button>`;
+      }).join('');
+    }
+
+    function renderSurface() {
+      const query = (surfaceSearch ? surfaceSearch.value : '').trim().toLowerCase();
+      const visible = surfaceProducts.filter(item => {
+        const haystack = `${item.family} ${item.model} ${item.summary} ${item.specs.join(' ')}`.toLowerCase();
+        return (selectedSurfaceFamily === 'All Surface devices' || item.family === selectedSurfaceFamily) && (!query || haystack.includes(query));
+      });
+      if (surfaceCount) surfaceCount.textContent = `Showing ${visible.length} of ${surfaceProducts.length} Microsoft Surface models`;
+      surfaceGrid.innerHTML = visible.map(item => {
+        const configOptions = item.specs.filter(spec => /^(?:Processor|Graphics|Core i\d)/i.test(spec));
+        const detailQuery = new URLSearchParams({ family: item.family, model: item.model, photo: item.photo, summary: item.summary, specs: JSON.stringify(item.specs), orderOptions: configOptions.join('|') });
+        const detailsUrl = `surface-details.html?${detailQuery.toString()}`;
+        const summary = item.specs.slice(0, 3).join(' · ');
+        return `<article class="appliance-card surface-machine-card">
+          <a class="appliance-photo surface-photo-link" href="${detailsUrl}" aria-label="View ${safe(item.model)} specifications"><div class="appliance-image"><img src="${safe(item.photo)}" alt="Microsoft ${safe(item.model)}" loading="lazy"></div></a>
+          <div class="appliance-card-content">
+            <div class="appliance-brand-line"><span>Microsoft</span><small>${safe(item.family)}</small></div>
+            <h3>${safe(item.model)}</h3>
+            <p class="appliance-summary">${safe(summary)}</p>
+            <a class="tv-order-button product-spec-button catalog-centered-button" href="${detailsUrl}">ORDER NOW <span>↗</span></a>
+          </div>
+        </article>`;
+      }).join('');
+      let empty = document.getElementById('no-surface-results');
+      if (!empty) {
+        empty = document.createElement('p');
+        empty.className = 'appliance-empty';
+        empty.id = 'no-surface-results';
+        empty.textContent = 'No Surface models match your search. Try another model name.';
+        surfaceGrid.after(empty);
+      }
+      surfaceGrid.hidden = visible.length === 0;
+      empty.hidden = visible.length > 0;
+    }
+
+    renderSurfaceFilters();
+    surfaceFilters.addEventListener('click', event => {
+      const button = event.target.closest('[data-surface-family]');
+      if (!button) return;
+      selectedSurfaceFamily = button.dataset.surfaceFamily;
+      renderSurfaceFilters();
+      renderSurface();
+    });
+    if (surfaceSearch) surfaceSearch.addEventListener('input', renderSurface);
+    renderSurface();
+  }
+
+  const gamingProducts = [
+    {
+      brand: 'Alienware', model: 'Alienware m15 R6', gpu: 'RTX 3070', photo: 'assets/computers/gaming/alienware.png',
+      specs: [
+        ['Processor', '11th Gen Intel Core i7-11800H, 8 cores / 16 threads (other CPU options varied by SKU)'],
+        ['Operating system', 'Windows 11 Home or Pro; originally shipped with Windows 10 options'],
+        ['Graphics', 'NVIDIA GeForce RTX 3070 Laptop GPU · 8GB GDDR6'],
+        ['Display', '15.6-inch FHD (1920 × 1080), 165Hz, anti-glare, 300 nits, 100% sRGB (other panel options varied by SKU)'],
+        ['Memory', '16GB DDR4-3200 (2 × 8GB); upgrade configurations vary'],
+        ['Storage', '1TB NVMe SSD; m15 R6 supports M.2 SSD storage'],
+        ['Wireless', 'Wi-Fi 6 (802.11ax), Bluetooth'],
+        ['Ports', 'Thunderbolt 4, USB-C, 3 × USB-A, HDMI 2.1, Mini DisplayPort, Ethernet, headset jack'],
+        ['Battery and size', '56Wh or 86Wh battery, depending on configuration · approximately 2.42kg · 15.6-inch chassis']
+      ]
+    },
+    {
+      brand: 'Alienware', model: 'Alienware 16 Aurora (AC16250)', gpu: 'RTX 5050', photo: 'assets/computers/gaming/alienware.png',
+      specs: [
+        ['Processor', 'Intel Core 7 240H · 10 cores · up to 5.2GHz'],
+        ['Operating system', 'Windows 11 Home'],
+        ['Graphics', 'NVIDIA GeForce RTX 5050 Laptop GPU · 8GB GDDR7'],
+        ['Display', '16-inch WQXGA (2560 × 1600), 120Hz, 300 nits, 100% sRGB, ComfortView Plus'],
+        ['Memory', '16GB DDR5-5600 (2 × 8GB); selected configurations offer 32GB'],
+        ['Storage', '512GB or 1TB PCIe Gen 4 NVMe SSD'],
+        ['Wireless', 'MediaTek Wi-Fi 7, 2 × 2 MU-MIMO, Bluetooth'],
+        ['Ports', '2 × USB-A, 2 × USB-C (DisplayPort; one with Power Delivery), HDMI 2.1, Gigabit Ethernet, audio jack'],
+        ['Battery and size', '96Wh battery · starting weight 2.49kg · 356.98 × 265.43 × 22.70mm']
+      ]
+    },
+    {
+      brand: 'Alienware', model: 'Alienware 16 Aurora (AC16250)', gpu: 'RTX 5060', photo: 'assets/computers/gaming/alienware.png',
+      specs: [
+        ['Processor', 'Intel Core 7 240H · 10 cores · up to 5.2GHz'],
+        ['Operating system', 'Windows 11 Home'],
+        ['Graphics', 'NVIDIA GeForce RTX 5060 Laptop GPU · 8GB GDDR7'],
+        ['Display', '16-inch WQXGA (2560 × 1600), 120Hz, 300 nits, 100% sRGB, ComfortView Plus'],
+        ['Memory', '16GB DDR5-5600 (2 × 8GB); selected configurations offer 32GB'],
+        ['Storage', '512GB or 1TB PCIe Gen 4 NVMe SSD'],
+        ['Wireless', 'MediaTek Wi-Fi 7, 2 × 2 MU-MIMO, Bluetooth'],
+        ['Ports', '2 × USB-A, 2 × USB-C (DisplayPort; one with Power Delivery), HDMI 2.1, Gigabit Ethernet, audio jack'],
+        ['Battery and size', '96Wh battery · starting weight 2.49kg · 356.98 × 265.43 × 22.70mm']
+      ]
+    },
+    ...[
+      { gpu: 'RTX 3050', graphics: '4GB GDDR6 · up to 80W (95W with Dynamic Boost)', photo: 'assets/computers/gaming/asus-rog.jpg' },
+      { gpu: 'RTX 3050 Ti', graphics: '4GB GDDR6 · up to 80W (95W with Dynamic Boost)', photo: 'assets/computers/gaming/asus-rog.jpg' },
+      { gpu: 'RTX 3060', graphics: '6GB GDDR6 · up to 115W (130W with Dynamic Boost)', photo: 'assets/computers/gaming/asus-rog.jpg' },
+      { gpu: 'RTX 3070', graphics: '8GB GDDR6 · up to 115W (130W with Dynamic Boost)', photo: 'assets/computers/gaming/asus-rog.jpg' }
+    ].map(({ gpu, graphics, photo }) => ({
+      brand: 'ASUS ROG', model: 'ROG Strix G15 (2021, G513)', gpu, photo,
+      specs: [
+        ['Processor', 'AMD Ryzen 7 4800H / Ryzen 7 5800H / Ryzen 9 5900HX, depending on configuration'],
+        ['Operating system', 'Windows 10 Home or Windows 11 Home, depending on SKU'],
+        ['Graphics', `NVIDIA GeForce ${gpu} Laptop GPU · ${graphics}`],
+        ['Display', '15.6-inch FHD (1920 × 1080), 144Hz or 300Hz; selected configurations offer QHD 165Hz'],
+        ['Memory', 'DDR4-3200 SO-DIMM · up to 32GB · two memory slots'],
+        ['Storage', '512GB or 1TB PCIe Gen 3 NVMe SSD · two M.2 slots'],
+        ['Wireless', 'Dual-band Wi-Fi 6, Bluetooth 5.1'],
+        ['Ports', 'USB-C 3.2 Gen 2 (DisplayPort/Power Delivery/G-SYNC), 3 × USB-A, HDMI 2.0b, Gigabit Ethernet, 3.5mm audio'],
+        ['Battery and size', '56Wh or 90Wh battery, depending on SKU · approximately 2.1–2.3kg']
+      ]
+    })),
+    ...[
+      { gpu: 'RTX 4060', graphics: '8GB GDDR6 · up to 140W', photo: 'assets/computers/gaming/asus-rog.jpg' },
+      { gpu: 'RTX 4070', graphics: '8GB GDDR6 · up to 140W', photo: 'assets/computers/gaming/asus-rog.jpg' }
+    ].map(({ gpu, graphics, photo }) => ({
+      brand: 'ASUS ROG', model: 'ROG Strix G16 (2023, G614)', gpu, photo,
+      specs: [
+        ['Processor', '13th Gen Intel Core i7-13650HX or Core i9-13980HX, depending on SKU'],
+        ['Operating system', 'Windows 11 Home or Pro, depending on SKU'],
+        ['Graphics', `NVIDIA GeForce ${gpu} Laptop GPU · ${graphics}`],
+        ['Display', '16-inch 16:10 ROG Nebula IPS display · up to QHD+ (2560 × 1600), 240Hz, 3ms, 100% DCI-P3'],
+        ['Memory', 'DDR5-4800 SO-DIMM · up to 32GB · dual-channel, two slots'],
+        ['Storage', 'PCIe Gen 4 NVMe M.2 SSD · configurations up to 2TB · two M.2 slots'],
+        ['Wireless', 'Tri-band Wi-Fi 6E, Bluetooth 5.2'],
+        ['Ports', 'USB-C with DisplayPort/Power Delivery, USB-C, USB-A, HDMI 2.1, 2.5Gb Ethernet, 3.5mm audio'],
+        ['Battery and size', '90Wh battery · approximately 2.5kg · 16-inch chassis']
+      ]
+    })),
+    ...[
+      { gpu: 'RTX 4080', graphics: '12GB GDDR6 · up to 175W', photo: 'assets/computers/gaming/asus-rog.jpg' },
+      { gpu: 'RTX 4090', graphics: '16GB GDDR6 · up to 175W', photo: 'assets/computers/gaming/asus-rog.jpg' }
+    ].map(({ gpu, graphics, photo }) => ({
+      brand: 'ASUS ROG', model: 'ROG Strix SCAR 16 (2024, G634)', gpu, photo,
+      specs: [
+        ['Processor', 'Intel Core i9-14900HX · 24 cores / 32 threads'],
+        ['Operating system', 'Windows 11 Pro'],
+        ['Graphics', `NVIDIA GeForce ${gpu} Laptop GPU · ${graphics}`],
+        ['Display', '16-inch 2.5K (2560 × 1600) Mini LED Nebula HDR, 240Hz, 3ms, G-SYNC, 100% DCI-P3'],
+        ['Memory', 'DDR5 SO-DIMM · up to 64GB · dual-channel, two slots'],
+        ['Storage', '1TB PCIe Gen 4 NVMe M.2 SSD · two M.2 slots'],
+        ['Wireless', 'Tri-band Wi-Fi 6E, Bluetooth 5.3'],
+        ['Ports', 'Thunderbolt 4, USB-C with DisplayPort/Power Delivery, 2 × USB-A, 2.5Gb Ethernet, HDMI 2.1, 3.5mm audio'],
+        ['Battery and size', '90Wh battery · 330W adapter · approximately 2.65kg']
+      ]
+    })),
+    {
+      brand: 'ASUS ROG', model: 'ROG Strix G16 (2026, G615)', gpu: 'RTX 5070', photo: 'assets/computers/gaming/asus-rog.jpg',
+      specs: [
+        ['Processor', 'Intel Core Ultra 9 290HX Plus · 24 cores / 24 threads · integrated AI Boost NPU'],
+        ['Operating system', 'Windows 11 Home'],
+        ['Graphics', 'NVIDIA GeForce RTX 5070 Laptop GPU · 8GB GDDR7 · up to 115W'],
+        ['Display', '16-inch 2.5K (2560 × 1600) 16:10 IPS, 300Hz maximum, 3ms, 100% DCI-P3'],
+        ['Memory', 'DDR5 SO-DIMM; capacity and speed depend on regional configuration'],
+        ['Storage', 'PCIe NVMe M.2 SSD; capacity depends on regional configuration'],
+        ['Wireless', 'Wi-Fi 7 and Bluetooth, depending on regional SKU'],
+        ['Ports', 'USB-C / USB4, USB-A, HDMI 2.1, Ethernet, 3.5mm audio; port configuration varies by region'],
+        ['Battery and size', 'Gaming-laptop chassis; exact battery and weight vary by configuration']
+      ]
+    },
+    {
+      brand: 'ASUS ROG', model: 'ROG Strix G16 (2025 AMD, G614)', gpu: 'RTX 5070 Ti', photo: 'assets/computers/gaming/asus-rog.jpg',
+      specs: [
+        ['Processor', 'Up to AMD Ryzen 9 9955HX3D · 16 cores / 32 threads'],
+        ['Operating system', 'Windows 11 Home'],
+        ['Graphics', 'NVIDIA GeForce RTX 5070 Ti Laptop GPU · 12GB GDDR7 · up to 140W'],
+        ['Display', '16-inch 2.5K ROG Nebula, 240Hz, 3ms, 100% DCI-P3, 16:10'],
+        ['Memory', 'Up to 32GB DDR5-5600'],
+        ['Storage', 'PCIe Gen 4 SSD up to 2TB; one slot supports a PCIe Gen 5 drive'],
+        ['Wireless', 'Wi-Fi 6E'],
+        ['Ports', '2 × USB-C / USB4, 2 × USB-A, HDMI 2.1, Gigabit Ethernet, 3.5mm audio'],
+        ['Battery and size', '90Wh battery · approximately 2.5kg']
+      ]
+    },
+    {
+      brand: 'ASUS ROG', model: 'ROG Strix SCAR 16 (2025, G635)', gpu: 'RTX 5090', photo: 'assets/computers/gaming/asus-rog.jpg',
+      specs: [
+        ['Processor', 'Intel Core Ultra 9 275HX · 24 cores / 24 threads'],
+        ['Operating system', 'Windows 11 Home or Pro, depending on SKU'],
+        ['Graphics', 'NVIDIA GeForce RTX 5090 Laptop GPU · 24GB GDDR7 · up to 175W'],
+        ['Display', '16-inch 2.5K (2560 × 1600) 16:10 display, 240Hz, 3ms, 100% DCI-P3; Mini LED on select configurations'],
+        ['Memory', 'DDR5-5600 SO-DIMM · 32GB standard on selected SKU · up to 64GB'],
+        ['Storage', '1TB or 2TB PCIe Gen 4 NVMe M.2 SSD, depending on SKU'],
+        ['Wireless', 'Tri-band Wi-Fi 7, Bluetooth 5.4'],
+        ['Ports', 'USB-C / Thunderbolt, USB-A, HDMI 2.1, Ethernet, 3.5mm audio'],
+        ['Battery and size', '90Wh battery · 380W adapter · approximately 2.8kg']
+      ]
+    }
+  ];
+  // Manufacturer-specific laptop SKUs. Each variant stores its own specification sheet.
+  function addGamingFamily({ brand, model, photo, variants }) {
+    variants.forEach(variant => gamingProducts.push({
+      brand, model, gpu: variant.gpu, photo,
+      specs: [
+        ['Exact SKU', variant.sku],
+        ['Processor', variant.cpu],
+        ['Operating system', variant.os || 'Windows 11 Home (regional SKU may vary)'],
+        ['Graphics', variant.graphics],
+        ['Display', variant.display],
+        ['Memory', variant.memory],
+        ['Storage', variant.storage],
+        ['Wireless', variant.wireless],
+        ['Ports', variant.ports],
+        ['Camera, audio and keyboard', variant.extras],
+        ['Power and chassis', variant.power]
+      ]
+    }));
+  }
+
+  addGamingFamily({
+    brand: 'ASUS TUF', model: 'TUF Gaming A15 (FA507, 2023)', photo: 'assets/computers/gaming/asus-tuf.jpg',
+    variants: [
+      { gpu: 'RTX 4050', sku: 'FA507NUR', cpu: 'AMD Ryzen 7 7435HS, 8 cores / 16 threads, up to 4.5GHz', graphics: 'GeForce RTX 4050 Laptop GPU · 6GB GDDR6 · up to 140W (115W + 25W Dynamic Boost)', display: '15.6-inch FHD IPS, 144Hz, 100% sRGB, G-SYNC', memory: '16GB DDR5-4800 SO-DIMM; up to 64GB', storage: '512GB PCIe 4.0 NVMe M.2 SSD; two M.2 slots', wireless: 'Wi-Fi 6, Bluetooth (version varies by regional SKU)', ports: 'HDMI 2.1, 2 USB-A, 2 USB-C (DisplayPort; one supports PD), RJ45, 3.5mm audio', extras: '720p camera, Dolby Atmos, two speakers, one-zone RGB backlit keyboard', power: '90Wh battery; 200W adapter; 2.2kg class' },
+      { gpu: 'RTX 4060', sku: 'FA507NVR', cpu: 'AMD Ryzen 7 7435HS, 8 cores / 16 threads, up to 4.5GHz', graphics: 'GeForce RTX 4060 Laptop GPU · 8GB GDDR6 · up to 140W (115W + 25W Dynamic Boost)', display: '15.6-inch FHD IPS, 144Hz, 100% sRGB, G-SYNC', memory: '16GB DDR5-4800 SO-DIMM; up to 64GB', storage: '512GB PCIe 4.0 NVMe M.2 SSD; two M.2 slots', wireless: 'Wi-Fi 6, Bluetooth (version varies by regional SKU)', ports: 'HDMI 2.1, 2 USB-A, 2 USB-C (DisplayPort; one supports PD), RJ45, 3.5mm audio', extras: '720p camera, Dolby Atmos, two speakers, one-zone RGB backlit keyboard', power: '90Wh battery; 200W adapter; 2.2kg class' }
+    ]
+  });
+  addGamingFamily({
+    brand: 'ASUS TUF', model: 'TUF Gaming A15 (FA507, 2024)', photo: 'assets/computers/gaming/asus-tuf.jpg',
+    variants: [{ gpu: 'RTX 4070', sku: 'FA507UI', cpu: 'AMD Ryzen 9 8945H, 8 cores / 16 threads, up to 5.2GHz', graphics: 'GeForce RTX 4070 Laptop GPU · 8GB GDDR6 · up to 140W (115W + 25W Dynamic Boost)', display: '15.6-inch QHD (2560 × 1440) IPS, 165Hz, 100% DCI-P3, G-SYNC, MUX Switch, Advanced Optimus', memory: '16GB DDR5-5600 (2 × 8GB); up to 32GB', storage: '1TB PCIe 4.0 NVMe M.2 SSD; second M.2 slot available', wireless: 'Wi-Fi 6E, Bluetooth 5.3', ports: 'USB4 Type-C, USB-C 3.2 Gen 2, 2 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '720p camera, Dolby Atmos, two speakers, RGB backlit keyboard', power: '90Wh battery; 240W adapter; 2.2kg class' }]
+  });
+  addGamingFamily({
+    brand: 'ASUS TUF', model: 'TUF Gaming F15 (FX507, 2023)', photo: 'assets/computers/gaming/asus-tuf.jpg',
+    variants: [
+      { gpu: 'RTX 4050', sku: 'FX507VU', cpu: '13th Gen Intel Core i7-13620H, 10 cores / 16 threads, up to 4.9GHz', graphics: 'GeForce RTX 4050 Laptop GPU · 6GB GDDR6 · up to 140W', display: '15.6-inch FHD IPS, 144Hz, G-SYNC, MUX Switch, Advanced Optimus', memory: '16GB DDR5-4800; two SO-DIMM slots, up to 64GB', storage: '512GB PCIe 4.0 NVMe M.2 SSD; two M.2 slots', wireless: 'Wi-Fi 6, Bluetooth 5.1/5.2 by SKU', ports: 'Thunderbolt 4, USB-C 3.2 Gen 2, 2 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '720p camera, Dolby Atmos, two speakers, one-zone RGB keyboard', power: '90Wh battery; 240W adapter; approximately 2.2kg' },
+      { gpu: 'RTX 4060', sku: 'FX507VV', cpu: '13th Gen Intel Core i7-13620H, 10 cores / 16 threads, up to 4.9GHz', graphics: 'GeForce RTX 4060 Laptop GPU · 8GB GDDR6 · up to 140W (115W + 25W Dynamic Boost)', display: '15.6-inch FHD IPS, 144Hz, G-SYNC, MUX Switch, Advanced Optimus', memory: '16GB DDR5-4800; two SO-DIMM slots, up to 64GB', storage: '512GB PCIe 4.0 NVMe M.2 SSD; two M.2 slots', wireless: 'Wi-Fi 6, Bluetooth 5.1/5.2 by SKU', ports: 'Thunderbolt 4, USB-C 3.2 Gen 2, 2 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '720p camera, Dolby Atmos, two speakers, one-zone RGB keyboard', power: '90Wh battery; 240W adapter; approximately 2.2kg' },
+      { gpu: 'RTX 4070', sku: 'FX507VI', cpu: '13th Gen Intel Core i7-13620H, 10 cores / 16 threads, up to 4.9GHz', graphics: 'GeForce RTX 4070 Laptop GPU · 8GB GDDR6 · up to 140W (115W + 25W Dynamic Boost)', display: '15.6-inch FHD IPS, 144Hz, 100% sRGB, G-SYNC, MUX Switch, Advanced Optimus', memory: '16GB DDR5-4800; two SO-DIMM slots, up to 64GB', storage: '512GB PCIe 4.0 NVMe M.2 SSD; two M.2 slots', wireless: 'Wi-Fi 6, Bluetooth 5.1/5.2 by SKU', ports: 'Thunderbolt 4, USB-C 3.2 Gen 2, 2 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '720p camera, Dolby Atmos, two speakers, one-zone RGB keyboard', power: '90Wh battery; 240W adapter; approximately 2.2kg' }
+    ]
+  });
+  addGamingFamily({
+    brand: 'ASUS TUF', model: 'TUF Gaming A16 (FA608, 2025)', photo: 'assets/computers/gaming/asus-tuf.jpg',
+    variants: [
+      { gpu: 'RTX 5050', sku: 'FA608UH', cpu: 'AMD Ryzen 7 260, 8 cores / 16 threads, up to 5.1GHz; XDNA NPU up to 16 TOPS', graphics: 'GeForce RTX 5050 Laptop GPU · 8GB GDDR7 · up to 115W Dynamic Boost', display: '16-inch WUXGA (1920 × 1200) IPS, 165Hz, 3ms, G-SYNC, MUX Switch, Advanced Optimus', memory: '16GB DDR5-5600; 2 SO-DIMM slots; up to 64GB', storage: '1TB PCIe 4.0 NVMe M.2 SSD; two M.2 slots', wireless: 'Wi-Fi 6E, Bluetooth 5.3', ports: 'USB4 Type-C, USB-C 3.2 Gen 2, 2 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '1080p camera, Dolby Atmos, two speakers, RGB backlit keyboard', power: '90Wh battery; 240W adapter; approximately 2.2kg' },
+      { gpu: 'RTX 5060', sku: 'FA608UM', cpu: 'AMD Ryzen 7 260, 8 cores / 16 threads, up to 5.1GHz; XDNA NPU up to 16 TOPS', graphics: 'GeForce RTX 5060 Laptop GPU · 8GB GDDR7 · up to 115W Dynamic Boost', display: '16-inch 2.5K (2560 × 1600) IPS, 165Hz, 3ms, G-SYNC, MUX Switch, Advanced Optimus', memory: '16GB DDR5-5600; 2 SO-DIMM slots; up to 64GB', storage: '512GB or 1TB PCIe 4.0 NVMe M.2 SSD; two M.2 slots', wireless: 'Wi-Fi 6E, Bluetooth 5.3', ports: 'USB4 Type-C, USB-C 3.2 Gen 2, 2 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '1080p camera, Dolby Atmos, two speakers, RGB backlit keyboard', power: '90Wh battery; 240W adapter; approximately 2.2kg' },
+      { gpu: 'RTX 5070', sku: 'FA608UP', cpu: 'AMD Ryzen 7 260, 8 cores / 16 threads, up to 5.1GHz; XDNA NPU up to 16 TOPS', graphics: 'GeForce RTX 5070 Laptop GPU · 8GB GDDR7 · up to 115W (100W + 15W Dynamic Boost)', display: '16-inch 2.5K (2560 × 1600) IPS, 165Hz, 3ms, G-SYNC, MUX Switch, Advanced Optimus', memory: '16GB DDR5-5600; 2 SO-DIMM slots; up to 64GB', storage: '512GB or 1TB PCIe 4.0 NVMe M.2 SSD; two M.2 slots', wireless: 'Wi-Fi 6E, Bluetooth 5.3', ports: 'USB4 Type-C, USB-C 3.2 Gen 2, 2 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '1080p camera, Dolby Atmos, two speakers, RGB backlit keyboard', power: '90Wh battery; 240W adapter; approximately 2.2kg' }
+    ]
+  });
+
+  // DOM Elements
+  addGamingFamily({
+    brand: 'ASUS TUF', model: 'TUF Gaming A15 (FA506NCR, RTX 3050)', photo: 'assets/computers/gaming/asus-tuf.jpg',
+    variants: [{ gpu: 'RTX 3050', sku: 'FA506NCR-HN044W', cpu: 'AMD Ryzen 7 7435HS, 8 cores / 16 threads, up to 4.5GHz', graphics: 'GeForce RTX 3050 Laptop GPU · 4GB GDDR6 · 60W, up to 75W with Dynamic Boost', display: '15.6-inch FHD IPS, 144Hz, 62.5% sRGB, Adaptive-Sync', memory: '16GB DDR5 (manufacturer configuration); two SO-DIMM slots, up to 64GB', storage: '512GB PCIe 4.0 NVMe M.2 SSD; two M.2 slots', wireless: 'Wi-Fi 6, Bluetooth 5.2', ports: 'USB-C with DisplayPort, 3 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '720p camera, two speakers with DTS processing, one-zone RGB keyboard', power: '48Wh battery; 180W adapter; 2.30kg' }]
+  });
+  addGamingFamily({
+    brand: 'ASUS TUF', model: 'TUF Gaming F15 (FX507ZC, RTX 3050)', photo: 'assets/computers/gaming/asus-tuf.jpg',
+    variants: [{ gpu: 'RTX 3050', sku: 'FX507ZC4-HN002W', cpu: '12th Gen Intel Core i7-12700H', graphics: 'GeForce RTX 3050 Laptop GPU · 4GB GDDR6 · up to 95W', display: '15.6-inch FHD IPS, 144Hz', memory: '16GB DDR4-3200 (manufacturer configuration); two SO-DIMM slots', storage: '512GB PCIe 3.0 NVMe M.2 SSD', wireless: 'Wi-Fi 6, Bluetooth', ports: 'USB-C, USB-A, HDMI, RJ45, 3.5mm audio', extras: '720p camera, stereo speakers, RGB backlit keyboard', power: '90Wh battery; adapter rating varies by regional SKU' }]
+  });
+  addGamingFamily({
+    brand: 'Acer', model: 'Nitro V 15 (ANV15-51)', photo: 'assets/computers/gaming/acer-nitro.webp',
+    variants: [
+      { gpu: 'RTX 3050', sku: 'ANV15-51-532J', cpu: 'Intel Core i5-13420H, 8 cores, up to 4.60GHz', graphics: 'GeForce RTX 3050 Laptop GPU · 6GB GDDR6', display: '15.6-inch FHD IPS, 144Hz', memory: '8GB DDR5; two slots; family supports up to 32GB', storage: '512GB PCIe NVMe SSD', wireless: 'Wi-Fi 6, Gigabit Ethernet, Bluetooth 5.1 or later', ports: 'Thunderbolt 4 USB-C, 3 USB-A, HDMI, RJ45, audio', extras: '720p webcam, stereo speakers with DTS:X Ultra, backlit keyboard', power: '57Wh battery; 135W adapter; 2.11kg' },
+      { gpu: 'RTX 4050', sku: 'ANV15-51-73B9', cpu: 'Intel Core i7-13620H, 10 cores, up to 4.9GHz', graphics: 'GeForce RTX 4050 Laptop GPU · 6GB GDDR6', display: '15.6-inch FHD IPS, 144Hz', memory: '16GB DDR5; two slots; up to 32GB', storage: '512GB PCIe NVMe SSD', wireless: 'Wi-Fi 6, Gigabit Ethernet, Bluetooth 5.1 or later', ports: 'Thunderbolt 4 USB-C, 3 USB-A, HDMI, RJ45, audio', extras: '720p webcam, stereo speakers, backlit keyboard', power: 'Battery configuration varies by SKU; 135W adapter; approximately 2.11kg' }
+    ]
+  });
+  addGamingFamily({
+    brand: 'Acer', model: 'Nitro 16 AMD (AN16-A91, 2026)', photo: 'assets/computers/gaming/acer-nitro.webp',
+    variants: [{ gpu: 'RTX 5070 Ti', sku: 'AN16-A91-R6YF', cpu: 'AMD Ryzen 9 9955HX3D, 16 cores / 32 threads', graphics: 'GeForce RTX 5070 Ti Laptop GPU · 12GB GDDR7 · up to 150W', display: '16-inch WQXGA (2560 × 1600) IPS, 240Hz, 100% DCI-P3, G-SYNC, Advanced Optimus', memory: '32GB DDR5-5600; maximum supported 32GB', storage: '1TB PCIe 4.0 NVMe SSD', wireless: 'Wi-Fi 6E, Bluetooth 5.3; 5 Gigabit Ethernet', ports: '2 USB4, 2 USB-A 3.2 Gen 2, USB-A 2.0, HDMI, RJ45, microSD, audio', extras: 'Microphone, two speakers, 4-zone RGB keyboard', power: '92Wh battery; 330W adapter; 2.40kg' }]
+  });
+  addGamingFamily({
+    brand: 'Acer Predator', model: 'Predator Helios 18 AI (PH18-73, 2025)', photo: 'assets/computers/gaming/acer-predator.png',
+    variants: [{ gpu: 'RTX 5090', sku: 'PH18-73 series', cpu: 'Up to Intel Core Ultra 9 275HX, 24 cores', graphics: 'GeForce RTX 5090 Laptop GPU · 24GB GDDR7 · up to 175W', display: '18-inch 16:10 Mini LED, up to 4K 120Hz / FHD 240Hz dual-mode, HDR 1000, 100% DCI-P3', memory: 'Up to 192GB DDR5-6400', storage: 'Up to 6TB PCIe Gen 5 NVMe across three M.2 slots', wireless: 'Killer Wi-Fi 7, Bluetooth 5.4, Killer Ethernet', ports: '2 Thunderbolt 5, 3 USB-A, HDMI 2.1, SD reader, RJ45, 3.5mm audio', extras: 'FHD IR webcam, 6-speaker DTS:X Ultra audio, per-key RGB MagKey keyboard', power: '99Wh battery; 400W adapter; approximately 3.2kg' }]
+  });
+  addGamingFamily({
+    brand: 'Lenovo LOQ', model: 'LOQ 15IRX9 (Intel)', photo: 'assets/computers/gaming/lenovo-legion.jpg',
+    variants: [
+      { gpu: 'RTX 3050', sku: '83DV010DSA', cpu: 'Intel Core i5-13450HX, 10 cores / 16 threads', graphics: 'GeForce RTX 3050 Laptop GPU · 6GB GDDR6 · 95W', display: '15.6-inch FHD IPS, 144Hz, 300 nits, 100% sRGB, G-SYNC', memory: '12GB DDR5-4800 (1 × 12GB); two SO-DIMM slots, up to 32GB', storage: '512GB PCIe 4.0 NVMe SSD; two M.2 slots', wireless: 'Wi-Fi 6, Bluetooth 5.2', ports: 'USB-C, 3 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '720p webcam with e-shutter, stereo Nahimic speakers, white backlit keyboard', power: '60Wh battery; 170W adapter; approximately 2.4kg' },
+      { gpu: 'RTX 4060', sku: '83DV015BIN configuration', cpu: 'Intel Core i7-13650HX, 14 cores / 20 threads', graphics: 'GeForce RTX 4060 Laptop GPU · 8GB GDDR6 · up to 115W (adapter dependent)', display: '15.6-inch FHD IPS, 144Hz, 300 nits, 100% sRGB, G-SYNC', memory: '24GB DDR5-4800 (2 × 12GB); two SO-DIMM slots, up to 32GB', storage: '1TB PCIe 4.0 NVMe SSD; two M.2 slots', wireless: 'Wi-Fi 6, Bluetooth 5.2', ports: 'USB-C, 3 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '720p webcam with e-shutter, stereo Nahimic speakers, white backlit keyboard', power: '60Wh battery; 230W adapter for full 115W GPU power; approximately 2.4kg' }
+    ]
+  });
+  addGamingFamily({
+    brand: 'Lenovo Legion', model: 'Legion 5i (15-inch, Gen 11)', photo: 'assets/computers/gaming/lenovo-legion.jpg',
+    variants: [{ gpu: 'RTX 5070', sku: 'Legion 5i 15IAX11 (83VK00C6TA)', cpu: 'Intel Core Ultra 7 251HX, 18 cores / 18 threads, up to 5.1GHz', graphics: 'GeForce RTX 5070 Laptop GPU · 12GB GDDR7 · 115W', display: '15.3-inch WQXGA OLED (2560 × 1600), 165Hz, 100% DCI-P3, G-SYNC, HDR True Black 1000', memory: '32GB DDR5-5600 (2 × 16GB); up to 32GB', storage: '1TB PCIe 5.0 NVMe SSD; two M.2 slots', wireless: 'Wi-Fi 7, Bluetooth 5.4', ports: 'USB-C, 3 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '5MP camera with e-shutter, Harman stereo speakers, white backlit keyboard', power: '80Wh battery; 245W adapter; approximately 2.4kg' }]
+  });
+  addGamingFamily({
+    brand: 'Lenovo Legion', model: 'Legion Pro 7i (16IAX10H)', photo: 'assets/computers/gaming/lenovo-legion.jpg',
+    variants: ['RTX 5070 Ti', 'RTX 5080', 'RTX 5090'].map(gpu => ({ gpu, sku: 'Legion Pro 7 16IAX10H', cpu: 'Intel Core Ultra 9 275HX, 24 cores / 24 threads', graphics: `GeForce ${gpu} Laptop GPU · ${{ 'RTX 5070 Ti': '12GB GDDR7 · 140W', 'RTX 5080': '16GB GDDR7 · 175W', 'RTX 5090': '24GB GDDR7 · 175W' }[gpu]}`, display: '16-inch WQXGA OLED (2560 × 1600), 240Hz, 100% DCI-P3, G-SYNC, HDR True Black 1000', memory: '32GB DDR5-6400 (2 × 16GB); up to 64GB', storage: '1TB NVMe SSD; two M.2 slots (PCIe 5.0 and 4.0)', wireless: 'Wi-Fi 7, Bluetooth 5.4', ports: 'Thunderbolt 4, USB-C, 3 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '5MP camera with e-shutter, four Nahimic speakers, per-key RGB keyboard', power: '99.9Wh battery; 400W adapter; approximately 2.6kg' }))
+  });
+  addGamingFamily({
+    brand: 'HP Victus', model: 'Victus 15-fa2000 (2025)', photo: 'assets/computers/gaming/hp-victus.jpg',
+    variants: [{ gpu: 'RTX 5060', sku: '15-fa2000na / BN8C7EA', cpu: 'Intel Core 5 210H, 8 cores (HP UK configuration)', graphics: 'GeForce RTX 5060 Laptop GPU · 8GB GDDR7', display: '15.6-inch FHD IPS, 144Hz, anti-glare, 300 nits', memory: '16GB DDR5 (SKU-specific capacity and speed)', storage: '512GB PCIe NVMe SSD', wireless: 'Wi-Fi 6, Bluetooth; Gigabit Ethernet', ports: 'USB-C, USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: 'HD webcam, stereo speakers, full-size backlit keyboard', power: '200W adapter; battery capacity varies by SKU; approximately 2.3kg' }]
+  });
+  addGamingFamily({
+    brand: 'MSI', model: 'Katana 15 B13V', photo: 'assets/computers/gaming/msi.png',
+    variants: ['RTX 4050', 'RTX 4060', 'RTX 4070'].map((gpu, index) => ({ gpu, sku: ['B13VEK', 'B13VFK', 'B13VGK'][index], cpu: 'Up to 13th Gen Intel Core i7 (exact processor depends on SKU)', graphics: `GeForce ${gpu} Laptop GPU · ${{ 'RTX 4050': '6GB GDDR6', 'RTX 4060': '8GB GDDR6', 'RTX 4070': '8GB GDDR6' }[gpu]} · up to 105W`, display: '15.6-inch FHD IPS-Level, 144Hz', memory: 'DDR5-5200; two slots; up to 64GB', storage: 'Two M.2 PCIe Gen 4 NVMe slots; shipped SSD capacity varies by SKU', wireless: 'Wi-Fi 6, Bluetooth 5.2, Gigabit LAN', ports: 'USB-C, 3 USB-A, HDMI, RJ45, 3.5mm audio', extras: '720p webcam, two speakers, 4-zone RGB keyboard', power: 'Battery and adapter depend on exact SKU; approximately 2.25kg' }))
+  });
+  addGamingFamily({
+    brand: 'MSI', model: 'Raider 18 HX AI (A2XW, 2025)', photo: 'assets/computers/gaming/msi.png',
+    variants: [{ gpu: 'RTX 5090', sku: 'A2XWJG-215TR', cpu: 'Intel Core Ultra 9 285HX, 24 cores / 24 threads, up to 5.5GHz', graphics: 'GeForce RTX 5090 Laptop GPU · 24GB GDDR7 · up to 175W; up to 260W combined CPU/GPU power', display: '18-inch UHD+ Mini LED (3840 × 2400), 120Hz, HDR 1000, 100% DCI-P3', memory: '64GB DDR5 (2 × 32GB); two slots, up to 96GB', storage: '2TB PCIe Gen 5 NVMe SSD + 2TB PCIe Gen 4 NVMe SSD', wireless: 'Wi-Fi 7, Bluetooth 5.4, Gigabit Ethernet', ports: '2 Thunderbolt 5, USB-A, HDMI 2.1, RJ45, SD reader, 3.5mm audio', extras: 'FHD webcam, six Dynaudio speakers, SteelSeries per-key RGB keyboard', power: '99.9Wh battery; high-wattage adapter; approximately 3.6kg' }]
+  });
+  addGamingFamily({
+    brand: 'Alienware', model: 'Alienware 16 Area-51 (AA16250, 2025)', photo: 'assets/computers/gaming/alienware.png',
+    variants: ['RTX 5060', 'RTX 5070', 'RTX 5070 Ti', 'RTX 5080', 'RTX 5090'].map(gpu => ({ gpu, sku: 'AA16250, GPU-specific configuration', cpu: 'Intel Core Ultra 9 290HX Plus, 24 cores, up to 5.5GHz', graphics: `GeForce ${gpu} Laptop GPU · ${{ 'RTX 5060': '8GB GDDR7', 'RTX 5070': '8GB GDDR7', 'RTX 5070 Ti': '12GB GDDR7', 'RTX 5080': '16GB GDDR7', 'RTX 5090': '24GB GDDR7' }[gpu]}`, display: '16-inch WQXGA OLED (2560 × 1600), 240Hz, G-SYNC, 620-nit HDR, 120% DCI-P3 color volume', memory: '32GB DDR5-6400 (2 × 16GB); configurations up to 64GB', storage: '1TB M.2 PCIe Gen 4 NVMe SSD (base configuration)', wireless: 'Killer Wi-Fi 7, Bluetooth 5.4', ports: '2 Thunderbolt 4 (RTX 5070 and below) or Thunderbolt 5 (RTX 5070 Ti and above), 3 USB-A, HDMI 2.1, SD reader, headset jack', extras: '1080p webcam and microphone, CherryMX low-profile mechanical keyboard with per-key RGB', power: '96Wh battery; 360W adapter required for RTX 5080/5090; up to 3.4kg' }))
+  });
+  addGamingFamily({
+    brand: 'Acer Predator', model: 'Predator Helios Neo 16 AI (PHN16-73, 2025)', photo: 'assets/computers/gaming/acer-predator.png',
+    variants: [
+      { gpu:'RTX 5070', sku:'PHN16-73-7166', cpu:'Intel Core Ultra 7 255HX, 20 cores / 20 threads', graphics:'GeForce RTX 5070 Laptop GPU, 8GB GDDR7, up to 115W', display:'16-inch WQXGA IPS (2560 × 1600), 240Hz', memory:'16GB DDR5, up to 32GB', storage:'1TB PCIe Gen 4 NVMe SSD', wireless:'Killer Wi-Fi 6E, Bluetooth 5.4, 5Gb Ethernet', ports:'Thunderbolt 4 USB-C, USB-C, 3 USB-A, HDMI, RJ45, microSD, 3.5mm audio', extras:'FHD IR camera, stereo speakers, 4-zone RGB keyboard', power:'90Wh battery, 230W adapter, approximately 2.7kg' },
+      { gpu:'RTX 5070 Ti', sku:'PHN16-73 series configuration', cpu:'Up to Intel Core Ultra 9 275HX, 24 cores / 24 threads', graphics:'GeForce RTX 5070 Ti Laptop GPU, 12GB GDDR7, up to 140W', display:'16-inch WQXGA IPS or OLED (2560 × 1600), up to 240Hz; panel varies by SKU', memory:'DDR5, configurations up to 64GB', storage:'PCIe Gen 4 NVMe SSD up to 2TB; two M.2 slots', wireless:'Wi-Fi 6E, Bluetooth 5.4, Killer Ethernet', ports:'Thunderbolt 4 USB-C, USB-C, USB-A, HDMI 2.1, RJ45, microSD, 3.5mm audio', extras:'FHD IR camera, stereo speakers, RGB keyboard', power:'90Wh battery; adapter varies by GPU; approximately 2.7kg' }
+    ]
+  });
+  addGamingFamily({
+    brand: 'Dell Precision', model: 'Precision 5690 Mobile Workstation', photo: 'assets/computers/gaming/dell-precision-5690.png',
+    variants: ['RTX 1000 Ada','RTX 2000 Ada','RTX 3500 Ada','RTX 4000 Ada','RTX 5000 Ada'].map(gpu => ({ gpu, sku:'Precision 5690, GPU-specific configuration', cpu:'Intel Core Ultra 5 135H, Ultra 7 155H/165H, or Ultra 9 185H; exact pairing varies by SKU', graphics:`NVIDIA ${gpu} Generation Laptop GPU; VRAM varies by GPU`, display:'16-inch FHD+ IPS (1920 × 1200), 60Hz or UHD+ OLED (3840 × 2400), 60Hz', memory:'16GB, 32GB or 64GB LPDDR5x, onboard', storage:'M.2 PCIe Gen 4 NVMe SSD options from 256GB to 4TB', wireless:'Wi-Fi 6E or Wi-Fi 7 by configuration; Bluetooth', ports:'2 Thunderbolt 4 USB-C, USB-C, HDMI 2.1, microSD reader, headset jack', extras:'Windows Hello camera, dual microphones and speakers', power:'Mobile workstation power adapter; chassis approximately 2kg' }))
+  });
+  addGamingFamily({
+    brand: 'HP ZBook', model: 'ZBook Fury G1i 16 Mobile Workstation', photo: 'assets/computers/gaming/hp-zbook-fury-g1i.jpg',
+    variants: ['RTX PRO 1000 Blackwell','RTX PRO 2000 Blackwell','RTX PRO 3000 Blackwell','RTX PRO 4000 Blackwell','RTX PRO 5000 Blackwell'].map((gpu, index) => ({
+      gpu, sku:'ZBook Fury G1i 16, discrete graphics configuration', cpu:'Intel Core Ultra 5 245HX, Ultra 7 255HX/265HX or Ultra 9 285HX; configuration-dependent',
+      graphics:`NVIDIA ${gpu} Laptop GPU, ${{ 'RTX PRO 1000 Blackwell':'8GB GDDR7','RTX PRO 2000 Blackwell':'8GB GDDR7','RTX PRO 3000 Blackwell':'12GB GDDR7','RTX PRO 4000 Blackwell':'16GB GDDR7','RTX PRO 5000 Blackwell':'24GB GDDR7' }[gpu]}`,
+      display:'16-inch WUXGA, WQXGA 120Hz or WQUXGA 120Hz; panel varies by SKU', memory:'DDR5-5600, 4 SODIMM slots, up to 128GB', storage:'NVMe SSD capacity and number of drives vary by configuration', wireless:'Intel Wi-Fi 7 and Bluetooth 5.4',
+      ports:'2 Thunderbolt 5 USB-C, Thunderbolt 4 USB-C, USB-A, HDMI 2.1, RJ45, SD reader, headset jack', extras:'5MP camera, optional IR, Poly Studio speakers, backlit keyboard', power:'99Wh battery; power adapter varies by graphics option'
+    }))
+  });
+  // Additional distinct ASUS TUF and MSI families, with separate GPU cards.
+  addGamingFamily({
+    brand: 'ASUS TUF', model: 'TUF Gaming A14 (FA401, 2025)', photo: 'assets/computers/gaming/asus-tuf.jpg',
+    variants: [
+      { gpu: 'RTX 5050', sku: 'FA401KH', cpu: 'AMD Ryzen AI 7 350, 8 cores / 16 threads, up to 5.0GHz; XDNA NPU up to 50 TOPS', graphics: 'GeForce RTX 5050 Laptop GPU, 8GB GDDR7, up to 105W', display: '14-inch 2.5K (2560 x 1600) IPS, 165Hz, 100% sRGB, G-SYNC, MUX Switch, Advanced Optimus', memory: '16GB LPDDR5X-7500 onboard', storage: '1TB PCIe 4.0 NVMe SSD; two M.2 slots', wireless: 'Wi-Fi 6E, Bluetooth (regional configuration varies)', ports: 'USB4 Type-C, USB-C 3.2 Gen 2, 2 USB-A, HDMI 2.1, microSD, 3.5mm audio', extras: '1080p camera, stereo speakers, backlit keyboard', power: '73Wh battery; adapter varies by region; compact 14-inch chassis' },
+      { gpu: 'RTX 5060', sku: 'FA401KM', cpu: 'AMD Ryzen AI 7 350, 8 cores / 16 threads, up to 5.0GHz; XDNA NPU up to 50 TOPS', graphics: 'GeForce RTX 5060 Laptop GPU, 8GB GDDR7, up to 105W', display: '14-inch 2.5K (2560 x 1600) IPS, 165Hz, 100% sRGB, G-SYNC, MUX Switch, Advanced Optimus', memory: '16GB LPDDR5X-7500 onboard', storage: '1TB PCIe 4.0 NVMe SSD; two M.2 slots', wireless: 'Wi-Fi 6E, Bluetooth (regional configuration varies)', ports: 'USB4 Type-C, USB-C 3.2 Gen 2, 2 USB-A, HDMI 2.1, microSD, 3.5mm audio', extras: '1080p camera, stereo speakers, backlit keyboard', power: '73Wh battery; adapter varies by region; compact 14-inch chassis' }
+    ]
+  });
+  addGamingFamily({
+    brand: 'ASUS TUF', model: 'TUF Gaming F16 (FX608, 2025)', photo: 'assets/computers/gaming/asus-tuf.jpg',
+    variants: [
+      { gpu: 'RTX 5050', sku: 'FX608JH / FX608JHR', cpu: 'Intel Core i5-13450HX or Core i7-14650HX, depending on exact SKU', graphics: 'GeForce RTX 5050 Laptop GPU, 8GB GDDR7, up to 115W', display: '16-inch WUXGA IPS, 165Hz, G-SYNC, MUX Switch, Advanced Optimus', memory: '8GB or 16GB DDR5 SO-DIMM; two slots, up to 64GB', storage: 'PCIe 4.0 NVMe SSD; dual M.2 slots', wireless: 'Wi-Fi 6, Bluetooth (SKU dependent)', ports: 'Thunderbolt 4 / USB-C, USB-C, 2 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: 'HD camera, stereo speakers, RGB backlit keyboard', power: '90Wh battery; adapter rating varies by SKU; approximately 2.2kg' },
+      { gpu: 'RTX 5060', sku: 'FX608LM / FX608JMI', cpu: 'Intel Core Ultra 9 275HX or Core i5-14450HX, depending on exact SKU', graphics: 'GeForce RTX 5060 Laptop GPU, 8GB GDDR7, up to 115W', display: '16-inch WQXGA IPS (2560 x 1600), 165Hz, G-SYNC, MUX Switch, Advanced Optimus', memory: '16GB DDR5-5600 SO-DIMM; two slots, up to 64GB', storage: 'PCIe 4.0 NVMe SSD; dual M.2 slots', wireless: 'Wi-Fi 6E, Bluetooth (SKU dependent)', ports: 'Thunderbolt 4 / USB-C, USB-C, 2 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: 'HD camera, stereo speakers, RGB backlit keyboard', power: '90Wh battery; adapter rating varies by SKU; approximately 2.2kg' },
+      { gpu: 'RTX 5070', sku: 'FX608LP / FX608JPR', cpu: 'Intel Core Ultra 9 275HX or Core i7-14650HX, depending on exact SKU', graphics: 'GeForce RTX 5070 Laptop GPU, 8GB GDDR7, up to 115W', display: '16-inch WQXGA IPS (2560 x 1600), 165Hz, G-SYNC, MUX Switch, Advanced Optimus', memory: '16GB DDR5-5600 SO-DIMM; two slots, up to 64GB', storage: 'PCIe 4.0 NVMe SSD; dual M.2 slots', wireless: 'Wi-Fi 6E, Bluetooth (SKU dependent)', ports: 'Thunderbolt 4 / USB-C, USB-C, 2 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: 'HD camera, stereo speakers, RGB backlit keyboard', power: '90Wh battery; adapter rating varies by SKU; approximately 2.2kg' }
+    ]
+  });
+  addGamingFamily({
+    brand: 'ASUS TUF', model: 'TUF Gaming A18 (FA808, 2025)', photo: 'assets/computers/gaming/asus-tuf.jpg',
+    variants: [
+      { gpu: 'RTX 5050', sku: 'FA808UH', cpu: 'AMD Ryzen 7 260, 8 cores / 16 threads, up to 5.1GHz', graphics: 'GeForce RTX 5050 Laptop GPU, 8GB GDDR7, up to 115W', display: '18-inch FHD+ IPS (1920 x 1200), 144Hz, 100% sRGB, G-SYNC, MUX Switch, Advanced Optimus', memory: 'DDR5 SO-DIMM; two slots, capacity depends on configuration', storage: 'PCIe 4.0 NVMe SSD; two M.2 slots', wireless: 'Wi-Fi 6E, Bluetooth (regional configuration varies)', ports: 'USB-C, USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '1080p camera, stereo speakers, RGB backlit keyboard', power: '90Wh battery; adapter varies by SKU; large 18-inch chassis' },
+      { gpu: 'RTX 5060', sku: 'FA808UM', cpu: 'AMD Ryzen 7 260, 8 cores / 16 threads, up to 5.1GHz', graphics: 'GeForce RTX 5060 Laptop GPU, 8GB GDDR7, up to 115W', display: '18-inch FHD+ IPS (1920 x 1200), 144Hz, 100% sRGB, G-SYNC, MUX Switch, Advanced Optimus', memory: 'DDR5 SO-DIMM; two slots, capacity depends on configuration', storage: 'PCIe 4.0 NVMe SSD; two M.2 slots', wireless: 'Wi-Fi 6E, Bluetooth (regional configuration varies)', ports: 'USB-C, USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '1080p camera, stereo speakers, RGB backlit keyboard', power: '90Wh battery; adapter varies by SKU; large 18-inch chassis' },
+      { gpu: 'RTX 5070', sku: 'FA808UP / FA808PP', cpu: 'AMD Ryzen 7 260 or Ryzen 9 8940HX (SKU dependent)', graphics: 'GeForce RTX 5070 Laptop GPU, 8GB GDDR7, up to 115W', display: '18-inch FHD+ IPS (1920 x 1200), 144Hz, 100% sRGB, G-SYNC, MUX Switch, Advanced Optimus', memory: 'DDR5 SO-DIMM; two slots, capacity depends on configuration', storage: 'PCIe 4.0 NVMe SSD; two M.2 slots', wireless: 'Wi-Fi 6E, Bluetooth (regional configuration varies)', ports: 'USB-C, USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '1080p camera, stereo speakers, RGB backlit keyboard', power: '90Wh battery; adapter varies by SKU; large 18-inch chassis' }
+    ]
+  });
+  addGamingFamily({
+    brand: 'MSI', model: 'Crosshair 16 HX AI (D2XW)', photo: 'assets/computers/gaming/msi.png',
+    variants: ['RTX 5060', 'RTX 5070'].map((gpu, index) => ({ gpu, sku: index ? 'D2XWGKG' : 'D2XWFKG', cpu: 'Intel Core Ultra 200HX series (processor varies by regional SKU)', graphics: `GeForce ${gpu} Laptop GPU, 8GB GDDR7, up to 115W Maximum Graphics Power with Dynamic Boost`, display: '16-inch QHD+ IPS-Level (2560 x 1600), 240Hz, 100% DCI-P3', memory: 'DDR5-6400 supported; two slots, up to 96GB', storage: 'PCIe Gen 4 and Gen 5 M.2 SSD slots; shipped capacity varies by SKU', wireless: 'Wi-Fi 6E, Bluetooth 5.3, Gigabit Ethernet', ports: 'Thunderbolt 4, 3 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '720p webcam, dual 2W speakers, 24-zone RGB keyboard', power: '90Wh battery; 240W adapter; 2.5kg' }))
+  });
+  addGamingFamily({
+    brand: 'MSI', model: 'Cyborg 15 C2W', photo: 'assets/computers/gaming/msi.png',
+    variants: [
+      { gpu: 'RTX 5050', sku: 'C2WEO / C2WE', cpu: 'Intel Core 200H series; processor varies by SKU', graphics: 'GeForce RTX 5050 Laptop GPU, 8GB GDDR7, up to 70W Dynamic Boost', display: '15.6-inch FHD IPS-Level, 144Hz, 100% sRGB', memory: 'DDR4-3200 or DDR5-5600 by SKU; two slots, up to 96GB', storage: 'One PCIe Gen 4 NVMe M.2 slot; capacity varies by SKU', wireless: 'Wi-Fi 6E, Bluetooth 5.3 or 5.4, Gigabit Ethernet', ports: 'USB-C with DisplayPort and power delivery, 2 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '720p webcam, dual 2W speakers, white backlit keyboard', power: '60Wh battery; 150W adapter; 1.98kg' },
+      { gpu: 'RTX 5060', sku: 'C2WFO / C2WF', cpu: 'Intel Core 200H series; processor varies by SKU', graphics: 'GeForce RTX 5060 Laptop GPU, 8GB GDDR7', display: '15.6-inch FHD IPS-Level, 144Hz, 100% sRGB', memory: 'DDR4-3200 or DDR5-5600 by SKU; two slots, up to 96GB', storage: 'One PCIe Gen 4 NVMe M.2 slot; capacity varies by SKU', wireless: 'Wi-Fi 6E, Bluetooth 5.4, Gigabit Ethernet', ports: 'USB-C with DisplayPort and power delivery, 2 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '720p webcam, dual 2W speakers, white backlit keyboard', power: '60Wh battery; 150W adapter; 1.98kg' }
+    ]
+  });
+
+  const gamingGrid = document.getElementById('gaming-grid');
+  const gamingSearch = document.getElementById('gaming-search');
+  const gamingFilters = document.getElementById('gaming-brand-filters');
+  const gamingGpuFilters = document.getElementById('gaming-gpu-filters');
+  const gamingCount = document.getElementById('gaming-count');
+
+  if (gamingGrid && gamingFilters && gamingGpuFilters) {
+    const brandNames = ['All brands', ...Array.from(new Set(gamingProducts.map(item => item.brand))).sort((a, b) => a.localeCompare(b))];
+    const gpuOrder = gpu => {
+      const lower = gpu.toLowerCase();
+      const tier = lower.includes('blackwell') ? 200000 : lower.includes('ada') ? 100000 : 0;
+      return tier + Number((gpu.match(/\d+/) || ['0'])[0]) * 10 + (lower.includes('ti') ? 1 : 0);
+    };
+    const gpuNames = ['All graphics', ...Array.from(new Set(gamingProducts.map(item => item.gpu))).sort((a, b) => gpuOrder(a) - gpuOrder(b))];
+    let selectedBrand = 'All brands';
+    let selectedGpu = 'All graphics';
+
+    function renderGamingFilters(container, names, selected, dataKey) {
+      container.innerHTML = names.map(name => {
+        const isActive = selected === name;
+        const active = isActive ? ' active' : '';
+        return `<button type="button" class="appliance-filter${active}" data-${dataKey}="${safe(name)}" aria-pressed="${isActive}">${safe(name)}</button>`;
+      }).join('');
+    }
+
+    function renderGaming() {
+      const query = (gamingSearch ? gamingSearch.value : '').trim().toLowerCase();
+      const visible = gamingProducts.filter(item => {
+        const text = `${item.brand} ${item.model} ${item.gpu} ${item.specs.map(spec => spec.join(' ')).join(' ')}`.toLowerCase();
+        return (selectedBrand === 'All brands' || item.brand === selectedBrand) && (selectedGpu === 'All graphics' || item.gpu === selectedGpu) && (!query || text.includes(query));
+      });
+      if (gamingCount) gamingCount.textContent = `Showing ${visible.length} PC configurations`;
+      const detailsHref = item => `gaming-details.html?${new URLSearchParams({ brand: item.brand, model: item.model, gpu: item.gpu, photo: item.photo, specs: JSON.stringify(item.specs) }).toString()}`;
+      const shortSpec = (item, label, max = 46) => {
+        const row = item.specs.find(([name]) => name === label);
+        if (!row) return '';
+        const value = row[1].split(';')[0].split(' (')[0].trim();
+        return value.length > max ? value.slice(0, max - 1).trimEnd() + '...' : value;
+      };
+      gamingGrid.innerHTML = visible.map(visibleItem => {
+        const summary = [shortSpec(visibleItem, 'Processor', 40), visibleItem.gpu, shortSpec(visibleItem, 'Memory', 32), shortSpec(visibleItem, 'Storage', 30)].filter(Boolean).join(' / ');
+        const availabilityUrl = detailsHref(visibleItem);
+        return `<article class="gaming-compact-card">
+          <a class="gaming-compact-photo" href="${availabilityUrl}" aria-label="View ${safe(visibleItem.model)} ${safe(visibleItem.gpu)} specifications"><img src="${safe(visibleItem.photo)}" alt="${safe(visibleItem.model)}" loading="lazy"></a>
+          <div class="gaming-compact-info">
+            <div class="appliance-brand-line"><span>${safe(visibleItem.brand)}</span></div>
+            <h3>${safe(visibleItem.model)}</h3>
+            <p class="gaming-compact-summary">${safe(summary)}</p>
+            <a class="tv-order-button product-spec-button gaming-availability-button" href="${availabilityUrl}">CHECK FOR AVAILABILITY</a>
+          </div>
+        </article>`;
+      }).join('');
+      let empty = document.getElementById('no-gaming-results');
+      if (!empty) {
+        empty = document.createElement('p');
+        empty.className = 'appliance-empty';
+        empty.id = 'no-gaming-results';
+        empty.textContent = 'No gaming configurations match your search. Try a different brand or graphics card.';
+        gamingGrid.after(empty);
+      }
+      gamingGrid.hidden = visible.length === 0;
+      empty.hidden = visible.length > 0;
+    }
+
+    renderGamingFilters(gamingFilters, brandNames, selectedBrand, 'gaming-brand');
+    renderGamingFilters(gamingGpuFilters, gpuNames, selectedGpu, 'gaming-gpu');
+    gamingFilters.addEventListener('click', event => {
+      const button = event.target.closest('[data-gaming-brand]');
+      if (!button) return;
+      selectedBrand = button.dataset.gamingBrand;
+      renderGamingFilters(gamingFilters, brandNames, selectedBrand, 'gaming-brand');
+      renderGamingFilters(gamingGpuFilters, gpuNames, selectedGpu, 'gaming-gpu');
+      renderGaming();
+    });
+    gamingGpuFilters.addEventListener('click', event => {
+      const button = event.target.closest('[data-gaming-gpu]');
+      if (!button) return;
+      selectedGpu = button.dataset.gamingGpu;
+      renderGamingFilters(gamingGpuFilters, gpuNames, selectedGpu, 'gaming-gpu');
+      renderGaming();
+    });
+    if (gamingSearch) gamingSearch.addEventListener('input', renderGaming);
+    renderGaming();
   }
 })();

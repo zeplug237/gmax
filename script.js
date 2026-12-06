@@ -36,16 +36,16 @@ if (contactForm) contactForm.addEventListener('submit', event => {
   window.open(`https://wa.me/23780320923?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
 });
 
-// Web sourced photography for the homepage and service pages.
+// Use local product photos so every page loads without a third-party image host.
 const sitePhotos = {
-  network: {src:'https://www.networkcablingkensington.uk/optimised/420225294fast-wifi-router-laptop-home-network-setup11567.webp', alt:'Wi-Fi router and laptop on a home desk', source:'https://www.networkcablingkensington.uk/a-room-by-room-guide-to-home-wifi-setup'},
-  phone: {src:'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1100&q=82', alt:'Smartphone product photograph', source:'https://unsplash.com/photos'},
-  computer: {src:'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1100&q=82', alt:'Laptop computer on a desk', source:'https://unsplash.com/photos'},
-  tv: {src:'https://images.unsplash.com/photo-1558888401-3cc1de77652d?auto=format&fit=crop&w=1100&q=82', alt:'Television and media console in a living room', source:'https://unsplash.com/photos/flat-screen-tv'},
-  living: {src:'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1100&q=82', alt:'Contemporary living room interior', source:'https://unsplash.com/photos'},
-  samsung: {src:'https://smartkoshk.com/cdn/shop/files/uk-galaxy-s26-ultra-s948-577114-sm-s948bzkgeub-550747263.png?v=1772052040&width=1200', alt:'Samsung Galaxy S26 Ultra product photograph', source:'https://smartkoshk.com/products/samsung-galaxy-s26-ultra-6-9-dynamic-ltpo-amoled-2x-120hz-snapdragon-8-elite-gen-5-3-nm-200-mp-f-1-4-camera-ip68'},
-  apple: {src:'https://www.phonebunch.com/phone-pictures/apple_iphone_18_pro_max-6142%20%281%29.jpg', alt:'Apple iPhone 18 Pro Max product photograph', source:'https://www.phonebunch.com/apple_iphone_18_pro_max-images-6142/'},
-  google: {src:'https://m-cdn.phonearena.com/images/hubs/6320-image/P11P-Fold-Back-Open-Obsidian.webp', alt:'Google Pixel 11 Pro Fold product photograph', source:'https://www.phonearena.com/google-pixel-11-pro-fold-release-date-price-features-news'}
+  network: {src:'assets/networking/starlink-standard-x.webp', alt:'Starlink Standard X dish and kit'},
+  phone: {src:'assets/phones/iphone-18-pro-max.jpg', alt:'iPhone 18 Pro Max'},
+  computer: {src:'assets/macbooks/macbook-pro-14-m5-2025.jpg', alt:'MacBook Pro with M5 chip'},
+  tv: {src:'assets/smart-tvs/samsung-oled-55-s90d.jpg', alt:'Samsung OLED television'},
+  living: {src:'assets/living-room/center-table-704.jpg', alt:'Living room furniture'},
+  samsung: {src:'assets/phones/galaxy-s26-ultra.png', alt:'Samsung Galaxy S26 Ultra'},
+  apple: {src:'assets/phones/iphone-18-pro-max.jpg', alt:'iPhone 18 Pro Max'},
+  google: {src:'assets/phones/pixel-11-pro-fold.jpg', alt:'Google Pixel 11 Pro Fold'}
 };
 function photoMarkup(photo, className) {
   const figure = document.createElement('figure');
@@ -57,9 +57,63 @@ function photoMarkup(photo, className) {
 }
 const homeHeroArt = document.querySelector('.hero-art');
 if (homeHeroArt) {
-  homeHeroArt.replaceChildren(photoMarkup(sitePhotos.network, 'home-photo'));
+  const poster = document.createElement('section');
+  poster.className = 'hero-product-poster';
+  poster.setAttribute('aria-label', 'GMAX Center product collection: Starlink, routers, and MacBooks');
+
+  const heading = document.createElement('div');
+  heading.className = 'hero-poster-heading';
+  heading.innerHTML = '<strong>GMAX CENTER CMR</strong><span>PRODUCTS FOR HOME, WORK & CONNECTIVITY</span>';
+
+  const grid = document.createElement('div');
+  grid.className = 'hero-poster-grid';
+  const posterGroups = [
+    {category: 'STARLINK KITS', models: 'Standard X · Mini · Gen 2', photos: ['assets/networking/starlink-standard-x.webp', 'assets/networking/starlink-mini-x.webp', 'assets/networking/starlink-gen2-v2.png'], href: 'networking.html'},
+    {category: 'CABLES & MOUNTS', models: 'Gen 3 · V2 · Pipe adapter', photos: ['assets/networking/starlink-gen3-cable.webp', 'assets/networking/starlink-v2-15m-cable.png', 'assets/networking/starlink-standard-x-pipe-adapter.png'], href: 'networking.html'},
+    {category: 'POWER & ROUTERS', models: 'Mini power · Universal · Router 3', photos: ['assets/networking/starlink-mini-power-supply.jpg', 'assets/networking/starlink-third-party-universal-power-adapter.jpg', 'assets/networking/starlink-router-3.png'], href: 'networking.html'},
+    {category: 'NETWORKING & WI-FI', models: 'TP-Link routers · APs · Repeaters', photos: ['assets/networking/tp-link-archer-be550.webp', 'assets/networking/tp-link-omada-eap650-d120-outdoor.jpg', 'assets/networking/tp-link-re315.jpg'], href: 'networking.html#network-products'},
+    {category: 'MACBOOKS', models: 'Neo · Air · Pro', photos: ['assets/macbooks/macbook-neo-13-2026.png', 'assets/macbooks/macbook-air-13-m4-2025.jpg', 'assets/macbooks/macbook-pro-14-m5-2025.jpg'], href: 'computers.html#macbook-catalog'},
+    {category: 'MICROSOFT SURFACE', models: 'Surface Pro · Laptop · Book', photos: ['assets/computers/surface/surface-pro-11.jpg', 'assets/computers/surface/surface-laptop-7.jpg', 'assets/computers/surface/surface-book-3.jpg'], href: 'computers.html#surface-catalog'},
+    {category: 'GAMING / HIGH PERFORMANCE', models: 'ASUS TUF · Alienware · Legion', photos: ['assets/computers/gaming/asus-tuf.jpg', 'assets/computers/gaming/alienware.png', 'assets/computers/gaming/lenovo-legion.jpg'], href: 'computers.html#gaming-machines'},
+    {category: 'PHONES', models: 'iPhone · Galaxy · Pixel', photos: ['assets/phones/iphone-18-pro-max.jpg', 'assets/phones/galaxy-s26-ultra.png', 'assets/phones/pixel-11-pro-fold.jpg'], href: 'phones.html#phone-catalog'},
+    {category: 'IPADS & TABLETS', models: 'iPad Pro · Galaxy Tab', photos: ['assets/tablets/apple/ipad-pro-m5-2025-13.png', 'assets/tablets/samsung/official/galaxy-tab-s11.png', 'assets/tablets/glotelho/galaxy-tab-a9-plus.jpg'], href: 'tablets.html#tablet-catalog'},
+    {category: 'SMART TVs', models: 'Samsung · LG · TCL · Hisense', photos: ['assets/smart-tvs/samsung-oled-55-s90d.jpg', 'assets/smart-tvs/lg-oled-c4.jpg', 'assets/smart-tvs/tcl-google-50-p755.jpg'], href: 'smart-tvs.html#smart-tv-catalog'},
+    {category: 'HOME & LIVING', models: 'Appliances · Tables · Furniture', photos: ['assets/living-room/center-table-704.jpg', 'assets/appliances/hisense-rd-16dr4sa.jpg', 'assets/living-room/tv-stand-703.png'], href: 'household-appliances.html'}
+  ];
+  posterGroups.forEach(group => {
+    const column = document.createElement('a');
+    column.className = 'hero-poster-item';
+    column.href = group.href;
+    column.setAttribute('aria-label', `${group.category}: ${group.models}`);
+    const title = document.createElement('h3');
+    title.textContent = group.category;
+    const imageStrip = document.createElement('span');
+    imageStrip.className = 'hero-poster-images';
+    group.photos.forEach((src, index) => {
+      const image = document.createElement('img');
+      image.src = src;
+      image.alt = `${group.category} product ${index + 1}`;
+      image.loading = 'eager';
+      imageStrip.append(image);
+    });
+    const modelList = document.createElement('p');
+    modelList.className = 'hero-poster-model-list';
+    modelList.textContent = group.models;
+    column.append(title, imageStrip, modelList);
+    grid.append(column);
+  });
+
+  poster.append(heading, grid);
+  homeHeroArt.replaceChildren(poster);
 }
-const servicePhotos = [sitePhotos.network, sitePhotos.phone, sitePhotos.computer, sitePhotos.tv, sitePhotos.living];
+const servicePhotos = [
+  sitePhotos.network,
+  {src:'assets/phones/iphone-18-pro-max.jpg', alt:'iPhone 18 Pro Max in deep red, front and back'},
+  {src:'assets/macbooks/macbook-pro-14-m5-2025.jpg', alt:'14-inch MacBook Pro with M5 chip, released in 2025'},
+  {src:'assets/smart-tvs/samsung-oled-55-s90d.jpg', alt:'Samsung OLED television displaying vivid purple imagery'},
+  sitePhotos.living,
+  {src:'assets/tablets/apple/ipad-pro-m5-2025-13.png', alt:'2025 iPad Pro with M5 chip in space black and silver'}
+];
 document.querySelectorAll('.service-visual').forEach((visual, index) => {
   const photo = servicePhotos[index];
   if (photo) visual.replaceChildren(photoMarkup(photo, 'service-photo'));

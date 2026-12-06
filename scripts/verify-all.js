@@ -1,6 +1,8 @@
 const fs = require('fs');
 const path = require('path');
 
+let verificationFailed = false;
+
 console.log('=== VERIFYING GMAX CENTER CMR HOME & LIVING CATALOG ===\n');
 
 // 1. Read home-living-catalog.js
@@ -14,6 +16,10 @@ const dimensionsMatches = [...catalogCode.matchAll(/dimensions:\s*'(.*?)'/g)].ma
 
 console.log(`Total photo paths referenced in catalog: ${photoMatches.length}`);
 console.log(`Total dimensions specs in living room: ${dimensionsMatches.length}`);
+if (fallbackMatches.length) {
+  console.error(`[FAIL] Found ${fallbackMatches.length} external fallback photo references.`);
+  verificationFailed = true;
+}
 
 let missingPhotos = 0;
 for (const p of photoMatches) {
@@ -34,6 +40,7 @@ if (missingPhotos === 0) {
   console.log(`[PASS] All ${photoMatches.length} product photos exist on disk with valid file size!`);
 } else {
   console.error(`[FAIL] ${missingPhotos} photos are missing or empty.`);
+  verificationFailed = true;
 }
 
 // 2. Read household-appliances.html and verify required element IDs
@@ -66,6 +73,7 @@ if (missingIds === 0) {
   console.log(`[PASS] All ${requiredIds.length} critical DOM element IDs are present in household-appliances.html!`);
 } else {
   console.error(`[FAIL] ${missingIds} DOM element IDs are missing.`);
+  verificationFailed = true;
 }
 
 // 3. Verify order.js handles living room orders and dimensions
@@ -75,6 +83,7 @@ if (orderCode.includes('living-room') && orderCode.includes('dimensions')) {
   console.log('[PASS] order.js supports living-room kind and dimensions parameters for WhatsApp dispatch!');
 } else {
   console.error('[FAIL] order.js does not handle living-room orders and dimensions.');
+  verificationFailed = true;
 }
 
 // 4. Verify style.css includes living room styles and jump bar
@@ -84,6 +93,8 @@ if (css.includes('.living-dimensions-pill') && css.includes('.catalog-jump-bar')
   console.log('[PASS] style.css contains living-dimensions-pill and catalog-jump-bar styles!');
 } else {
   console.error('[FAIL] style.css missing living room custom styles.');
+  verificationFailed = true;
 }
 
 console.log('\n=== VERIFICATION COMPLETE ===');
+if (verificationFailed) process.exitCode = 1;

@@ -23,6 +23,7 @@ for (const file of files) {
 if (duplicates.length > 0) {
   console.log('DUPLICATE IMAGES DETECTED:');
   console.log(JSON.stringify(duplicates, null, 2));
+  process.exitCode = 1;
 } else {
   console.log('ALL IMAGES ARE 100% UNIQUE!');
 }

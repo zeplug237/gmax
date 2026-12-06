@@ -17,7 +17,7 @@ const items = [
     ]
   },
   {
-    out: 'assets/appliances/hisense-hsf16-fan.jpg',
+    out: 'assets/appliances/hisense-hsf16-fan.webp',
     urls: [
       'https://luxcom.co.ke/wp-content/uploads/2026/07/Hisense-HSF35WE73M-Stand-Fan.jpg',
       'https://hisense.com.gh/wp-content/uploads/2020/09/Hisense-16-Stand-Fan.jpg'
@@ -62,13 +62,13 @@ const items = [
 
   // Living Room items
   {
-    out: 'assets/living-room/tv-stand-kutis.jpg',
+    out: 'assets/living-room/tv-stand-kutis.png',
     urls: [
       'https://site.glotelho.cm/media/catalog/product/cache/a58e2aabece67ef1697e83a3a038bdf7//m/e/meuble_tv_moderne_kutis.jpg'
     ]
   },
   {
-    out: 'assets/living-room/tv-stand-703.jpg',
+    out: 'assets/living-room/tv-stand-703.png',
     urls: [
       'https://site.glotelho.cm/media/catalog/product/cache/a58e2aabece67ef1697e83a3a038bdf7//m/e/meuble_tv_703.jpg'
     ]
@@ -104,7 +104,7 @@ const items = [
     ]
   },
   {
-    out: 'assets/living-room/carpet-shaggy-turkey.jpg',
+    out: 'assets/living-room/carpet-shaggy-turkey.png',
     urls: [
       'https://site.glotelho.cm/media/catalog/product/cache/a58e2aabece67ef1697e83a3a038bdf7//t/a/tapis_salon_turkey_shaggy.jpg'
     ]
@@ -128,26 +128,26 @@ const items = [
     ]
   },
   {
-    out: 'assets/living-room/chair-dining-hb2510129.jpg',
+    out: 'assets/living-room/chair-dining-hb2510129.png',
     urls: [
       'https://site.glotelho.cm/media/catalog/product/cache/a58e2aabece67ef1697e83a3a038bdf7//c/h/chaise_de_salle_a_manger_hb2510129.jpg'
     ]
   },
   {
-    out: 'assets/living-room/chair-armchair-scandi.jpg',
+    out: 'assets/living-room/chair-armchair-scandi.png',
     urls: [
       'https://site.glotelho.cm/media/catalog/product/cache/a58e2aabece67ef1697e83a3a038bdf7//c/h/chaise-de-bureau-sp413a.jpg',
       'https://site.glotelho.cm/media/catalog/product/cache/a58e2aabece67ef1697e83a3a038bdf7//c/h/chaise_de_salle_a_manger_en_cuir_et_m_tal_csm-dc147m_1_.jpg'
     ]
   },
   {
-    out: 'assets/living-room/gaming-desk-electric-rgb.jpg',
+    out: 'assets/living-room/gaming-desk-electric-rgb.webp',
     urls: [
       'https://ausdecor.com.au/cdn/shop/files/HASD-ET156E-GAME-BK-AB-202512231332-00_7f45fd85-ea04-4b91-9f26-d00bb8117f23.jpg'
     ]
   },
   {
-    out: 'assets/living-room/gaming-desk-pro-white.jpg',
+    out: 'assets/living-room/gaming-desk-pro-white.webp',
     urls: [
       'https://artiss.com.au/cdn/shop/files/HASD-ET156E-GAME-WH-AB-01_1080x.jpg?v=1766643026'
     ]

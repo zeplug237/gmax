@@ -23,11 +23,7 @@
   const image3d = document.getElementById('macbook-spec-image-3d');
   for (const [target, alt] of [[image, product.model], [image3d, `${product.model} 3D-style view`]]) {
     target.alt = alt;
-    target.onerror = () => {
-      if (product.fallbackPhoto && target.getAttribute('src') !== product.fallbackPhoto) {
-        target.src = product.fallbackPhoto;
-      }
-    };
+    target.onerror = () => target.remove();
     target.src = product.photo;
   }
   window.initializeProduct3dViewer(image3d.closest('.product-spec-image-3d'));

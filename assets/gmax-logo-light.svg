@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 90" role="img" aria-labelledby="title desc">
+  <title id="title">GMAX Center CMR</title>
+  <desc id="desc">GMAX Center CMR, technology and connectivity services in Cameroon.</desc>
+  <defs>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#193d46"/><stop offset="1" stop-color="#102b35"/></linearGradient>
+  </defs>
+  <rect x="4" y="7" width="76" height="76" rx="22" fill="url(#mark)"/>
+  <text x="16" y="65" fill="#fff" font-family="Manrope, Arial, sans-serif" font-size="57" font-weight="800" letter-spacing="-4">G</text>
+  <path d="M48 14c7 0 13 2 18 7M50 22c4 0 7 1 10 4" fill="none" stroke="#d7fa62" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="64" cy="31" r="3.2" fill="#d7fa62"/>
+  <text x="100" y="51" fill="#ffffff" font-family="Manrope, Arial, sans-serif" font-size="39" font-weight="800" letter-spacing="-2.1">GMAX</text>
+  <path d="M102 64h31" stroke="#d7fa62" stroke-width="3" stroke-linecap="round"/>
+  <text x="144" y="69" fill="#dbe5e1" font-family="'DM Sans', Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3.1">CENTER CMR</text>
+  <text x="101" y="81" fill="#a9bfba" font-family="'DM Sans', Arial, sans-serif" font-size="7" font-weight="600" letter-spacing="1.1">TECHNOLOGY / CONNECTIVITY / HOME</text>
+</svg>

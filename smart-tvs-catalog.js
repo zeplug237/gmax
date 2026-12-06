@@ -22,8 +22,6 @@
             "Connectivity: 3 × HDMI (eARC/ALLM), 1 × USB, Wi-Fi 5 & Bluetooth 5.2"
         ],
         "photo": "assets/smart-tvs/samsung-crystal-50-du7000.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6576/6576368_sd.jpg",
-        "ref": "https://www.samsung.com/uk/tvs/crystal-uhd-tv/",
         "badge": "Crystal UHD 4K"
     },
     {
@@ -41,8 +39,6 @@
             "Ports: 3 × HDMI (eARC), 2 × USB, Optical audio, Ethernet & Wi-Fi"
         ],
         "photo": "assets/smart-tvs/samsung-crystal-55-du8000.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6575/6575164_sd.jpg",
-        "ref": "https://www.samsung.com/uk/tvs/crystal-uhd-tv/",
         "badge": "AirSlim Design"
     },
     {
@@ -60,8 +56,6 @@
             "Connectivity: 3 × HDMI (eARC/ALLM), 2 × USB, Wi-Fi 5, Bluetooth 5.2"
         ],
         "photo": "assets/smart-tvs/samsung-crystal-65-du8000.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6575/6575139_sd.jpg",
-        "ref": "https://www.samsung.com/uk/tvs/crystal-uhd-tv/",
         "badge": "Dynamic Crystal"
     },
     {
@@ -79,8 +73,6 @@
             "Ports: 3 × HDMI (eARC), 1 × USB, Optical, LAN, Wi-Fi"
         ],
         "photo": "assets/smart-tvs/samsung-crystal-75-du7000.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6575/6575124_sd.jpg",
-        "ref": "https://www.samsung.com/uk/tvs/crystal-uhd-tv/",
         "badge": "75\" Big Screen"
     },
     {
@@ -98,8 +90,6 @@
             "Connectivity: 3 × HDMI (4K@60Hz, eARC), 2 × USB, Wi-Fi 5"
         ],
         "photo": "assets/smart-tvs/samsung-crystal-85-du8000.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6575/6575123_sd.jpg",
-        "ref": "https://www.samsung.com/uk/tvs/crystal-uhd-tv/",
         "badge": "85\" Mammoth Scale"
     },
     {
@@ -118,8 +108,6 @@
             "Ports: 4 × HDMI 2.1 (4K@144Hz, eARC, ALLM, VRR), 2 × USB"
         ],
         "photo": "assets/smart-tvs/samsung-oled-55-s90d.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6576/6576559_sd.jpg",
-        "ref": "https://www.samsung.com/uk/tvs/oled-tv/",
         "badge": "144Hz OLED"
     },
     {
@@ -137,8 +125,6 @@
             "Gaming: 144Hz VRR, 4 × HDMI 2.1 ports, ultra-low 5ms input lag"
         ],
         "photo": "assets/smart-tvs/samsung-oled-65-s95d.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6576/6576556_sd.jpg",
-        "ref": "https://www.samsung.com/uk/tvs/oled-tv/",
         "badge": "OLED Glare-Free"
     },
     {
@@ -156,8 +142,6 @@
             "Ports: 4 × HDMI 2.1 (4K@144Hz), 2 × USB, Optical, Wi-Fi 5"
         ],
         "photo": "assets/smart-tvs/samsung-oled-77-s90d.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6576/6576555_sd.jpg",
-        "ref": "https://www.samsung.com/uk/tvs/oled-tv/",
         "badge": "77\" Flagship OLED"
     },
     {
@@ -175,8 +159,6 @@
             "Connectivity: 4 × HDMI 2.1 (4K@144Hz, eARC), 2 × USB, Wi-Fi 5"
         ],
         "photo": "assets/smart-tvs/samsung-oled-83-s90d.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6578/6578064_sd.jpg",
-        "ref": "https://www.samsung.com/uk/tvs/oled-tv/",
         "badge": "83\" Giant OLED"
     },
     {
@@ -194,8 +176,6 @@
             "Ports: 3 × HDMI (eARC/ALLM), 2 × USB, Optical, LAN, Wi-Fi"
         ],
         "photo": "assets/smart-tvs/samsung-qled-50-q60d.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6575/6575356_sd.jpg",
-        "ref": "https://www.samsung.com/uk/tvs/qled-tv/",
         "badge": "100% Color Volume"
     },
     {
@@ -213,8 +193,6 @@
             "AirSlim profile with center floating plate stand"
         ],
         "photo": "assets/smart-tvs/samsung-qled-75-q70d.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6576/6576586_sd.jpg",
-        "ref": "https://www.samsung.com/uk/tvs/qled-tv/",
         "badge": "75\" 120Hz QLED"
     },
     {
@@ -232,8 +210,6 @@
             "Ports: 4 × HDMI 2.1 (4K@120Hz), 2 × USB, Optical, Wi-Fi 5"
         ],
         "photo": "assets/smart-tvs/samsung-qled-85-q80d.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6576/6576598_sd.jpg",
-        "ref": "https://www.samsung.com/uk/tvs/qled-tv/",
         "badge": "85\" Full Array"
     },
     {
@@ -251,8 +227,6 @@
             "Premium metallic three-bezel-less design with heavy central base"
         ],
         "photo": "assets/smart-tvs/samsung-qled-98-q80c.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6543/6543837_sd.jpg",
-        "ref": "https://www.samsung.com/uk/tvs/qled-tv/",
         "badge": "98\" Giant Scale"
     },
     {
@@ -270,8 +244,6 @@
             "Ports: 4 × HDMI 2.1 (4K@120Hz, eARC, ALLM, VRR), 2 × USB, Wi-Fi 5"
         ],
         "photo": "assets/smart-tvs/samsung-neo-qled-55-qn85d.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6576/6576552_sd.jpg",
-        "ref": "https://www.samsung.com/uk/tvs/neo-qled-tv/",
         "badge": "Quantum Mini LED"
     },
     {
@@ -289,8 +261,6 @@
             "Connectivity: 4 × HDMI 2.1 (4K@144Hz, eARC), 2 × USB, Optical, Wi-Fi"
         ],
         "photo": "assets/smart-tvs/samsung-neo-qled-65-qn90d.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6576/6576428_sd.jpg",
-        "ref": "https://www.samsung.com/uk/tvs/neo-qled-tv/",
         "badge": "144Hz Mini LED"
     },
     {
@@ -308,8 +278,6 @@
             "Ports: 4 × HDMI 2.1 (4K@144Hz, eARC), 2 × USB, Optical, Bluetooth 5.2"
         ],
         "photo": "assets/smart-tvs/samsung-neo-qled-75-qn90d.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6576/6576427_sd.jpg",
-        "ref": "https://www.samsung.com/uk/tvs/neo-qled-tv/",
         "badge": "75\" Mini LED"
     },
     {
@@ -327,8 +295,6 @@
             "Neo Slim Design with ultra-thin metallic border and center pedestal"
         ],
         "photo": "assets/smart-tvs/samsung-neo-qled-85-qn90d.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6576/6576424_sd.jpg",
-        "ref": "https://www.samsung.com/uk/tvs/neo-qled-tv/",
         "badge": "85\" Flagship"
     },
     {
@@ -346,8 +312,6 @@
             "Solid architectural metal base with premium cable containment"
         ],
         "photo": "assets/smart-tvs/samsung-neo-qled-98-qn90d.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6576/6576415_sd.jpg",
-        "ref": "https://www.samsung.com/uk/tvs/neo-qled-tv/",
         "badge": "98\" Mini LED Master"
     },
     {
@@ -365,8 +329,6 @@
             "Ports: 3 × HDMI (eARC/ALLM), 2 × USB, Optical, LAN, Wi-Fi & Bluetooth 5.0"
         ],
         "photo": "assets/smart-tvs/lg-uhd-50-ut8000.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6578/6578195_sd.jpg",
-        "ref": "https://www.lg.com/uk/tvs/uhd-4k-tvs/",
         "badge": "ThinQ AI 4K"
     },
     {
@@ -384,8 +346,6 @@
             "Connectivity: 3 × HDMI (eARC, ALLM), 2 × USB, Optical audio, Wi-Fi"
         ],
         "photo": "assets/smart-tvs/lg-uhd-55-ut8000.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6578/6578186_sd.jpg",
-        "ref": "https://www.lg.com/uk/tvs/uhd-4k-tvs/",
         "badge": "Magic Remote"
     },
     {
@@ -403,8 +363,6 @@
             "Ports: 3 × HDMI (eARC), 2 × USB, Optical, Ethernet, Wi-Fi"
         ],
         "photo": "assets/smart-tvs/lg-uhd-65-ut8000.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6578/6578178_sd.jpg",
-        "ref": "https://www.lg.com/uk/tvs/uhd-4k-tvs/",
         "badge": "65\" AI ThinQ"
     },
     {
@@ -422,8 +380,6 @@
             "Ports: 3 × HDMI (eARC), 2 × USB, Optical, LAN, Wi-Fi"
         ],
         "photo": "assets/smart-tvs/lg-uhd-75-ut8000.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6578/6578189_sd.jpg",
-        "ref": "https://www.lg.com/uk/tvs/uhd-4k-tvs/",
         "badge": "75\" Big Screen"
     },
     {
@@ -441,8 +397,6 @@
             "Ports: 3 × HDMI, 2 × USB, Ethernet, Wi-Fi and Bluetooth"
         ],
         "photo": "assets/smart-tvs/lg-uhd-86-ur8000.jpg",
-        "fallbackPhoto": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/90fe72c9-1d6b-483c-81ec-c133a14d77f7/86UR8000PUA_gallery_01_front_3000x3000",
-        "ref": "https://www.lg.com/us/tvs/lg-86ur8000aua-4k-uhd-tv",
         "badge": "86\" 4K UHD"
     },
     {
@@ -460,8 +414,6 @@
             "Audio: 60W 4.2Ch with Dolby Atmos & WOW Orchestra soundbar sync"
         ],
         "photo": "assets/smart-tvs/lg-oled-65-g4.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6578/6578042_sd.jpg",
-        "ref": "https://www.lg.com/uk/tvs/oled-tvs/",
         "badge": "G4 Gallery Edition"
     },
     {
@@ -479,8 +431,6 @@
             "Ultra-slim blade profile with reinforced composite fiber casing"
         ],
         "photo": "assets/smart-tvs/lg-oled-77-c4.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6578/6578047_sd.jpg",
-        "ref": "https://www.lg.com/uk/tvs/oled-tvs/",
         "badge": "77\" OLED evo"
     },
     {
@@ -498,8 +448,6 @@
             "Dolby Atmos audio"
         ],
         "photo": "assets/smart-tvs/lg-oled-83-c4.jpg",
-        "fallbackPhoto": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/239135b9-ea7c-48f6-b5f8-18736466a83b/OLED83C4PUA_gallery_01_3000x3000",
-        "ref": "https://www.lg.com/us/tvs/lg-oled83c4pua-oled-4k-tv",
         "badge": "83\" Cinema OLED"
     },
     {
@@ -517,8 +465,6 @@
             "Connectivity: 4 × HDMI 2.1 (4K@144Hz, eARC), 3 × USB, Wi-Fi 6E"
         ],
         "photo": "assets/smart-tvs/lg-oled-97-g4.jpg",
-        "fallbackPhoto": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/aae51d1d-9276-490e-99d9-a40da8cb8d6a/OLED97G4WUA_gallery_01_3000x3000",
-        "ref": "https://www.lg.com/us/tvs/lg-oled97g4wua-oled-4k-tv",
         "badge": "97\" World's Largest OLED"
     },
     {
@@ -536,8 +482,6 @@
             "Ports: 3 × HDMI (eARC/ALLM), 2 × USB, Optical, Wi-Fi"
         ],
         "photo": "assets/smart-tvs/lg-qned-50-qned80.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6578/6578193_sd.jpg",
-        "ref": "https://www.lg.com/uk/tvs/qned-tvs/",
         "badge": "Quantum Dot NanoCell"
     },
     {
@@ -555,8 +499,6 @@
             "Ports: 4 × HDMI 2.1 (4K@120Hz, eARC), 2 × USB, Wi-Fi 5"
         ],
         "photo": "assets/smart-tvs/lg-qned-55-qned85.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6578/6578181_sd.jpg",
-        "ref": "https://www.lg.com/uk/tvs/qned-tvs/",
         "badge": "QNED Mini LED 120Hz"
     },
     {
@@ -574,8 +516,6 @@
             "Ports: 4 × HDMI 2.1 (4K@120Hz, ALLM, VRR), 2 × USB, Optical, Wi-Fi"
         ],
         "photo": "assets/smart-tvs/lg-qned-65-qned85.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6578/6578192_sd.jpg",
-        "ref": "https://www.lg.com/uk/tvs/qned-tvs/",
         "badge": "Precision Dimming"
     },
     {
@@ -593,8 +533,6 @@
             "Ultra-slim design with two-way adjustable stand"
         ],
         "photo": "assets/smart-tvs/lg-qned-75-qned85.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6578/6578180_sd.jpg",
-        "ref": "https://www.lg.com/uk/tvs/qned-tvs/",
         "badge": "75\" Mini LED"
     },
     {
@@ -612,8 +550,6 @@
             "Connectivity: 4 × HDMI 2.1, 2 × USB, Optical, Ethernet, Wi-Fi"
         ],
         "photo": "assets/smart-tvs/lg-qned-86-qned85.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6578/6578191_sd.jpg",
-        "ref": "https://www.lg.com/uk/tvs/qned-tvs/",
         "badge": "86\" QNED Giant"
     },
     {
@@ -631,8 +567,6 @@
             "Heavy-duty dual base stand with integrated cable routing"
         ],
         "photo": "assets/smart-tvs/lg-qned-98-qned89t.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6578/6578182_sd.jpg",
-        "ref": "https://www.lg.com/uk/tvs/qned-tvs/",
         "badge": "98\" QNED Colossus"
     },
     {
@@ -650,8 +584,6 @@
             "Ports: 3 × HDMI (eARC/ALLM), 1 × USB 3.0, Wi-Fi 5 & Bluetooth 5.0"
         ],
         "photo": "assets/smart-tvs/tcl-google-50-p755.jpg",
-        "fallbackPhoto": "https://aws-obg-image-lb-3.tcl.com/content/dam/brandsite/product/tv/p/p755/id/50-2.jpg",
-        "ref": "https://www.tcl.com/global/en/tvs/p755",
         "badge": "Google TV 4K"
     },
     {
@@ -669,8 +601,6 @@
             "Connectivity: 3 × HDMI (eARC), 1 × USB, Optical, Ethernet, Wi-Fi"
         ],
         "photo": "assets/smart-tvs/tcl-google-55-p635.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6579/6579460_sd.jpg",
-        "ref": "https://www.tcl.com/global/en/tvs",
         "badge": "Hands-Free Voice"
     },
     {
@@ -688,8 +618,6 @@
             "Ports: 3 × HDMI (eARC, ALLM), 1 × USB, Optical, Wi-Fi 5"
         ],
         "photo": "assets/smart-tvs/tcl-google-65-p755.jpg",
-        "fallbackPhoto": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/p/p755/id/2.jpg",
-        "ref": "https://www.tcl.com/global/en/tvs/p755",
         "badge": "MEMC Motion"
     },
     {
@@ -707,8 +635,6 @@
             "Connectivity: 3 × HDMI (including eARC), 1 × USB 3.0, Wi-Fi 5"
         ],
         "photo": "assets/smart-tvs/tcl-google-75-p755.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6579/6579463_sd.jpg",
-        "ref": "https://www.tcl.com/global/en/tvs",
         "badge": "75\" 120Hz DLG"
     },
     {
@@ -726,8 +652,6 @@
             "Ports: 3 × HDMI (eARC), 2 × USB, Optical audio, LAN, Wi-Fi 5"
         ],
         "photo": "assets/smart-tvs/tcl-google-85-p745.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6579/6579461_sd.jpg",
-        "ref": "https://www.tcl.com/global/en/tvs",
         "badge": "85\" Stadium Size"
     },
     {
@@ -745,8 +669,6 @@
             "Solid dual steel legs with integrated cable management"
         ],
         "photo": "assets/smart-tvs/tcl-google-98-p745.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6579/6579450_bd.jpg",
-        "ref": "https://www.tcl.com/global/en/tvs",
         "badge": "98\" 144Hz ONKYO"
     },
     {
@@ -764,8 +686,6 @@
             "Ports: 3 × HDMI (eARC/ALLM), 1 × USB 3.0, Optical, Wi-Fi 5"
         ],
         "photo": "assets/smart-tvs/tcl-qled-50-c655.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6579/6579462_sd.jpg",
-        "ref": "https://www.tcl.com/global/en/tvs",
         "badge": "Quantum Dot"
     },
     {
@@ -783,8 +703,6 @@
             "Ports: 3 × HDMI (eARC), 1 × USB 3.0, Optical, Ethernet, Wi-Fi"
         ],
         "photo": "assets/smart-tvs/tcl-qled-55-c655.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6579/6579457_sd.jpg",
-        "ref": "https://www.tcl.com/global/en/tvs",
         "badge": "ONKYO 2.1 Subwoofer"
     },
     {
@@ -802,8 +720,6 @@
             "Ports: 4 × HDMI (2 × HDMI 2.1 4K@144Hz), 2 × USB, Wi-Fi 5"
         ],
         "photo": "assets/smart-tvs/tcl-qled-65-c755.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6579/6579453_sd.jpg",
-        "ref": "https://www.tcl.com/global/en/tvs",
         "badge": "QD-Mini LED 144Hz"
     },
     {
@@ -821,8 +737,6 @@
             "Connectivity: 4 × HDMI (2 × HDMI 2.1 4K@144Hz), 2 × USB, Wi-Fi 6"
         ],
         "photo": "assets/smart-tvs/tcl-qled-75-c855.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6579/6579442_sd.jpg",
-        "ref": "https://www.tcl.com/global/en/tvs",
         "badge": "2160 Dimming Zones"
     },
     {
@@ -840,8 +754,6 @@
             "Ports: 4 × HDMI (2 × HDMI 2.1, eARC), 2 × USB, Optical, Wi-Fi"
         ],
         "photo": "assets/smart-tvs/tcl-qled-85-c755.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6579/6579455_bd.jpg",
-        "ref": "https://www.tcl.com/global/en/tvs",
         "badge": "85\" QD-Mini LED"
     },
     {
@@ -859,8 +771,6 @@
             "Ports: 4 × HDMI (2 × HDMI 2.1 4K@144Hz), 2 × USB, Wi-Fi 5"
         ],
         "photo": "assets/smart-tvs/tcl-qled-98-c655.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6580/6580694_sd.jpg",
-        "ref": "https://www.tcl.com/global/en/tvs",
         "badge": "98\" QLED Giant"
     },
     {
@@ -877,9 +787,7 @@
             "Audio: ONKYO 6.2.2 240W Hi-Fi audio system with dual subwoofers and Atmos up-firers",
             "Connectivity: 4 × HDMI (2 × HDMI 2.1 4K@144Hz, eARC), 2 × USB, Wi-Fi 6"
         ],
-        "photo": "assets/smart-tvs/tcl-qled-115-x955max.jpg",
-        "fallbackPhoto": "https://us.tcl.com/cdn/shop/files/02115QM891G-UI_Front.png?v=1764039723&width=1500",
-        "ref": "https://www.tcl.com/global/en/tvs/x955",
+        "photo": "assets/smart-tvs/tcl-qled-115-x955max.png",
         "badge": "115\" World's Largest QD-Mini LED"
     },
     {
@@ -897,8 +805,6 @@
             "Ports: 3 × HDMI (eARC/ALLM), 2 × USB, Optical, Wi-Fi & Bluetooth 5.0"
         ],
         "photo": "assets/smart-tvs/hisense-vidaa-50-a6k.jpg",
-        "fallbackPhoto": "https://hisense.co.za/wp-content/uploads/2024/07/50-A6K-TV-2023-v2.jpg",
-        "ref": "https://hisense.co.za/products/hisense-50a6k-uhd-tv/",
         "badge": "VIDAA U7 OS"
     },
     {
@@ -916,8 +822,6 @@
             "Connectivity: 3 × HDMI (eARC), 2 × USB, Optical, Ethernet, Wi-Fi"
         ],
         "photo": "assets/smart-tvs/hisense-vidaa-55-a6k.jpg",
-        "fallbackPhoto": "https://hisense.co.za/wp-content/uploads/2024/07/55-A6K-TV-2023-v2.jpg",
-        "ref": "https://hisense.co.za/products/hisense-55a6k-uhd-tv/",
         "badge": "Sports Mode"
     },
     {
@@ -935,8 +839,6 @@
             "Ports: 3 × HDMI (eARC), 2 × USB, Optical, LAN, Wi-Fi"
         ],
         "photo": "assets/smart-tvs/hisense-vidaa-65-a6n.jpg",
-        "fallbackPhoto": "https://hisense.co.za/wp-content/uploads/2024/07/A6N-TV-Inlay-65.jpg",
-        "ref": "https://hisense.co.za/products/hisense-65a6n-uhd-4k-tv/",
         "badge": "4K AI Upscaler"
     },
     {
@@ -954,8 +856,6 @@
             "Connectivity: 3 × HDMI (eARC/ALLM), 2 × USB, Wi-Fi 5, Bluetooth"
         ],
         "photo": "assets/smart-tvs/hisense-vidaa-75-a6k.jpg",
-        "fallbackPhoto": "https://hisense.co.za/wp-content/uploads/2024/07/75-A6K-TV-2023-v2.jpg",
-        "ref": "https://hisense.co.za/products/hisense-75a6k-uhd-tv/",
         "badge": "75\" VIDAA"
     },
     {
@@ -973,8 +873,6 @@
             "Ports: 3 × HDMI (eARC/ALLM), 2 × USB, Optical, Wi-Fi & Bluetooth"
         ],
         "photo": "assets/smart-tvs/hisense-google-50-a6h.jpg",
-        "fallbackPhoto": "https://hisense.co.za/wp-content/uploads/2024/07/A6H-50.jpg",
-        "ref": "https://hisense.co.za/products/hisense-50a6h-uhd-4k-tv/",
         "badge": "Google TV 4K"
     },
     {
@@ -992,8 +890,6 @@
             "Ports: 3 × HDMI (eARC/ALLM), 2 × USB, Wi-Fi 5, Bluetooth 5.1"
         ],
         "photo": "assets/smart-tvs/hisense-google-65-a7kq.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6594/6594980_sd.jpg",
-        "ref": "https://hisense.com/",
         "badge": "Far-Field Voice"
     },
     {
@@ -1011,8 +907,6 @@
             "Ports: 3 × HDMI (eARC), 2 × USB, Optical, Ethernet, Wi-Fi"
         ],
         "photo": "assets/smart-tvs/hisense-google-75-a7kq.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6621/6621194_sd.jpg",
-        "ref": "https://hisense.com/",
         "badge": "75\" Google TV"
     },
     {
@@ -1030,8 +924,6 @@
             "Ports: 3 × HDMI (eARC), 2 × USB, Optical, Wi-Fi, Bluetooth"
         ],
         "photo": "assets/smart-tvs/hisense-qled-50-e7nq.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6621/6621192_sd.jpg",
-        "ref": "https://hisense.com/",
         "badge": "Quantum Dot QLED"
     },
     {
@@ -1049,8 +941,6 @@
             "Ports: 4 × HDMI (2 × HDMI 2.1 4K@144Hz, eARC), 2 × USB"
         ],
         "photo": "assets/smart-tvs/hisense-qled-55-e7n-pro.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6621/6621190_sd.jpg",
-        "ref": "https://hisense.com/",
         "badge": "144Hz Game Mode Pro"
     },
     {
@@ -1068,8 +958,6 @@
             "Ports: 4 × HDMI (including 2 × HDMI 2.1 4K@144Hz), 2 × USB"
         ],
         "photo": "assets/smart-tvs/hisense-qled-65-e7n-pro.png",
-        "fallbackPhoto": "https://www.hisense.es/wp-content/uploads/2023/12/E7-PRO-55-75.png",
-        "ref": "https://www.hisense.es/televisores/65e7nq-pro/",
         "badge": "Subwoofer Built-In"
     },
     {
@@ -1087,8 +975,6 @@
             "Ports: 4 × HDMI (2 × HDMI 2.1 4K@144Hz, eARC), 2 × USB, Wi-Fi"
         ],
         "photo": "assets/smart-tvs/hisense-qled-75-e7k-pro.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6621/6621198_sd.jpg",
-        "ref": "https://hisense.com/",
         "badge": "75\" 144Hz QLED"
     },
     {
@@ -1106,8 +992,6 @@
             "Ports: 4 × HDMI (2 × HDMI 2.1 4K@144Hz), 2 × USB, Optical, Wi-Fi"
         ],
         "photo": "assets/smart-tvs/hisense-qled-85-e7n-pro.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6621/6621200_sd.jpg",
-        "ref": "https://hisense.com/",
         "badge": "85\" 144Hz Gaming"
     },
     {
@@ -1125,8 +1009,6 @@
             "Heavy-duty dual architectural metal stand legs with cable channel"
         ],
         "photo": "assets/smart-tvs/hisense-qled-100-e7nq-pro.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6621/6621206_sd.jpg",
-        "ref": "https://hisense.com/",
         "badge": "100\" Giant QLED"
     },
     {
@@ -1144,8 +1026,6 @@
             "Ports: 4 × HDMI (2 × HDMI 2.1 4K@144Hz), 2 × USB, Wi-Fi 6"
         ],
         "photo": "assets/smart-tvs/hisense-uled-55-u7k.jpg",
-        "fallbackPhoto": "https://hisense.co.za/wp-content/uploads/2024/07/55-U7K-TV-2023.jpg",
-        "ref": "https://hisense.co.za/products/hisense-55u7k-mini-led-uled-4k-tv/",
         "badge": "1000 Nits ULED"
     },
     {
@@ -1163,8 +1043,6 @@
             "Audio: 50W 2.1Ch with dedicated rear subwoofer and Dolby Atmos"
         ],
         "photo": "assets/smart-tvs/hisense-uled-65-u7nq.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6577/6577010_sd.jpg",
-        "ref": "https://hisense.com/",
         "badge": "IMAX Enhanced"
     },
     {
@@ -1182,8 +1060,6 @@
             "Ports: 4 × HDMI (2 × HDMI 2.1, eARC), 2 × USB, Wi-Fi 6E"
         ],
         "photo": "assets/smart-tvs/hisense-uled-75-u7nq.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6577/6577008_sd.jpg",
-        "ref": "https://hisense.com/",
         "badge": "75\" ULED"
     },
     {
@@ -1201,8 +1077,6 @@
             "Connectivity: 4 × HDMI (2 × HDMI 2.1 4K@144Hz), 2 × USB, Wi-Fi 6E"
         ],
         "photo": "assets/smart-tvs/hisense-miniled-55-u8kq.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6577/6577001_sd.jpg",
-        "ref": "https://hisense.com/",
         "badge": "3000 Nits Mini-LED"
     },
     {
@@ -1220,8 +1094,6 @@
             "Ports: 4 × HDMI (2 × HDMI 2.1 4K@144Hz), 2 × USB, Wi-Fi 6E"
         ],
         "photo": "assets/smart-tvs/hisense-miniled-65-u8nq.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6576/6576998_sd.jpg",
-        "ref": "https://hisense.com/",
         "badge": "1600+ Zones"
     },
     {
@@ -1239,8 +1111,6 @@
             "Ports: 4 × HDMI (2 × HDMI 2.1 4K@144Hz, eARC), 2 × USB, Wi-Fi 6E"
         ],
         "photo": "assets/smart-tvs/hisense-miniled-75-u8nq.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6577/6577004_sd.jpg",
-        "ref": "https://hisense.com/",
         "badge": "75\" Mini-LED"
     },
     {
@@ -1258,8 +1128,6 @@
             "Solid metal base with integrated cable management"
         ],
         "photo": "assets/smart-tvs/hisense-miniled-85-uxkq.jpg",
-        "fallbackPhoto": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6577/6577020_bd.jpg",
-        "ref": "https://hisense.com/",
         "badge": "85\" Mini-LED Titan"
     },
     {
@@ -1277,8 +1145,6 @@
             "Connectivity: 4 × HDMI (2 × HDMI 2.1 4K@144Hz), 2 × USB, Wi-Fi 6E"
         ],
         "photo": "assets/smart-tvs/hisense-miniled-100-u7kq.jpg",
-        "fallbackPhoto": "https://hisense.co.za/wp-content/uploads/2024/07/100U7K-front-with-feature.jpg",
-        "ref": "https://hisense.com/",
         "badge": "100\" Mini-LED Cinema"
     }
 ];
@@ -1323,7 +1189,7 @@
     'Hisense': ['All Hisense', 'VIDAA', 'GOOGLE', 'QLED', 'ULED', 'MINI LED']
   };
 
-  const sizes = ['All sizes', '50"', '55"', '65"', '75"', '85"', '98" - 115"'];
+  const sizes = ['All sizes', '50"', '55"', '65"', '75"', '77"', '83"', '85"', '86"', '97" - 115"'];
 
   let selectedBrand = 'All brands';
   let selectedSeries = 'All technologies';
@@ -1339,8 +1205,8 @@
   function renderFilterGroup(container, items, attr, current) {
     if (!container) return;
     container.innerHTML = items.map(item => {
-      const active = item.toLowerCase() === current.toLowerCase();
-      return `<button type="button" class="appliance-filter${active ? ' active' : ''}" data-${attr}="${safe(item)}">${safe(item)}</button>`;
+      const isActive = item.toLowerCase() === current.toLowerCase();
+      return `<button type="button" class="appliance-filter${isActive ? ' active' : ''}" data-${attr}="${safe(item)}" aria-pressed="${isActive}">${safe(item)}</button>`;
     }).join('');
   }
 
@@ -1370,7 +1236,7 @@
       // Size filter
       let matchSize = true;
       if (selectedSize !== 'All sizes') {
-        if (selectedSize === '98" - 115"') {
+        if (selectedSize === '97" - 115"') {
           const num = parseInt(item.size, 10);
           matchSize = num >= 97;
         } else {
@@ -1396,7 +1262,7 @@
         <figure class="appliance-photo">
           <a class="product-photo-link" href="${detailUrl}" target="_blank" rel="noopener" aria-label="Open full specifications for ${safe(tv.brand + ' ' + tv.model)}">
             <div class="appliance-image">
-            <img src="${safe(tv.photo)}" alt="${safe(tv.brand + ' ' + tv.model)}" loading="lazy" onerror="if(this.src!=='${safe(tv.fallbackPhoto)}'){this.src='${safe(tv.fallbackPhoto)}';}">
+            <img src="${safe(tv.photo)}" alt="${safe(tv.brand + ' ' + tv.model)}" loading="lazy" onerror="this.remove()">
             </div>
           </a>
         </figure>

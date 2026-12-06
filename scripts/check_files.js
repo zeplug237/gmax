@@ -20,3 +20,4 @@ for (const f of files) {
 }
 
 console.log(`\nAll files > 10KB: ${allValid}`);
+if (!allValid) process.exitCode = 1;

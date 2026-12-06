@@ -76,7 +76,6 @@
         eyebrow: `${product.brand} · ${product.series} · ${product.size}`,
         summary: product.summary,
         photo: product.photo,
-        fallbackPhoto: product.fallbackPhoto,
         specs: [`Brand: ${product.brand}`, `Series: ${product.series}`, `Screen size: ${product.size}`, ...product.specs],
         orderUrl: `order.html?kind=tv&brand=${encodeURIComponent(product.brand)}&category=${encodeURIComponent(product.series)}&model=${encodeURIComponent(product.brand + ' ' + product.model)}&size=${encodeURIComponent(product.size)}`
       };
@@ -88,7 +87,6 @@
         eyebrow: `${product.brand} · ${product.category}`,
         summary: product.summary,
         photo: product.photo,
-        fallbackPhoto: product.fallbackPhoto,
         specs: [`Brand: ${product.brand}`, `Category: ${product.category}`, ...(product.badge ? [`Model note: ${product.badge}`] : []), ...product.specs],
         orderUrl: `order.html?kind=appliance&category=${encodeURIComponent(product.category)}&model=${encodeURIComponent(product.brand + ' ' + product.model)}`
       };
@@ -100,7 +98,6 @@
         eyebrow: `${product.category} · ${product.dimensions}`,
         summary: product.summary,
         photo: product.photo,
-        fallbackPhoto: product.fallbackPhoto,
         specs: [`Category: ${product.category}`, `Dimensions: ${product.dimensions}`, ...(product.badge ? [`Model note: ${product.badge}`] : []), ...product.specs],
         orderUrl: `order.html?kind=living-room&category=${encodeURIComponent(product.category)}&model=${encodeURIComponent(product.name)}&dimensions=${encodeURIComponent(product.dimensions)}`
       };
@@ -125,7 +122,7 @@
     }
 
     back.href = config.back[0];
-    back.textContent = config.back[1];
+    back.textContent = `← ${config.back[1]}`;
 
     try {
       for (const script of config.scripts) await loadScript(script);
@@ -152,11 +149,7 @@
       const image3d = document.getElementById('product-detail-image-3d');
       for (const [target, alt] of [[image, detail.title], [image3d, `${detail.title} 3D-style view`]]) {
         target.alt = alt;
-        target.onerror = () => {
-          if (detail.fallbackPhoto && target.getAttribute('src') !== detail.fallbackPhoto) {
-            target.src = detail.fallbackPhoto;
-          }
-        };
+        target.onerror = () => target.remove();
         target.src = detail.photo;
       }
       window.initializeProduct3dViewer(image3d.closest('.product-spec-image-3d'));
