@@ -174,7 +174,7 @@
             <a class="product-photo-link" href="${detailUrl}" target="_blank" rel="noopener" aria-label="Open full specifications for ${safe(tablet.model)}">${photoContent}</a>
           </figure>
           <div class="product-card-content"><h4>${safe(tablet.model)}</h4><p class="product-card-summary">${safe(summary)}</p>
-            <a class="phone-order-button product-spec-button" href="${detailUrl}" target="_blank" rel="noopener">ORDER NOW <span>↗</span></a>
+            <a class="phone-order-button product-spec-button" href="${detailUrl}" target="_blank" rel="noopener">ORDER NOW</a>
           </div>
         </article>`;
       }).join('')}</div></section>`;

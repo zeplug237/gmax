@@ -1145,7 +1145,7 @@
         <div class="appliance-card-content">
           <h3>${safe(product.brand + ' ' + product.model)}</h3>
           <p class="appliance-summary">${safe(product.summary)}</p>
-          <a class="appliance-order-button product-spec-button" href="${detailUrl}" target="_blank" rel="noopener">ORDER NOW <span>↗</span></a>
+          <a class="appliance-order-button product-spec-button" href="${detailUrl}" target="_blank" rel="noopener">ORDER NOW</a>
         </div>
       </article>`;
     }).join('');
@@ -1237,7 +1237,7 @@
         <div class="appliance-card-content">
           <h3>${safe(item.name)}</h3>
           <p class="appliance-summary">${safe(item.summary)}</p>
-          <a class="appliance-order-button product-spec-button" href="${detailUrl}" target="_blank" rel="noopener">ORDER NOW <span>↗</span></a>
+          <a class="appliance-order-button product-spec-button" href="${detailUrl}" target="_blank" rel="noopener">ORDER NOW</a>
         </div>
       </article>`;
     }).join('');

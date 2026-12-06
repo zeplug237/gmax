@@ -50,7 +50,7 @@
     storage.setAttribute('aria-label', 'Configuration / option');
     setPlaceholder('Choose configuration');
     if (backLink) {
-      backLink.textContent = '← Back to Microsoft Surface';
+      backLink.textContent = 'Back to Microsoft Surface';
       backLink.href = 'computers.html#surface-catalog';
     }
     if (footerBack) {
@@ -73,7 +73,7 @@
     storage.setAttribute('aria-label', 'Preferred graphics card');
     setPlaceholder('Choose graphics card');
     if (backLink) {
-      backLink.textContent = '← Back to Gaming Machines';
+      backLink.textContent = 'Back to Gaming Machines';
       backLink.href = 'computers.html#gaming-machines';
     }
     if (footerBack) {
@@ -104,7 +104,7 @@
     storage.setAttribute('aria-label', 'Configuration (RAM & SSD)');
     setPlaceholder('Choose configuration');
     if (backLink) {
-      backLink.textContent = '← Back to Computers & MacBooks';
+      backLink.textContent = 'Back to Computers & MacBooks';
       backLink.href = 'computers.html#macbook-catalog';
     }
     if (footerBack) {
@@ -134,7 +134,7 @@
     storage.setAttribute('aria-label', 'Storage');
     setPlaceholder('Choose storage');
     if (backLink) {
-      backLink.textContent = '← Back to iPads & Tablets';
+      backLink.textContent = 'Back to iPads & Tablets';
       backLink.href = 'tablets.html#tablet-catalog';
     }
     if (footerBack) {
@@ -154,7 +154,7 @@
     storage.setAttribute('aria-label', 'Screen size');
     setPlaceholder('Choose screen size');
     if (backLink) {
-      backLink.textContent = '← Back to Smart TVs';
+      backLink.textContent = 'Back to Smart TVs';
       backLink.href = 'smart-tvs.html';
     }
     if (footerBack) {
@@ -173,7 +173,7 @@
     storage.setAttribute('aria-label', 'Furniture category');
     setPlaceholder('Choose category');
     if (backLink) {
-      backLink.textContent = '← Back to Living Room Collection';
+      backLink.textContent = 'Back to Living Room Collection';
       backLink.href = 'household-appliances.html#living-room-catalog';
     }
     if (footerBack) {
@@ -199,7 +199,7 @@
     storage.setAttribute('aria-label', 'Appliance category');
     setPlaceholder('Choose category');
     if (backLink) {
-      backLink.textContent = '← Back to Home & Living';
+      backLink.textContent = 'Back to Home & Living';
       backLink.href = 'household-appliances.html';
     }
     if (footerBack) {
@@ -228,7 +228,7 @@
     storage.setAttribute('aria-label', 'Equipment type');
     setPlaceholder('Choose equipment type');
     if (backLink) {
-      backLink.textContent = '← Back to networking';
+      backLink.textContent = 'Back to networking';
       backLink.href = 'networking.html';
     }
     if (footerBack) {

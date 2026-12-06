@@ -122,7 +122,7 @@
     }
 
     back.href = config.back[0];
-    back.textContent = `← ${config.back[1]}`;
+    back.textContent = config.back[1];
 
     try {
       for (const script of config.scripts) await loadScript(script);

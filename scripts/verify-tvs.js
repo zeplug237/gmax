@@ -92,7 +92,7 @@ if (['50"', '98"', '100"', '115"'].every(size => tvProducts.some(tv => tv.size =
 // 4. Verify photos open full specifications and ordering is on the details page.
 if (tvJs.includes('product-specifications.html?kind=tv&id=') &&
     tvJs.includes('class="tv-order-button product-spec-button"') &&
-    tvJs.includes('ORDER NOW <span>↗</span>') &&
+    tvJs.includes('>ORDER NOW</a>') &&
     !tvJs.includes('order.html?kind=tv') &&
     !tvJs.includes('Manufacturer / catalog reference')) {
   console.log('[PASS] TV cards show a photo link, name, summary and specifications-only ORDER NOW button.');

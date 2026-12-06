@@ -76,7 +76,7 @@
             <img src="${safe(photo.src)}" alt="${safe(photo.alt)}" loading="lazy">
           </a></figure>
           <div class="product-card-content"><h4>${safe(p.model)}</h4><p class="product-card-summary">${safe(summary)}</p>
-            <a class="phone-order-button product-spec-button" href="${detailUrl}" target="_blank" rel="noopener">ORDER NOW <span>↗</span></a>
+            <a class="phone-order-button product-spec-button" href="${detailUrl}" target="_blank" rel="noopener">ORDER NOW</a>
           </div>
         </article>`;
       }).join('')}</div></section>`;

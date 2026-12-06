@@ -1269,7 +1269,7 @@
         <div class="appliance-card-content">
           <h3>${safe(tv.brand + ' ' + tv.model)}</h3>
           <p class="appliance-summary">${safe(tv.summary)}</p>
-          <a class="tv-order-button product-spec-button" href="${detailUrl}" target="_blank" rel="noopener">ORDER NOW <span>↗</span></a>
+          <a class="tv-order-button product-spec-button" href="${detailUrl}" target="_blank" rel="noopener">ORDER NOW</a>
         </div>
       </article>`;
     }).join('');
