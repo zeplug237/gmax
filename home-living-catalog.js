@@ -840,7 +840,7 @@
         'Material: High-density engineered wood with moisture-resistant finish',
         'Built-in rear cable management pass-through slots'
       ],
-      photo: 'assets/living-room/tv-stand-kutis.png',
+      photo: 'assets/living-room/tv-stand-scandi-white.jpg',
       badge: 'Up to 65" TV'
     },
     {
@@ -855,7 +855,7 @@
         'Aesthetics: Grey and natural woodgrain with splayed solid oak legs',
         'Reinforced top surface weight rating up to 70 kg'
       ],
-      photo: 'assets/living-room/tv-stand-703.png',
+      photo: 'assets/living-room/tv-stand-cronos.jpg',
       badge: 'Scandinavian 160cm'
     },
     {
@@ -949,7 +949,7 @@
         'Backing: Anti-slip non-woven latex backing prevents slipping on tiles',
         'Stain-resistant fiber, shed-free and easy to vacuum'
       ],
-      photo: 'assets/living-room/carpet-shaggy-turkey.png',
+      photo: 'assets/living-room/carpet-silky-cotton.jpg',
       badge: 'Turkey 35mm Shaggy'
     },
     {
@@ -1011,7 +1011,7 @@
         'Comfort: High-resilience padded seat cushion with durable woven fabric',
         'Maximum weight capacity: 130 kg per chair'
       ],
-      photo: 'assets/living-room/chair-dining-hb2510129.png',
+      photo: 'assets/living-room/chair-set-imported-fedel.jpg',
       badge: 'Set of 4 Chairs'
     },
     {
@@ -1026,7 +1026,7 @@
         'Legs: Heavy-gauge matte black steel hairpin legs with floor levelers',
         'Tested weight rating up to 150 kg'
       ],
-      photo: 'assets/living-room/chair-armchair-scandi.png',
+      photo: 'assets/living-room/chair-set-imported-fedel.jpg',
       badge: 'Accent Lounge'
     },
 

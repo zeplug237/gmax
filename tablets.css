@@ -27,3 +27,4 @@
 @media(max-width:920px){.tablet-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tablet-filter-groups{justify-items:start}}
 @media(max-width:600px){.tablet-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tablet-card-photo{height:220px;margin:-9px -9px 9px}.tablet-product-photo{padding:4px}.tablet-device{transform:scale(.7) rotate(-5deg)}.tablet-brand-filter,.tablet-family-filter{padding:8px 9px;font-size:9px}}
 @media(max-width:440px){.tablet-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-color-scheme:dark){.tablet-card-photo{background:#fff!important}.tablet-brand-filter,.tablet-family-filter{color-scheme:only light!important}}
