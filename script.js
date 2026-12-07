@@ -76,6 +76,26 @@ if (nav) {
 
   const escapeMenuHtml = value => String(value || '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
 
+  const headerEl = document.querySelector('.site-header');
+  const isMobileViewport = () =>
+    typeof window !== 'undefined' && typeof window.matchMedia === 'function'
+      ? window.matchMedia('(max-width: 760px)').matches
+      : false;
+
+  const syncNavTop = () => {
+    if (!document.documentElement || !document.documentElement.style || !headerEl || !headerEl.getBoundingClientRect) return;
+    const rect = headerEl.getBoundingClientRect();
+    if (rect && typeof rect.bottom === 'number') {
+      document.documentElement.style.setProperty('--gmax-nav-top', `${Math.max(0, Math.round(rect.bottom))}px`);
+    }
+  };
+
+  const backdrop = document.createElement('div');
+  backdrop.id = 'nav-backdrop';
+  backdrop.className = 'nav-backdrop';
+  backdrop.hidden = true;
+  document.body.append(backdrop);
+
   const drillPanel = document.createElement('section');
   drillPanel.id = 'nav-drill-panel';
   drillPanel.className = 'nav-drill-panel';
@@ -83,52 +103,102 @@ if (nav) {
   drillPanel.hidden = true;
   document.body.append(drillPanel);
 
-  let activeTrigger = null;
+  const desktopDropdown = document.createElement('div');
+  desktopDropdown.id = 'nav-desktop-dropdown';
+  desktopDropdown.className = 'nav-desktop-dropdown';
+  desktopDropdown.setAttribute('aria-label', 'Category navigation');
+  desktopDropdown.hidden = true;
+  (headerEl || document.body).append(desktopDropdown);
 
-  const closeDrillPanel = () => {
-    drillPanel.hidden = true;
-    drillPanel.innerHTML = '';
-    if (document.body && document.body.style) document.body.style.overflow = '';
-    if (activeTrigger) {
+  let activeTrigger = null;
+  let desktopPinnedByClick = false;
+  let desktopCloseTimer = 0;
+
+  const syncBackdrop = () => {
+    backdrop.hidden = drillPanel.hidden && !nav.classList.contains('open');
+  };
+
+  const closeDesktopDropdown = () => {
+    clearTimeout(desktopCloseTimer);
+    desktopPinnedByClick = false;
+    desktopDropdown.hidden = true;
+    desktopDropdown.innerHTML = '';
+    if (activeTrigger && !isMobileViewport()) {
       activeTrigger.setAttribute('aria-expanded', 'false');
       activeTrigger = null;
     }
   };
 
+  const closeDrillPanel = () => {
+    drillPanel.hidden = true;
+    drillPanel.innerHTML = '';
+    if (activeTrigger && (isMobileViewport() || nav.classList.contains('open'))) {
+      activeTrigger.setAttribute('aria-expanded', 'false');
+      activeTrigger = null;
+    }
+    syncBackdrop();
+  };
+
+  const closeMobileMenuAll = () => {
+    closeDrillPanel();
+    nav.classList.remove('open');
+    if (toggle) {
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Open navigation');
+    }
+    syncBackdrop();
+  };
+
+  const openDesktopDropdown = (href, config, trigger, pinned = false) => {
+    clearTimeout(desktopCloseTimer);
+    closeDrillPanel();
+    if (activeTrigger && activeTrigger !== trigger) {
+      activeTrigger.setAttribute('aria-expanded', 'false');
+    }
+    activeTrigger = trigger;
+    desktopPinnedByClick = pinned;
+    trigger.setAttribute('aria-expanded', 'true');
+
+    const linksHtml = config.items.map(item => `
+      <a class="nav-desktop-link" href="${item.href}">${escapeMenuHtml(item.label)}</a>
+    `).join('');
+
+    desktopDropdown.innerHTML = `
+      <div class="container nav-desktop-bar">
+        <span class="nav-desktop-title">${escapeMenuHtml(config.title)}</span>
+        <div class="nav-desktop-links">${linksHtml}</div>
+        <a class="nav-desktop-all" href="${href}">${escapeMenuHtml(config.allLabel)} &rarr;</a>
+      </div>
+    `;
+    desktopDropdown.hidden = false;
+  };
+
   const openDrillPanel = (href, config, trigger) => {
+    closeDesktopDropdown();
+    syncNavTop();
     if (activeTrigger && activeTrigger !== trigger) {
       activeTrigger.setAttribute('aria-expanded', 'false');
     }
     activeTrigger = trigger;
     trigger.setAttribute('aria-expanded', 'true');
 
-    const backLabel = nav.classList.contains('open') ? 'Return to main menu' : 'Return to main page';
-    const cardsHtml = config.items.map(item => `
-      <a class="nav-drill-card" href="${item.href}">
-        <div>
-          <strong>${escapeMenuHtml(item.label)}</strong>
-          <small>${escapeMenuHtml(item.desc)}</small>
-        </div>
-        <span class="nav-drill-card-tag">Open</span>
-      </a>
+    const backLabel = 'Return to main menu';
+    const itemsHtml = config.items.map(item => `
+      <a class="nav-drill-link" href="${item.href}">${escapeMenuHtml(item.label)}</a>
     `).join('');
 
     drillPanel.innerHTML = `
-      <div class="container">
-        <div class="nav-drill-topbar">
-          <button type="button" class="nav-drill-back" id="nav-drill-back">${backLabel}</button>
-          <a class="nav-drill-all" href="${href}">${escapeMenuHtml(config.allLabel)}</a>
-        </div>
-        <div class="nav-drill-head">
-          <div class="eyebrow"><span class="eyebrow-dot"></span> SUB MENU</div>
-          <h2>${escapeMenuHtml(config.title)}</h2>
-          <p>${escapeMenuHtml(config.subtitle)}</p>
-        </div>
-        <div class="nav-drill-grid">${cardsHtml}</div>
+      <div class="nav-drill-topbar">
+        <button type="button" class="nav-drill-back" id="nav-drill-back">${backLabel}</button>
+        <span class="nav-drill-title">${escapeMenuHtml(config.title)}</span>
+      </div>
+      <div class="nav-drill-list">
+        ${itemsHtml}
+        <a class="nav-drill-link nav-drill-link-all" href="${href}">${escapeMenuHtml(config.allLabel)} &rarr;</a>
       </div>
     `;
     drillPanel.hidden = false;
-    if (document.body && document.body.style) document.body.style.overflow = 'hidden';
+    syncBackdrop();
 
     const backBtn = document.getElementById('nav-drill-back');
     if (backBtn) {
@@ -140,45 +210,106 @@ if (nav) {
     }
   };
 
+  const scheduleDesktopClose = () => {
+    if (desktopPinnedByClick) return;
+    clearTimeout(desktopCloseTimer);
+    desktopCloseTimer = setTimeout(closeDesktopDropdown, 160);
+  };
+
+  backdrop.addEventListener('click', closeMobileMenuAll);
+
+  desktopDropdown.addEventListener('mouseenter', () => {
+    clearTimeout(desktopCloseTimer);
+  });
+
+  if (headerEl) {
+    headerEl.addEventListener('mouseleave', scheduleDesktopClose);
+  } else {
+    nav.addEventListener('mouseleave', scheduleDesktopClose);
+    desktopDropdown.addEventListener('mouseleave', scheduleDesktopClose);
+  }
+
   Array.from(nav.children).forEach(link => {
     if (link.tagName !== 'A') return;
     const href = (link.getAttribute('href') || '').split('#')[0].split('?')[0];
     const config = navSubmenus[href];
-    if (!config) return;
+    if (!config) {
+      link.addEventListener('mouseenter', () => {
+        if (!isMobileViewport() && !desktopDropdown.hidden) closeDesktopDropdown();
+      });
+      return;
+    }
 
     link.classList.add('nav-dropdown-trigger');
     link.setAttribute('aria-haspopup', 'true');
     link.setAttribute('aria-expanded', 'false');
 
+    link.addEventListener('mouseenter', () => {
+      if (isMobileViewport() || nav.classList.contains('open')) return;
+      openDesktopDropdown(href, config, link, false);
+    });
+
     link.addEventListener('click', event => {
       event.preventDefault();
-      if (activeTrigger === link && !drillPanel.hidden) {
-        closeDrillPanel();
+      if (isMobileViewport() || nav.classList.contains('open')) {
+        if (activeTrigger === link && !drillPanel.hidden) {
+          closeDrillPanel();
+        } else {
+          openDrillPanel(href, config, link);
+        }
+        return;
+      }
+      if (activeTrigger === link && !desktopDropdown.hidden && desktopPinnedByClick) {
+        closeDesktopDropdown();
       } else {
-        openDrillPanel(href, config, link);
+        openDesktopDropdown(href, config, link, true);
       }
     });
   });
 
+  document.addEventListener('click', event => {
+    if (!desktopDropdown.hidden && headerEl && headerEl.contains && !headerEl.contains(event.target)) {
+      closeDesktopDropdown();
+    }
+  });
+
   document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && !drillPanel.hidden) closeDrillPanel();
+    if (event.key !== 'Escape') return;
+    if (!desktopDropdown.hidden) closeDesktopDropdown();
+    if (!drillPanel.hidden || nav.classList.contains('open')) closeMobileMenuAll();
   });
-}
-if (toggle && nav) {
-  toggle.addEventListener('click', () => {
-    const open = toggle.getAttribute('aria-expanded') === 'true';
-    toggle.setAttribute('aria-expanded', String(!open));
-    toggle.setAttribute('aria-label', open ? 'Open navigation' : 'Close navigation');
-    nav.classList.toggle('open', !open);
-  });
-  nav.addEventListener('click', event => {
-    const link = event.target.closest('a');
-    if (!link) return;
-    if (link.classList.contains('nav-dropdown-trigger')) return;
-    nav.classList.remove('open');
-    toggle.setAttribute('aria-expanded', 'false');
-    toggle.setAttribute('aria-label', 'Open navigation');
-  });
+
+  if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
+    window.addEventListener('resize', () => {
+      if (isMobileViewport()) {
+        closeDesktopDropdown();
+      } else {
+        closeMobileMenuAll();
+      }
+    });
+  }
+
+  if (toggle) {
+    toggle.addEventListener('click', () => {
+      const nextOpen = toggle.getAttribute('aria-expanded') !== 'true';
+      if (nextOpen) {
+        syncNavTop();
+        closeDesktopDropdown();
+        nav.classList.add('open');
+      } else {
+        closeMobileMenuAll();
+        return;
+      }
+      toggle.setAttribute('aria-expanded', 'true');
+      toggle.setAttribute('aria-label', 'Close navigation');
+      syncBackdrop();
+    });
+    nav.addEventListener('click', event => {
+      const link = event.target.closest('a');
+      if (!link || link.classList.contains('nav-dropdown-trigger')) return;
+      closeMobileMenuAll();
+    });
+  }
 }
 const revealObserver = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
   entries.forEach(entry => {
