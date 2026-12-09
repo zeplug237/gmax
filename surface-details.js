@@ -40,6 +40,9 @@
     }
     specList.append(row);
   });
+  window.renderProductReasons(document.getElementById('surface-detail-reasons-anchor'), {
+    kind: 'surface', title: model, summary: params.get('summary') || '', specs
+  });
 
   const options = params.get('orderOptions') || '';
   const orderParams = new URLSearchParams({ kind: 'computer', surface: '1', brand: 'Microsoft Surface', model });

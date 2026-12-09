@@ -206,9 +206,11 @@
       order.href = detail.orderUrl;
       if (kind === 'tv') {
         const fullSpecifications = content.querySelector('.macbook-spec-list');
-        fullSpecifications?.after(order);
+        const reasons = document.getElementById('product-detail-reasons-anchor');
+        (reasons || fullSpecifications)?.after(order);
         order.classList.add('tv-spec-order');
       }
+      if (kind === 'networking') order.classList.add('network-spec-order');
       if (kind === 'phone') {
         const colorField = document.getElementById('phone-color-field');
         const colorSelect = document.getElementById('phone-color-select');
@@ -243,6 +245,9 @@
         item.textContent = value;
         specs.append(item);
       }
+      window.renderProductReasons(document.getElementById('product-detail-reasons-anchor'), {
+        kind, title: detail.title, summary: detail.summary, specs: detail.specs
+      });
       content.hidden = false;
     } catch (loadError) {
       console.error(loadError);
