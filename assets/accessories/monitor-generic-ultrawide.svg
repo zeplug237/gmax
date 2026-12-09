@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Ultrawide monitor illustration</title>
+  <desc id="desc">A generic curved ultrawide computer monitor on a stand.</desc>
+  <defs><linearGradient id="screen" x2="0" y2="1"><stop stop-color="#233c55"/><stop offset="1" stop-color="#17252f"/></linearGradient></defs>
+  <rect width="640" height="480" rx="18" fill="#f3f6f2"/>
+  <path d="M84 105 Q320 76 556 105 L542 315 Q320 343 98 315 Z" fill="#11191e" stroke="#303e43" stroke-width="12"/>
+  <path d="M103 119 Q320 95 537 119 L526 301 Q320 325 114 301 Z" fill="url(#screen)"/>
+  <path d="M320 329v56m-74 20h148l-22-20h-104z" fill="#27383d"/>
+  <path d="M177 180h286M154 206h332" stroke="#84b8aa" stroke-opacity=".24" stroke-width="5"/>
+</svg>

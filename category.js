@@ -320,7 +320,9 @@
         .map(({ item, idx }) => {
           const detailUrl = `product-specifications.html?kind=accessories&id=${idx}`;
           return {
-            subGroup: categoryFilter ? item.brand : item.category,
+            subGroup: categoryFilter
+              ? (categoryFilter.toLowerCase() === 'monitors' ? 'Monitors' : item.brand)
+              : item.category,
             searchText: `${item.brand} ${item.category} ${item.model} ${item.badge || ''} ${item.summary} ${(item.specs || []).join(' ')}`.toLowerCase(),
             html: `<article class="appliance-card product-card">
               <figure class="appliance-photo"><a class="product-photo-link" href="${detailUrl}" target="_blank" rel="noopener" aria-label="Open full specifications for ${safe(item.brand + ' ' + item.model)}"><div class="appliance-image"><img src="${safe(item.photo)}" alt="${safe(item.brand + ' ' + item.model)}" loading="lazy" onerror="this.remove()"></div></a></figure>

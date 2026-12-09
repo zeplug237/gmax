@@ -1,6 +1,6 @@
 (() => {
   const phones = [];
-  const add = (brand, model, storage, display, chipset, camera, year) => phones.push({brand, model, storage, display, chipset, camera, year});
+  const add = (brand, model, storage, display, chipset, camera) => phones.push({brand, model, storage, display, chipset, camera});
 
   // Samsung Galaxy S base, Plus and Ultra models. Chipsets can differ by sales region.
   const galaxy = [
@@ -61,7 +61,7 @@
 
   function render() {
     const query = search.value.trim().toLowerCase();
-    const visible = phones.filter(p => (selectedBrand === 'all' || p.brand === selectedBrand) && `${p.brand} ${p.model} ${p.year} ${p.display} ${p.chipset} ${p.camera} ${p.storage.join(' ')}`.toLowerCase().includes(query));
+    const visible = phones.filter(p => (selectedBrand === 'all' || p.brand === selectedBrand) && `${p.brand} ${p.model} ${p.display} ${p.chipset} ${p.camera} ${p.storage.join(' ')}`.toLowerCase().includes(query));
     count.textContent = `${visible.length} phone models`;
     empty.hidden = visible.length > 0;
     groups.innerHTML = families.filter(f => selectedBrand === 'all' || f.brand === selectedBrand).map(f => {

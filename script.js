@@ -9,7 +9,8 @@ if (nav) {
       items: [
         { label: 'Routers', desc: 'Wi-Fi 5, Wi-Fi 6 & Wi-Fi 7 routers', href: 'category.html?section=networking&category=Router' },
         { label: 'Switches', desc: 'Unmanaged & PoE Gigabit network switches', href: 'category.html?section=networking&category=Switch' },
-        { label: 'WAVLINK', desc: 'WAVLINK routers, outdoor APs & repeaters', href: 'category.html?section=networking&brand=WAVLINK' },
+        { label: 'Access points', desc: 'Indoor, outdoor and long-range Wi-Fi access points', href: 'networking.html?category=Access%20point#network-products' },
+        { label: 'Repeaters', desc: 'TP-Link and Xiaomi Wi-Fi range extenders', href: 'networking.html?category=Repeater#network-products' },
         { label: 'Starlink', desc: 'Starlink kits, cables, mounts & power supplies', href: 'category.html?section=networking&brand=Starlink' }
       ]
     },
@@ -63,10 +64,11 @@ if (nav) {
     },
     'accessories.html': {
       title: 'Accessories',
-      subtitle: 'Choose headsets, fast chargers, power banks or portable power stations.',
+      subtitle: 'Browse headsets, monitors, chargers, power banks and portable power stations.',
       allLabel: 'View all Accessories',
       items: [
         { label: 'Headsets', desc: 'Soundcore by Anker, Sony WH-1000XM3 to XM6 & oraimo', href: 'category.html?section=accessories&category=Headsets' },
+        { label: 'Monitors', desc: 'Browse every monitor together: Samsung, MSI, Dell, LG & more', href: 'category.html?section=accessories&category=Monitors' },
         { label: 'Chargers', desc: 'Anker 45W–160W GaN, iPhone (Apple) & Samsung chargers', href: 'category.html?section=accessories&category=Chargers' },
         { label: 'Power Banks', desc: 'Anker 737, Prime, Zolo, MagGo & oraimo PowerJet', href: 'category.html?section=accessories&category=Power%20Banks' },
         { label: 'Power Stations', desc: 'HiTHIUM HeroEE, ColaSolar, EcoFlow, Anker SOLIX C1000 & itel Power Tank', href: 'category.html?section=accessories&category=Power%20Stations' }
@@ -396,11 +398,11 @@ if (homeHeroArt) {
       ]
     },
     {
-      brand: 'TP-LINK · WAVLINK',
+      brand: 'TP-LINK · ACCESS POINTS',
       kicker: 'NETWORK GEAR',
       headline: 'WI-FI 7 &\nOMADA APs',
       noteLabel: 'Home & Pro',
-      noteText: 'Routers, switches & CPE',
+      noteText: 'Access points & PoE gear',
       href: 'networking.html#network-products',
       cta: 'Explore',
       items: [
@@ -730,7 +732,7 @@ if (homeSearchForm && homeSearchInput && homeSearchResults) {
     if (!data.phone) {
       tasks.push(
         (window.GMAX_PHONE_IMAGES ? Promise.resolve() : loadCatalogScript('phone-images.js'))
-          .then(() => loadCatalogScript('phones-catalog.js'))
+          .then(() => loadCatalogScript('phones-catalog.js?v=2'))
       );
     }
     if (!data.tablet) tasks.push(loadCatalogScript('tablets-catalog.js'));
@@ -772,12 +774,12 @@ if (homeSearchForm && homeSearchInput && homeSearchResults) {
         const photo = photos[p.model] ? photos[p.model].src : '';
         items.push({
           title: p.model,
-          subtitle: `${p.brand} · ${p.year} · ${p.display} · ${p.chipset}`,
+          subtitle: `${p.brand} · ${p.display} · ${p.chipset}`,
           badge: 'Phones',
           photo,
           href: `product-specifications.html?kind=phone&id=${idx}`,
           catalogHref: 'phones.html#phone-catalog',
-          searchText: `${p.brand} ${p.model} ${p.year} ${p.display} ${p.chipset} ${p.camera} ${(p.storage || []).join(' ')} phone smartphone`.toLowerCase()
+          searchText: `${p.brand} ${p.model} ${p.display} ${p.chipset} ${p.camera} ${(p.storage || []).join(' ')} phone smartphone`.toLowerCase()
         });
       });
     }

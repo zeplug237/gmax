@@ -16,12 +16,13 @@
   const brand = params.get('brand') || '';
   const category = params.get('category') || '';
   const passedSize = params.get('size') || '';
+  const preferredColor = params.get('color') || '';
 
   const orderLabel = document.querySelector('label[for="order-storage"]');
   const modelLabel = document.querySelector('label[for="order-model"]');
   const orderIntro = document.querySelector('.order-intro');
   const backLink = document.querySelector('.order-back');
-  const footerBack = document.querySelector('.site-footer a');
+  const footerBack = document.querySelector('.site-footer .footer-return');
   const options = (params.get('options') || '').split('|').filter(Boolean);
   model.value = params.get('model') || '';
 
@@ -296,6 +297,7 @@
       `${surfaceOrder ? 'Surface model' : gamingOrder ? 'Gaming machine family' : macbookOrder ? 'MacBook model' : tabletOrder ? 'Tablet model' : tvOrder ? 'Smart TV model' : livingOrder ? 'Item / Model' : applianceOrder ? 'Appliance model' : networkingOrder ? 'Equipment' : 'Phone model'}: ${data.get('model')}`,
       `${surfaceOrder ? 'Configuration' : gamingOrder ? 'Preferred graphics card (subject to model availability)' : macbookOrder ? 'Configuration (RAM & SSD)' : tvOrder ? 'Screen size' : livingOrder ? 'Category' : applianceOrder ? 'Category' : networkingOrder ? 'Equipment type' : 'Storage'}: ${data.get('storage')}`
     ];
+    if (preferredColor) lines.push(`Preferred color: ${preferredColor}`);
 
     const email = data.get('email');
     if (email) {

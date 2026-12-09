@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Flat monitor illustration</title>
+  <desc id="desc">A generic flat-screen computer monitor on a stand.</desc>
+  <defs><linearGradient id="screen" x2="0" y2="1"><stop stop-color="#315777"/><stop offset="1" stop-color="#17252f"/></linearGradient></defs>
+  <rect width="640" height="480" rx="18" fill="#f3f6f2"/>
+  <rect x="100" y="90" width="440" height="260" rx="12" fill="#121a1f" stroke="#303e43" stroke-width="12"/>
+  <rect x="119" y="109" width="402" height="222" rx="4" fill="url(#screen)"/>
+  <path d="M320 355v51m-74 20h148l-22-20h-104z" fill="#27383d"/>
+  <path d="M150 182h340M150 205h340" stroke="#84b8aa" stroke-opacity=".24" stroke-width="5"/>
+</svg>

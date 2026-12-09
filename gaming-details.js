@@ -14,6 +14,8 @@
     document.getElementById('gaming-detail-image').src = photo;
   }
   document.getElementById('gaming-detail-image').alt = `${model} gaming computer`;
+  const galleryPhotos = window.GMAX_PRODUCT_GALLERIES && window.GMAX_PRODUCT_GALLERIES[`gaming|${model}`];
+  if (galleryPhotos) window.renderProductGallery(document.querySelector('.gaming-detail-photo'), model, galleryPhotos);
   document.getElementById('gaming-detail-brand').textContent = brand;
   document.getElementById('gaming-detail-gpu').textContent = gpu;
   document.getElementById('gaming-detail-title').textContent = model;

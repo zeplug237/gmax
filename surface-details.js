@@ -13,6 +13,8 @@
     document.getElementById('surface-detail-image').src = photo;
   }
   document.getElementById('surface-detail-image').alt = `Microsoft ${model}`;
+  const galleryPhotos = window.GMAX_PRODUCT_GALLERIES && window.GMAX_PRODUCT_GALLERIES[`surface|${model}`];
+  if (galleryPhotos) window.renderProductGallery(document.querySelector('.gaming-detail-photo'), model, galleryPhotos);
   document.getElementById('surface-detail-family').textContent = family;
   document.getElementById('surface-detail-title').textContent = model;
   document.getElementById('surface-detail-summary').textContent = params.get('summary') || '';

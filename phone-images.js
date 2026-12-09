@@ -108,7 +108,7 @@ window.GMAX_PHONE_IMAGES = {
     "alt": "iPhone 12 Pro product photo",
   },
   "iPhone 12 Pro Max": {
-    "src": "assets/phones/iphone-12-pro-max.jpg",
+    "src": "assets/phones/iphone-12-pro-max-official.jpg",
     "alt": "iPhone 12 Pro Max product photo",
   },
   "iPhone 13 mini": {

@@ -19,14 +19,9 @@
   document.getElementById('macbook-spec-title').textContent = product.model;
   document.getElementById('macbook-spec-summary').textContent = product.summary;
 
-  const image = document.getElementById('macbook-spec-image');
-  const image3d = document.getElementById('macbook-spec-image-3d');
-  for (const [target, alt] of [[image, product.model], [image3d, `${product.model} 3D-style view`]]) {
-    target.alt = alt;
-    target.onerror = () => target.remove();
-    target.src = product.photo;
-  }
-  window.initializeProduct3dViewer(image3d.closest('.product-spec-image-3d'));
+  const galleryPhotos = window.GMAX_PRODUCT_GALLERIES && window.GMAX_PRODUCT_GALLERIES['macbook|' + product.model];
+  const fallbackPhoto = [{ src: product.photo, label: 'Product photo' }];
+  window.renderProductGallery(document.getElementById('macbook-spec-gallery-anchor'), product.model, galleryPhotos && galleryPhotos.length ? galleryPhotos : fallbackPhoto);
 
   const order = document.getElementById('macbook-spec-order');
   order.href = window.buildMacbookOrderUrl(product);

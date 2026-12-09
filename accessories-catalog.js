@@ -294,6 +294,26 @@
     },
 
     // =========================================================================
+    // APPLE HEADSETS
+    // =========================================================================
+    {
+      brand: 'Apple',
+      category: 'Headsets',
+      model: 'AirPods Max 2 (USB-C)',
+      badge: 'H2 · ANC · Lossless USB-C',
+      photo: 'assets/accessories/apple-airpods-max-2-midnight.png',
+      summary: 'Apple over-ear headphones with H2-powered noise cancellation, Adaptive Audio, Personalized Spatial Audio and lossless USB-C audio.',
+      specs: [
+        'Audio: Apple-designed dynamic driver · H2 chip · Adaptive EQ',
+        'Listening modes: Active Noise Cancellation, Transparency and Adaptive Audio',
+        'Spatial audio: Personalized Spatial Audio with dynamic head tracking',
+        'Connectivity: Bluetooth wireless · USB-C wired lossless and low-latency audio',
+        'Battery: Up to 20 hours of listening with Active Noise Cancellation enabled',
+        'Controls: Digital Crown, listening-mode button, Voice Isolation and Siri features'
+      ]
+    },
+
+    // =========================================================================
     // CHARGERS — ANKER (45W, 100W, 120W, 160W)
     // =========================================================================
     {
@@ -536,16 +556,21 @@
       brand: 'HiTHIUM',
       category: 'Power Stations',
       model: 'HeroEE 2 (2,009.6Wh · 1,000W)',
-      badge: '2kWh LiFePO4 · 1,000W',
-      photo: 'assets/accessories/hithium-heroee-2.jpg',
-      summary: 'High-capacity 2kWh Grade-A LiFePO4 portable power station with 1,000W pure sine-wave output, 1,400W AC input and 450W solar.',
+      badge: '2kWh LiFePO₄ · 1,000W Pure Sine Wave',
+      photo: 'assets/accessories/hithium-heroee-2-official.png',
+      gallery: [
+        { src: 'assets/accessories/hithium-heroee-2-official.png', label: 'Official product view' },
+        { src: 'assets/accessories/hithium-heroee-2-angle-2.png', label: 'Rear panel and ventilation' },
+        { src: 'assets/accessories/hithium-heroee-2-display.png', label: 'Top panel, display and outlets' }
+      ],
+      summary: '2,009.6Wh LiFePO₄ power station with 1,000W pure sine-wave output and an integrated solar controller.',
       specs: [
-        'Battery capacity: 2,003.2Wh – 2,009.6Wh (6.4V / 314Ah Grade-A LiFePO4 cell structure)',
-        'Battery cycle life: Up to 11,000 cycles (~6,000 cycles @ 80% SOH)',
-        'AC output: 1,000W rated Pure Sine Wave',
-        'AC & solar input: Up to 1,400W AC input (176–264V AC, 50/60Hz) · 450W max Solar PV (12–50V DC, 20A max)',
-        'EPS / UPS switchover: Automatic 20ms emergency backup switchover · Integrated 3-in-1 design',
-        'Dimensions & weight: Approx. 280 × 210 × 311mm · approx. 18.3 kg'
+        'Battery energy: 2,009.6Wh · 6.4V / 314Ah Grade-A LiFePO₄',
+        'Rated AC output: 1,000W pure sine wave',
+        'AC input: Up to 1,000W',
+        'Solar PV input: Up to 450W · 12–50V DC · 20A maximum',
+        'Cell cycle life: 6,000 cycles to 80% state of health',
+        'Integrated inverter, solar controller and lithium battery · approx. 18.3kg'
       ]
     },
     {
@@ -578,6 +603,24 @@
         'AC & solar input: 220V AC grid input (up to 350W max) · 12V–60V DC Solar PV (200W–250W max)',
         'Outputs & build: Universal AC outlet, USB-A, USB-C & DC outputs · approx. 8.26–8.7 kg',
         'Operation: Silent zero-emission backup with intelligent BMS thermal & overload protections'
+      ]
+    },
+    {
+      brand: 'ColaSolar',
+      category: 'Power Stations',
+      model: 'Cola 2000 (2,009.6Wh · 1,000W)',
+      badge: '2kWh LiFePO₄ · 1,000W Pure Sine Wave',
+      photo: 'assets/accessories/colasolar-cola-2000.webp',
+      gallery: [
+        { src: 'assets/accessories/colasolar-cola-2000.webp', label: 'Front view' },
+        { src: 'assets/accessories/colasolar-cola-2000-angle-2.webp', label: 'Alternate product view' }
+      ],
+      summary: 'ColaSolar 2kWh all-in-one portable energy storage system with 1,000W pure sine-wave AC output and solar charging.',
+      specs: [
+        'Battery: 2kWh-class LiFePO₄ storage system',
+        'AC output: 1,000W pure sine wave at 220V',
+        'Charging: 800W AC input · 450W DC input (manufacturer-listed)',
+        'Dimensions & weight: 280 × 213 × 291mm · approx. 18.5kg'
       ]
     },
     {
@@ -744,7 +787,13 @@
       category: 'Power Stations',
       model: 'SOLIX C1000 (Gen 1 · 1,056Wh · 1,800W)',
       badge: '1,056Wh LFP · 58-Min Charge',
-      photo: 'assets/accessories/anker-solix-c1000.jpg',
+      photo: 'assets/accessories/anker-solix-c1000.png',
+      gallery: [
+        { src: 'assets/accessories/anker-solix-c1000.png', label: 'Front three-quarter view' },
+        { src: 'assets/accessories/anker-solix-c1000-angle-2.png', label: 'Side view' },
+        { src: 'assets/accessories/anker-solix-c1000-angle-3.png', label: 'Rear view' },
+        { src: 'assets/accessories/anker-solix-c1000-angle-4.png', label: 'Ports and display' }
+      ],
       summary: '1,056Wh LiFePO4 power station with 1,800W continuous AC (SurgePad 2,400W), 58-minute HyperFlash recharge and 600W solar.',
       specs: [
         'Model code: A1761 · Capacity: 1,056Wh (330,000mAh) · LiFePO4 (3,000+ cycles to 80%)',
@@ -759,7 +808,13 @@
       category: 'Power Stations',
       model: 'SOLIX C1000 Gen 2 (1,024Wh · 2,000W)',
       badge: '2,000W AC · 49-Min Charge',
-      photo: 'assets/accessories/anker-solix-c1000-gen2.webp',
+      photo: 'assets/accessories/anker-solix-c1000-gen2.png',
+      gallery: [
+        { src: 'assets/accessories/anker-solix-c1000-gen2.png', label: 'Front three-quarter view' },
+        { src: 'assets/accessories/anker-solix-c1000-gen2-angle-2.png', label: 'Side view' },
+        { src: 'assets/accessories/anker-solix-c1000-gen2-angle-3.png', label: 'Rear view' },
+        { src: 'assets/accessories/anker-solix-c1000-gen2-angle-4.png', label: 'Ports and display' }
+      ],
       summary: 'Upgraded 1,024Wh LiFePO4 SOLIX C1000 Gen 2 delivering 2,000W continuous AC (3,000W surge), 49-min UltraFast recharge and <10ms UPS.',
       specs: [
         'Model code: A1763 · Capacity: 1,024Wh · LiFePO4 (4,000 cycles to 80%+)',
@@ -798,6 +853,61 @@
         'Charging & UPS: ~2 hours dual-charging (Grid + Solar) · <20ms UPS automatic switchover',
         'Ports & noise: AC sockets, USB-C, USB-A & 12V DC · Quiet operation (<45dB) · approx. 19 kg'
       ]
+    },
+    // Monitors
+    {
+      brand: 'Samsung', category: 'Monitors', model: '32-inch CR50 Curved Monitor (LC32R500)',
+      badge: 'FHD · 75Hz · 1800R Curved', photo: 'assets/accessories/monitor-samsung-cr50-32.jpg',
+      summary: '32-inch curved Full HD VA monitor with AMD FreeSync.',
+      specs: ['Screen: 32-inch VA, 1800R curve', 'Resolution: 1920 × 1080 (Full HD)', 'Refresh rate: Up to 75Hz · AMD FreeSync']
+    },
+    {
+      brand: 'MSI', category: 'Monitors', model: '32-inch MAG 321CUP',
+      badge: '4K UHD · 160Hz · 1500R Curved', photo: 'assets/accessories/monitor-msi-mag-321cup.png',
+      summary: '31.5-inch curved 4K UHD gaming monitor with a 160Hz refresh rate.',
+      specs: ['Panel: 31.5-inch VA, 1500R curve', 'Resolution: 3840 × 2160 (4K UHD)', 'Refresh rate: 160Hz · 1ms MPRT · Adaptive-Sync']
+    },
+    {
+      brand: 'Dell', category: 'Monitors', model: '34-inch S3422DWG Curved Gaming Monitor',
+      badge: 'WQHD · 144Hz · FreeSync Premium Pro', photo: 'assets/accessories/monitor-dell-s3422dwg.png',
+      summary: '34-inch curved ultrawide gaming monitor for immersive play and productivity.',
+      specs: ['Panel: 34-inch VA, 1800R curve, 21:9 aspect ratio', 'Resolution: 3440 × 1440 (WQHD)', 'Refresh rate: Up to 144Hz · DisplayHDR 400 · AMD FreeSync Premium Pro']
+    },
+    {
+      brand: 'Samsung', category: 'Monitors', model: '49-inch Odyssey G9 G95C (LS49CG954)',
+      badge: 'DQHD · 240Hz · DisplayHDR 1000', photo: 'assets/accessories/monitor-samsung-odyssey-g9-49.jpg',
+      summary: '49-inch 32:9 curved gaming monitor with Dual QHD resolution and a 240Hz refresh rate.',
+      specs: ['Panel: 49-inch 1000R curved VA', 'Resolution: 5120 × 1440 (Dual QHD)', 'Refresh rate: 240Hz · 1ms GtG · DisplayHDR 1000']
+    },
+    {
+      brand: 'Samsung', category: 'Monitors', model: '55-inch Odyssey Ark (LS55CG970)',
+      badge: '4K UHD · 165Hz · 1000R Curved', photo: 'assets/accessories/monitor-samsung-odyssey-ark-55.jpg',
+      summary: '55-inch curved 4K gaming display with cockpit mode, Multi View and an included Ark Dial.',
+      specs: ['Panel: 55-inch 1000R curved VA with Quantum Mini LED', 'Resolution: 3840 × 2160 (4K UHD)', 'Refresh rate: 165Hz · 1ms response time · FreeSync Premium Pro']
+    },
+    {
+      brand: 'Generic', category: 'Monitors', model: '49-inch No-name Curved Monitor (advertised 4K / 165Hz)',
+      badge: '49-inch · 165Hz · Seller-advertised 4K', photo: 'assets/accessories/monitor-generic-ultrawide.jpg',
+      summary: 'Unbranded 49-inch ultrawide monitor listed with 165Hz refresh and 4K resolution; confirm the panel label and native resolution before purchase.',
+      specs: ['Screen size: 49-inch ultrawide', 'Seller-advertised resolution: 4K · advertised refresh rate: 165Hz', 'Generic model with no confirmed model code; verify native resolution, ports and warranty with the seller']
+    },
+    {
+      brand: 'Dell', category: 'Monitors', model: '32-inch G3223Q 4K Gaming Monitor',
+      badge: '4K UHD · 144Hz · HDMI 2.1', photo: 'assets/accessories/monitor-dell-g3223q.png',
+      summary: '32-inch Fast IPS gaming monitor with 4K resolution, HDMI 2.1 and adaptive sync.',
+      specs: ['Panel: 32-inch Fast IPS', 'Resolution: 3840 × 2160 (4K UHD)', 'Refresh rate: Up to 144Hz · 1ms GtG · HDMI 2.1 · FreeSync Premium Pro']
+    },
+    {
+      brand: 'Dell', category: 'Monitors', model: '32-inch S3222HG Curved Gaming Monitor',
+      badge: 'FHD · 165Hz · 1800R Curved', photo: 'assets/accessories/monitor-dell-s3222hg.jpg',
+      summary: '32-inch curved Full HD gaming monitor with a 165Hz refresh rate.',
+      specs: ['Panel: 31.5-inch VA, 1800R curve', 'Resolution: 1920 × 1080 (Full HD)', 'Refresh rate: 165Hz · AMD FreeSync Premium']
+    },
+    {
+      brand: 'LG', category: 'Monitors', model: '49-inch UltraGear 49GR85DC-B',
+      badge: 'DQHD · 240Hz · DisplayHDR 1000', photo: 'assets/accessories/monitor-lg-ultragear-49.jpg',
+      summary: '49-inch 32:9 curved UltraGear gaming monitor with Dual QHD resolution and a 240Hz refresh rate.',
+      specs: ['Panel: 49-inch 1000R curved VA', 'Resolution: 5120 × 1440 (Dual QHD)', 'Refresh rate: 240Hz · 1ms GtG · DisplayHDR 1000 · FreeSync Premium Pro']
     }
   ];
 
@@ -820,8 +930,8 @@
     "'": '&#39;'
   }[ch]));
 
-  const categories = ['All accessories', 'Headsets', 'Chargers', 'Power Banks', 'Power Stations'];
-  const brands = ['All brands', 'Soundcore', 'Sony', 'oraimo', 'Anker', 'Apple', 'Samsung', 'HiTHIUM', 'ColaSolar', 'EcoFlow', 'itel'];
+  const categories = ['All accessories', 'Headsets', 'Chargers', 'Power Banks', 'Power Stations', 'Monitors'];
+  const brands = ['All brands', 'Soundcore', 'Sony', 'oraimo', 'Anker', 'Apple', 'Samsung', 'HiTHIUM', 'ColaSolar', 'EcoFlow', 'itel', 'MSI', 'Dell', 'Generic', 'LG'];
 
   let selectedCategory = 'All accessories';
   let selectedBrand = 'All brands';

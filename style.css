@@ -14,8 +14,12 @@
 .phone-card-photo img{position:absolute;inset:0;mix-blend-mode:multiply}
 .network-product-image{position:relative}
 .network-product-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;padding:22px;mix-blend-mode:multiply}
+/* Filtered catalog cards are inserted on every click; avoid replaying the
+   entrance animation, which can make the first result set appear blank. */
+.network-product-card{animation:none!important}
 .phone-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.storage-option{text-align:center}.order-page{padding:74px 0 90px;background:#f5f6f0;min-height:calc(100vh - 190px)}.order-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}.order-intro h1{font:700 clamp(42px,5vw,64px)/1.04 var(--display);letter-spacing:-.06em;margin:16px 0}.order-intro h1 em{font-style:normal;color:#6c8c66}.order-intro p{max-width:340px;color:#72827e;font-size:13px;line-height:1.8}.order-form{max-width:570px}.order-back{font-size:12px;font-weight:700;color:#526669}.order-back:hover{color:#6c8c66}@media(max-width:920px){.phone-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.phone-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.phone-card{padding:9px}.phone-card-photo{margin:-9px -9px 9px;height:150px}.phone-card h4{font-size:12px;margin:6px 0 9px}.phone-card-top{font-size:7px}.phone-symbol{height:20px;width:20px}.spec-list div{padding:5px 0}.spec-list span{font-size:6px}.spec-list b{font-size:8px}.storage-label{font-size:7px;display:block}.storage-label small{display:block}.storage-option{padding:6px 5px;font-size:8px}.phone-order-button{padding:9px 8px;font-size:8px}.order-page{padding:48px 0 60px}.order-layout{grid-template-columns:1fr;gap:22px}.order-intro h1{font-size:43px}.order-form{padding:20px}}
 @media(max-width:440px){.phone-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:901px){.tablet-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .network-product-grid{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:920px){.network-product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.network-product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.network-product-image{height:150px}.network-product-info{padding:10px}.network-product-info h3{font-size:14px}.network-product-speed{font-size:8px;padding:7px}.network-product-info ul{font-size:8px;padding-left:13px}.network-buy-button{font-size:8px;padding:9px 8px}}
 .brand{gap:0}.brand-logo{display:block;width:238px;height:auto}.brand-footer .brand-logo{width:238px}@media(max-width:760px){.brand-logo{width:196px}.brand-footer .brand-logo{width:204px}}
 .hero-actions .button{min-height:54px;padding:0 23px;border-radius:999px;gap:13px;font-size:13px;letter-spacing:.01em;box-shadow:0 10px 25px rgba(0,0,0,.16)}.hero-actions .button-lime{background:linear-gradient(135deg,#ddff75,#c9ef51);color:#102b35}.hero-actions .button-lime:hover{background:#e7ff9d;box-shadow:0 14px 28px rgba(0,0,0,.2)}.hero-actions .button-ghost{border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.055);backdrop-filter:blur(8px)}.hero-actions .button-ghost:hover{border-color:var(--lime);background:rgba(215,250,98,.12)}.hero-actions .button svg,.cta-action .button svg{width:18px;height:18px;flex:none}.hero-actions .talk-icon{color:var(--lime)}.hero-actions .button:focus-visible,.cta-action .button:focus-visible,.whatsapp-float:focus-visible{outline:3px solid #f2ffbd;outline-offset:4px}.cta-action .button-dark{min-height:50px;padding:0 22px;border-radius:10px;gap:14px;font-size:13px;box-shadow:0 10px 22px rgba(16,43,53,.18)}.cta-action .button-dark:hover{background:#1d414a;box-shadow:0 14px 25px rgba(16,43,53,.22)}.topbar a,.nav-contact{transition:background .2s,color .2s,transform .2s}.topbar a:hover{text-decoration:underline;text-underline-offset:4px}.main-nav .nav-contact{border-radius:999px}.nav-contact:hover{background:#244650!important;transform:translateY(-1px)}.whatsapp-float{right:20px;bottom:20px;min-height:50px;padding:11px 18px;border:1px solid rgba(255,255,255,.6);background:linear-gradient(135deg,#25d366,#16a85a);gap:10px;border-radius:999px;box-shadow:0 10px 28px rgba(12,88,51,.3);font-size:12px;letter-spacing:.01em}.whatsapp-float:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(12,88,51,.36)}.whatsapp-icon{width:22px;height:22px;display:block;flex:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(max-width:760px){.hero-actions{gap:9px;flex-wrap:wrap}.hero-actions .button{min-height:50px;padding:0 17px;font-size:12px}.whatsapp-float{right:13px;bottom:13px;min-height:48px;padding:10px 15px}.whatsapp-icon{width:21px;height:21px}}
@@ -46,7 +50,6 @@
 
 .macbook-spec-toggle{position:relative;display:block;width:100%;padding:0;border:0;background:transparent;cursor:pointer;text-decoration:none}
 .macbook-spec-toggle:focus-visible{outline:3px solid #173d35;outline-offset:-3px}
-.macbook-spec-toggle:after{content:"VIEW SPECS";position:absolute;right:14px;bottom:14px;padding:7px 10px;border-radius:3px;background:#173d35;color:#d6ee9b;font-size:9px;font-weight:700;letter-spacing:.06em}
 .macbook-spec-page{max-width:980px;margin:0 auto;padding:32px 20px 60px}
 .macbook-spec-back{display:inline-block;margin-bottom:22px;color:#557260;font-size:12px}
 .macbook-spec-content{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
@@ -70,14 +73,24 @@
 .phone-card.product-card .product-card-content{padding:0}
 .product-spec-content .phone-order-button{margin-top:20px}
 .product-spec-content .macbook-spec-photo{grid-column:2;grid-row:1}
-.product-spec-content .macbook-spec-list{grid-row:2}
+.product-spec-content .macbook-spec-list{grid-column:1/-1;grid-row:2;margin-top:0;padding:20px}
 .product-spec-content .phone-order-button{max-width:260px}
+.product-spec-content .phone-order-button.tv-spec-order{display:flex;width:min(260px,100%);max-width:none;margin:20px auto 0;justify-content:center;text-align:center}
 .tablet-card-photo .product-photo-link{height:100%;display:grid;place-items:center}
 .tablet-card-photo .product-photo-link img{width:100%;height:100%;object-fit:contain}
 .network-product-photo .product-photo-link{height:100%}
 .appliance-photo>.product-photo-link{height:100%}
 .product-card .appliance-card-content{padding-bottom:18px}
 .product-spec-photo-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:center;overflow:hidden}
+.product-detail-gallery{min-width:0;margin:0;padding:12px;background:#f8faf4;border:1px solid #edf0e9}
+.product-gallery-view{display:grid;place-items:center;min-height:260px}
+.product-gallery-main{display:block;width:100%;height:300px;object-fit:contain}
+.product-gallery-caption{margin-top:5px;color:#72827e;font-size:11px;text-align:center}
+.product-gallery-thumbnails{display:flex;justify-content:center;gap:8px;margin-top:12px;flex-wrap:wrap}
+.product-gallery-thumb{width:74px;height:64px;padding:3px;background:#fff;border:1px solid #dce4dc;border-radius:3px;cursor:pointer}
+.product-gallery-thumb[aria-pressed="true"]{border:2px solid #173d35}
+.product-gallery-thumb:focus-visible{outline:2px solid #173d35;outline-offset:2px}
+.product-gallery-thumb img{width:100%;height:100%;object-fit:contain}
 .product-spec-image{min-width:0;padding:10px 6px 6px;background:#f8faf4;border:1px solid #edf0e9}
 .product-spec-image>span{display:block;margin-bottom:5px;text-align:center;font-size:8px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#7c8b82}
 .product-spec-photo-pair .product-spec-image img{height:260px;transform:none;filter:none}
@@ -93,6 +106,7 @@
 .product-3d-hint{margin:5px 0 0;text-align:center;color:#72827e;font-size:8px;line-height:1.4}
 @media(prefers-reduced-motion:reduce){.product-spec-image-3d .product-3d-stage img{transition:none}}
 @media(max-width:680px){.product-spec-content .macbook-spec-photo{grid-column:auto;grid-row:auto}.product-spec-content .macbook-spec-list{grid-row:auto}.product-spec-content .phone-order-button{max-width:none}}
+@media(max-width:680px){.product-gallery-view{min-height:210px}.product-gallery-main{height:220px}.product-gallery-thumb{width:62px;height:54px}}
 @media(max-width:680px){.product-spec-photo-pair{gap:7px;padding:8px}.product-spec-photo-pair .product-spec-image img{height:190px}.product-spec-photo-pair .product-spec-image-3d .product-3d-stage img{height:190px}}
 .tv-action-row{display:block;margin-top:auto;width:100%}
 .tv-order-button{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;padding:12px 14px;border-radius:4px;background:#173d35;color:#d6ee9b;font-size:10px;font-weight:700;letter-spacing:.04em;transition:background .2s,color .2s,transform .2s;text-align:center;text-decoration:none}
@@ -154,11 +168,15 @@ h1 em,h2 em{color:#d7fa62}
 .service-grid{gap:16px}
 .service-card{background:#fff;border:1px solid #e3e4dc;border-radius:8px;padding:23px;min-height:340px;transition:transform .2s,border-color .2s,box-shadow .2s}
 .service-card:hover{transform:translateY(-3px);border-color:#c9d1c3;box-shadow:0 12px 26px rgba(32,51,47,.07)}
-.service-featured{background:#193d46;border-color:#193d46}
+.service-featured{background:#fff;border-color:#e3e4dc;color:#102b35}
 .service-kicker{font-size:9px;letter-spacing:.09em;color:#687a7e}
 .service-card h3{font-size:22px;letter-spacing:-.035em}
 .service-card p{font-size:13px;line-height:1.7;color:#687a7e}
-.service-featured p{color:#d0d9d3}
+.service-featured .service-kicker,.service-featured h3,.service-featured p,.service-featured .card-link{color:#102b35}
+.phone-color-field{display:grid;gap:6px;margin:16px 0 0;max-width:320px}
+.phone-color-field[hidden]{display:none}
+.phone-color-field label{font-size:12px;font-weight:700;color:#102b35}
+.phone-color-field select{width:100%;min-height:42px;padding:9px 12px;border:1px solid #dfe5df;border-radius:4px;background:#fff;color:#102b35;font:inherit}
 .card-link{font-size:12px}
 .starlink-band{background:#e9ece4;color:var(--ink);padding:68px 0}
 .starlink-disc{box-shadow:0 16px 30px rgba(32,51,47,.1)}
@@ -491,3 +509,18 @@ a:focus-visible,button:focus-visible{outline:3px solid #d7fa62;outline-offset:3p
   .contact-form input,.contact-form select,.contact-form textarea,.contact-form option,.catalog-search input,.network-product-search input,.appliance-search input,.home-search-input{color-scheme:only light!important;background:#fcfcfa!important;color:#102b35!important}
   .catalog-search input,.network-product-search input,.appliance-search input,.home-search-input{background:transparent!important}
 }
+
+.starlink-disc img{position:relative;z-index:2;display:block;width:82%;height:82%;object-fit:contain}
+
+/* Computer details: boxed angle previews beneath the main product photo. */
+.gaming-detail-photo .product-gallery-thumbnails,.macbook-spec-content .product-gallery-thumbnails{display:grid;grid-template-columns:repeat(auto-fit,minmax(64px,76px));justify-content:center;gap:9px;width:100%;max-width:440px;margin:16px auto 0}
+.gaming-detail-photo .product-gallery-thumb,.macbook-spec-content .product-gallery-thumb{display:grid;place-items:center;width:76px;height:68px;padding:5px;border:1px solid #dce4dc;border-radius:5px;background:#fff;box-shadow:0 2px 6px rgba(16,43,53,.08)}
+.gaming-detail-photo .product-gallery-thumb:hover,.macbook-spec-content .product-gallery-thumb:hover{border-color:#8aa57e;box-shadow:0 4px 10px rgba(16,43,53,.12)}
+.gaming-detail-photo .product-gallery-thumb img,.macbook-spec-content .product-gallery-thumb img{display:block;width:100%;height:100%;object-fit:contain}
+.macbook-spec-content #macbook-spec-order{display:flex;align-items:center;justify-content:center;width:min(260px,100%);margin:20px auto 0}
+.gaming-detail-order-action .button,.surface-order-action .button{margin-inline:auto}
+
+/* Computers catalog: four desktop columns for MacBook, Surface, and gaming grids. */
+#computer-grid.appliance-grid,#surface-grid.appliance-grid,#gaming-grid.gaming-spec-list{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:920px){#computer-grid.appliance-grid,#surface-grid.appliance-grid,#gaming-grid.gaming-spec-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){#gaming-grid.gaming-spec-list{grid-template-columns:1fr}}

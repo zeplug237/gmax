@@ -6,7 +6,7 @@ const vm = require('vm');
 const script = fs.readFileSync(path.join(__dirname, '..', 'tablets-catalog.js'), 'utf8');
 const detailPage = fs.readFileSync(path.join(__dirname, '..', 'product-specifications.html'), 'utf8');
 const detailScript = fs.readFileSync(path.join(__dirname, '..', 'product-specifications.js'), 'utf8');
-const viewerScript = fs.readFileSync(path.join(__dirname, '..', 'product-3d-viewer.js'), 'utf8');
+const viewerScript = fs.readFileSync(path.join(__dirname, '..', 'product-gallery-ui.js'), 'utf8');
 const makeElement = () => ({
   value: '',
   textContent: '',
@@ -64,10 +64,9 @@ assert(!groups.innerHTML.includes('Samsung Galaxy Tab A 8.0 with S Pen (2019)'),
 assert(groups.innerHTML.includes('product-specifications.html?kind=tablet'), 'Tablet photos must open the full specifications page');
 assert(groups.innerHTML.includes('class="phone-order-button product-spec-button"'), 'Tablet ORDER NOW buttons must be displayed');
 assert(!groups.innerHTML.includes('order.html?kind=tablet'), 'Card ORDER NOW must open specifications, not place an order');
-assert(detailPage.includes('product-3d-viewer.js'), 'The shared specifications page must load the interactive image viewer');
-assert(detailPage.includes('class="product-3d-stage"') && detailPage.includes('class="product-3d-reset"'), 'The tablet detail page must expose rotation and center controls');
-assert(detailScript.includes('window.initializeProduct3dViewer'), 'The tablet detail page must initialize the interactive image viewer');
-assert(viewerScript.includes("stage.addEventListener('pointermove'") && viewerScript.includes("stage.addEventListener('keydown'"), 'The image viewer must support pointer and keyboard rotation');
+assert(detailPage.includes('product-gallery-ui.js') && detailPage.includes('class="product-gallery-thumbnails"'), 'The shared specifications page must display the selectable photo gallery');
+assert(detailScript.includes('product-gallery-thumb') && detailScript.includes('selectPhoto'), 'The tablet details page must populate local product photos and angle thumbnails');
+assert(viewerScript.includes('product-gallery-thumb') && viewerScript.includes('aria-pressed'), 'The product gallery must expose selectable photo angles');
 assert(!groups.innerHTML.includes('http://') && !groups.innerHTML.includes('https://'), 'Tablet cards must not render external photo source links');
 const photoFigures = groups.innerHTML.match(/<figure class="tablet-card-photo"[\s\S]*?<\/figure>/g) || [];
 const photoCards = photoFigures.filter(figure => figure.includes('class="tablet-product-photo"'));

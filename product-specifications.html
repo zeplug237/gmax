@@ -8,9 +8,11 @@
   <meta name="supported-color-schemes" content="only light">
   <meta name="darkreader-lock">
   <title>Product specifications | GMAX Center CMR</title>
-  <link rel="stylesheet" href="style.css?v=15">
-  <script src="product-3d-viewer.js" defer></script>
-  <script src="product-specifications.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=20">
+  <script src="product-gallery-ui.js?v=4" defer></script>
+  <script src="product-galleries.js?v=5" defer></script>
+  <script src="phone-colors.js?v=1" defer></script>
+  <script src="product-specifications.js?v=10" defer></script>
 </head>
 <body>
   <main class="macbook-spec-page product-spec-page">
@@ -21,29 +23,26 @@
         <p id="product-detail-eyebrow" class="eyebrow"></p>
         <h1 id="product-detail-title"></h1>
         <p id="product-detail-summary" class="macbook-spec-summary"></p>
+        <div id="phone-color-field" class="phone-color-field" hidden>
+          <label for="phone-color-select">Available color</label>
+          <select id="phone-color-select">
+          </select>
+        </div>
         <a id="product-detail-order" class="phone-order-button">ORDER NOW</a>
+        <section class="macbook-spec-list">
+          <h2>Full specifications</h2>
+          <ul id="product-detail-specs"></ul>
+        </section>
       </div>
-      <figure class="macbook-spec-photo product-spec-photo-pair">
-        <div class="product-spec-image">
-          <span>Original</span>
-          <img id="product-detail-image" alt="">
+      <figure id="product-detail-gallery" class="macbook-spec-photo product-detail-gallery">
+        <div class="product-gallery-view">
+          <img class="product-gallery-main" alt="">
+          <figcaption class="product-gallery-caption"></figcaption>
         </div>
-        <div class="product-spec-image product-spec-image-3d">
-          <div class="product-3d-toolbar">
-            <span>Interactive 3D-style view</span>
-            <button class="product-3d-reset" type="button">Center</button>
-          </div>
-          <div class="product-3d-stage" tabindex="0" role="group">
-            <img id="product-detail-image-3d" alt="" draggable="false">
-          </div>
-          <p class="product-3d-hint">Drag or swipe to rotate. This photo cannot show unseen sides.</p>
-        </div>
+        <div class="product-gallery-thumbnails" aria-label="Product image angles"></div>
       </figure>
-      <section class="macbook-spec-list">
-        <h2>Full specifications</h2>
-        <ul id="product-detail-specs"></ul>
-      </section>
     </article>
   </main>
+<footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><a class="brand brand-footer" href="index.html"><img class="brand-logo" src="assets/gmax-logo-light.svg" alt="GMAX Center CMR"></a><p>Devices, connectivity and home essentials for home and business.</p><a class="footer-wa" href="https://wa.me/23780320923" target="_blank" rel="noopener">WhatsApp us</a></div><div class="footer-links"><div><span class="footer-heading">EXPLORE</span><a href="networking.html">Networking & Starlink</a><a href="phones.html">Phones</a><a href="tablets.html">iPads & Tablets</a><a href="computers.html">Computers</a><a href="smart-tvs.html">Smart TVs</a><a href="household-appliances.html">Home & Living</a></div><div><span class="footer-heading">SAY HELLO</span><a href="contact.html">Contact us</a><a href="https://wa.me/23780320923" target="_blank" rel="noopener">+237 80320923</a><span class="footer-note">Here to help you get connected.</span></div></div></div><div class="container footer-bottom"><span>&copy; <span data-year>2026</span> GMAX Center CMR</span><span>Practical support for home and business <b>&#10022;</b></span><a href="phones.html" class="footer-return">Back to catalog</a><a href="#top" class="back-top">Back to top</a></div></footer>
 </body>
 </html>

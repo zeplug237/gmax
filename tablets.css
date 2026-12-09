@@ -3,7 +3,7 @@
 .tablet-brand-filter,.tablet-family-filter{border:1px solid transparent;background:transparent;padding:9px 12px;font:600 10px var(--font);color:#74827c;cursor:pointer;border-radius:3px;transition:background .2s,color .2s}
 .tablet-brand-filter:hover,.tablet-family-filter:hover{color:var(--ink);background:#eff2e9}
 .tablet-brand-filter.active,.tablet-family-filter.active{color:#fff;background:var(--ink)}
-.tablet-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tablet-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
 .tablet-card-photo{height:320px;position:relative;display:flex;flex-direction:column;align-items:center;overflow:hidden;margin:-17px -17px 13px;background:#fff}
 .tablet-product-photo{width:100%;height:auto;min-height:0;flex:1 1 auto;display:block;padding:4px;object-fit:contain;object-position:center}
 .tablet-illustration{width:100%;height:100%;display:grid;place-items:center;overflow:hidden}

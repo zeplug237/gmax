@@ -845,6 +845,8 @@
     {family:'Surface Studio',model:'Surface Studio 2',photo:'assets/computers/surface/surface-studio-2-plus.jpg',summary:'28-inch adjustable all-in-one with upgraded display and graphics.',specs:['Display: 28-inch PixelSense, 4500 × 3000, 10-point multitouch','Processor: 7th Gen Intel Core i7-7820HQ','Memory: 16GB or 32GB','Storage: 1TB or 2TB SSD','Graphics: NVIDIA GeForce GTX 1060 6GB or GTX 1070 8GB']},
     {family:'Surface Studio',model:'Surface Studio 2+',photo:'assets/computers/surface/surface-studio-2-plus.jpg',summary:'28-inch all-in-one updated with 11th Gen Intel and RTX graphics.',specs:['Display: 28-inch PixelSense, 4500 × 3000, 10-point multitouch','Processor: 11th Gen Intel Core i7-11370H','Memory: 32GB','Storage: 1TB SSD','Graphics: NVIDIA GeForce RTX 3060 Laptop GPU, 6GB']},
   ];
+  const surfacePhotoOverrides = new Map([["Surface Pro 3","assets/product-gallery/surface-surface-pro-3/angle-02.avif"],["Surface Pro 4","assets/product-gallery/surface-surface-pro-4/angle-02.jpg"],["Surface Pro (5th Gen)","assets/product-gallery/surface-surface-pro-5th-gen/angle-02.jpg"],["Surface Pro 6","assets/product-gallery/surface-surface-pro-6/angle-02.jpg"],["Surface Pro 7","assets/product-gallery/surface-surface-pro-7/angle-02.webp"],["Surface Pro 7+","assets/product-gallery/surface-surface-pro-7-plus/angle-03.jpg"],["Surface Pro 8","assets/product-gallery/surface-surface-pro-8/angle-02.jpg"],["Surface Pro 9","assets/product-gallery/surface-surface-pro-9/angle-02.jpg"],["Surface Pro 10 for Business","assets/product-gallery/surface-surface-pro-10-for-business/angle-02.webp"],["Surface Pro (11th Edition)","assets/product-gallery/surface-surface-pro-11th-edition/angle-03.avif"],["Surface Laptop 2","assets/product-gallery/surface-surface-laptop-2/angle-02.png"],["Surface Laptop 3","assets/product-gallery/surface-surface-laptop-3/angle-02.jpg"],["Surface Laptop 4","assets/product-gallery/surface-surface-laptop-4/angle-02.avif"],["Surface Laptop 5","assets/product-gallery/surface-surface-laptop-5/angle-03.jpg"],["Surface Laptop 6 for Business","assets/product-gallery/surface-surface-laptop-6-for-business/angle-02.jpg"],["Surface Laptop (7th Edition)","assets/product-gallery/surface-surface-laptop-7th-edition/angle-02.png"],["Surface Book (1st Gen)","assets/product-gallery/surface-surface-book-1st-gen/angle-04.jpg"],["Surface Book 2","assets/product-gallery/surface-surface-book-2/normal-product-photo.jpg"],["Surface Book 2 (13.5\", Core i7 8th Gen · 2GB GTX 1050)","assets/product-gallery/surface-surface-book-2-13-5-core-i7-8th-gen-2gb-gtx-1050/angle-03.jpg"],["Surface Book 3","assets/product-gallery/surface-surface-book-3/angle-02.jpg"],["Surface Book 3 (13.5\", Core i7 10th Gen · 4GB GTX 1650)","assets/product-gallery/surface-surface-book-3-13-5-core-i7-10th-gen-4gb-gtx-1650/angle-02.jpg"],["Surface Book 3 (15\", Core i7 10th Gen · 6GB GTX 1660 Ti)","assets/product-gallery/surface-surface-book-3-15-core-i7-10th-gen-6gb-gtx-1660-ti/angle-02.jpg"],["Surface Laptop Studio (1st Gen)","assets/product-gallery/surface-surface-laptop-studio-1st-gen/angle-02.jpg"],["Surface Laptop Studio 2","assets/product-gallery/surface-surface-laptop-studio-2/angle-02.jpg"],["Surface Studio (1st Gen)","assets/product-gallery/surface-surface-studio-1st-gen/angle-02.webp"],["Surface Studio 2","assets/product-gallery/surface-surface-studio-2/angle-02.jpg"],["Surface Studio 2+","assets/product-gallery/surface-surface-studio-2-plus/angle-03.jpg"]]);
+  surfaceProducts.forEach(product => { const photo = surfacePhotoOverrides.get(product.model); if (photo) product.photo = photo; });
   window.GMAX_PRODUCT_DATA.surface = { products: surfaceProducts };
   const surfaceGrid = document.getElementById('surface-grid');
   const surfaceSearch = document.getElementById('surface-search');
@@ -917,7 +919,7 @@
 
   const gamingProducts = [
     {
-      brand: 'Alienware', model: 'Alienware m15 R6', gpu: 'RTX 3070', photo: 'assets/computers/gaming/alienware.png',
+      brand: 'Alienware', model: 'Alienware m15 R6', gpu: 'RTX 3070', photo: 'assets/computers/gaming/alienware-m15-r6.jpg',
       specs: [
         ['Processor', '11th Gen Intel Core i7-11800H, 8 cores / 16 threads (other CPU options varied by SKU)'],
         ['Operating system', 'Windows 11 Home or Pro; originally shipped with Windows 10 options'],
@@ -1012,7 +1014,7 @@
       ]
     })),
     {
-      brand: 'ASUS ROG', model: 'ROG Strix G16 (2026, G615)', gpu: 'RTX 5070', photo: 'assets/computers/gaming/asus-rog.jpg',
+      brand: 'ASUS ROG', model: 'ROG Strix G16 (2026, G615)', gpu: 'RTX 5070', photo: 'assets/computers/gaming/asus-rog-strix-g16-2026.png',
       specs: [
         ['Processor', 'Intel Core Ultra 9 290HX Plus · 24 cores / 24 threads · integrated AI Boost NPU'],
         ['Operating system', 'Windows 11 Home'],
@@ -1040,7 +1042,7 @@
       ]
     },
     {
-      brand: 'ASUS ROG', model: 'ROG Strix SCAR 16 (2025, G635)', gpu: 'RTX 5090', photo: 'assets/computers/gaming/asus-rog.jpg',
+      brand: 'ASUS ROG', model: 'ROG Strix SCAR 16 (2025, G635)', gpu: 'RTX 5090', photo: 'assets/computers/gaming/asus-rog-strix-scar16-2025.jpg',
       specs: [
         ['Processor', 'Intel Core Ultra 9 275HX · 24 cores / 24 threads'],
         ['Operating system', 'Windows 11 Home or Pro, depending on SKU'],
@@ -1086,7 +1088,7 @@
     variants: [{ gpu: 'RTX 4070', sku: 'FA507UI', cpu: 'AMD Ryzen 9 8945H, 8 cores / 16 threads, up to 5.2GHz', graphics: 'GeForce RTX 4070 Laptop GPU · 8GB GDDR6 · up to 140W (115W + 25W Dynamic Boost)', display: '15.6-inch QHD (2560 × 1440) IPS, 165Hz, 100% DCI-P3, G-SYNC, MUX Switch, Advanced Optimus', memory: '16GB DDR5-5600 (2 × 8GB); up to 32GB', storage: '1TB PCIe 4.0 NVMe M.2 SSD; second M.2 slot available', wireless: 'Wi-Fi 6E, Bluetooth 5.3', ports: 'USB4 Type-C, USB-C 3.2 Gen 2, 2 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '720p camera, Dolby Atmos, two speakers, RGB backlit keyboard', power: '90Wh battery; 240W adapter; 2.2kg class' }]
   });
   addGamingFamily({
-    brand: 'ASUS TUF', model: 'TUF Gaming F15 (FX507, 2023)', photo: 'assets/computers/gaming/asus-tuf.jpg',
+    brand: 'ASUS TUF', model: 'TUF Gaming F15 (FX507, 2023)', photo: 'assets/computers/gaming/asus-tuf-f15-fx507.jpg',
     variants: [
       { gpu: 'RTX 4050', sku: 'FX507VU', cpu: '13th Gen Intel Core i7-13620H, 10 cores / 16 threads, up to 4.9GHz', graphics: 'GeForce RTX 4050 Laptop GPU · 6GB GDDR6 · up to 140W', display: '15.6-inch FHD IPS, 144Hz, G-SYNC, MUX Switch, Advanced Optimus', memory: '16GB DDR5-4800; two SO-DIMM slots, up to 64GB', storage: '512GB PCIe 4.0 NVMe M.2 SSD; two M.2 slots', wireless: 'Wi-Fi 6, Bluetooth 5.1/5.2 by SKU', ports: 'Thunderbolt 4, USB-C 3.2 Gen 2, 2 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '720p camera, Dolby Atmos, two speakers, one-zone RGB keyboard', power: '90Wh battery; 240W adapter; approximately 2.2kg' },
       { gpu: 'RTX 4060', sku: 'FX507VV', cpu: '13th Gen Intel Core i7-13620H, 10 cores / 16 threads, up to 4.9GHz', graphics: 'GeForce RTX 4060 Laptop GPU · 8GB GDDR6 · up to 140W (115W + 25W Dynamic Boost)', display: '15.6-inch FHD IPS, 144Hz, G-SYNC, MUX Switch, Advanced Optimus', memory: '16GB DDR5-4800; two SO-DIMM slots, up to 64GB', storage: '512GB PCIe 4.0 NVMe M.2 SSD; two M.2 slots', wireless: 'Wi-Fi 6, Bluetooth 5.1/5.2 by SKU', ports: 'Thunderbolt 4, USB-C 3.2 Gen 2, 2 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '720p camera, Dolby Atmos, two speakers, one-zone RGB keyboard', power: '90Wh battery; 240W adapter; approximately 2.2kg' },
@@ -1094,7 +1096,7 @@
     ]
   });
   addGamingFamily({
-    brand: 'ASUS TUF', model: 'TUF Gaming A16 (FA608, 2025)', photo: 'assets/computers/gaming/asus-tuf.jpg',
+    brand: 'ASUS TUF', model: 'TUF Gaming A16 (FA608, 2025)', photo: 'assets/computers/gaming/asus-tuf-a16-fa608-2025.png',
     variants: [
       { gpu: 'RTX 5050', sku: 'FA608UH', cpu: 'AMD Ryzen 7 260, 8 cores / 16 threads, up to 5.1GHz; XDNA NPU up to 16 TOPS', graphics: 'GeForce RTX 5050 Laptop GPU · 8GB GDDR7 · up to 115W Dynamic Boost', display: '16-inch WUXGA (1920 × 1200) IPS, 165Hz, 3ms, G-SYNC, MUX Switch, Advanced Optimus', memory: '16GB DDR5-5600; 2 SO-DIMM slots; up to 64GB', storage: '1TB PCIe 4.0 NVMe M.2 SSD; two M.2 slots', wireless: 'Wi-Fi 6E, Bluetooth 5.3', ports: 'USB4 Type-C, USB-C 3.2 Gen 2, 2 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '1080p camera, Dolby Atmos, two speakers, RGB backlit keyboard', power: '90Wh battery; 240W adapter; approximately 2.2kg' },
       { gpu: 'RTX 5060', sku: 'FA608UM', cpu: 'AMD Ryzen 7 260, 8 cores / 16 threads, up to 5.1GHz; XDNA NPU up to 16 TOPS', graphics: 'GeForce RTX 5060 Laptop GPU · 8GB GDDR7 · up to 115W Dynamic Boost', display: '16-inch 2.5K (2560 × 1600) IPS, 165Hz, 3ms, G-SYNC, MUX Switch, Advanced Optimus', memory: '16GB DDR5-5600; 2 SO-DIMM slots; up to 64GB', storage: '512GB or 1TB PCIe 4.0 NVMe M.2 SSD; two M.2 slots', wireless: 'Wi-Fi 6E, Bluetooth 5.3', ports: 'USB4 Type-C, USB-C 3.2 Gen 2, 2 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '1080p camera, Dolby Atmos, two speakers, RGB backlit keyboard', power: '90Wh battery; 240W adapter; approximately 2.2kg' },
@@ -1104,15 +1106,15 @@
 
   // DOM Elements
   addGamingFamily({
-    brand: 'ASUS TUF', model: 'TUF Gaming A15 (FA506NCR, RTX 3050)', photo: 'assets/computers/gaming/asus-tuf.jpg',
+    brand: 'ASUS TUF', model: 'TUF Gaming A15 (FA506NCR, RTX 3050)', photo: 'assets/computers/gaming/asus-tuf-a15-fa506ncr.jpg',
     variants: [{ gpu: 'RTX 3050', sku: 'FA506NCR-HN044W', cpu: 'AMD Ryzen 7 7435HS, 8 cores / 16 threads, up to 4.5GHz', graphics: 'GeForce RTX 3050 Laptop GPU · 4GB GDDR6 · 60W, up to 75W with Dynamic Boost', display: '15.6-inch FHD IPS, 144Hz, 62.5% sRGB, Adaptive-Sync', memory: '16GB DDR5 (manufacturer configuration); two SO-DIMM slots, up to 64GB', storage: '512GB PCIe 4.0 NVMe M.2 SSD; two M.2 slots', wireless: 'Wi-Fi 6, Bluetooth 5.2', ports: 'USB-C with DisplayPort, 3 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '720p camera, two speakers with DTS processing, one-zone RGB keyboard', power: '48Wh battery; 180W adapter; 2.30kg' }]
   });
   addGamingFamily({
-    brand: 'ASUS TUF', model: 'TUF Gaming F15 (FX507ZC, RTX 3050)', photo: 'assets/computers/gaming/asus-tuf.jpg',
+    brand: 'ASUS TUF', model: 'TUF Gaming F15 (FX507ZC, RTX 3050)', photo: 'assets/computers/gaming/asus-tuf-f15-fx507.jpg',
     variants: [{ gpu: 'RTX 3050', sku: 'FX507ZC4-HN002W', cpu: '12th Gen Intel Core i7-12700H', graphics: 'GeForce RTX 3050 Laptop GPU · 4GB GDDR6 · up to 95W', display: '15.6-inch FHD IPS, 144Hz', memory: '16GB DDR4-3200 (manufacturer configuration); two SO-DIMM slots', storage: '512GB PCIe 3.0 NVMe M.2 SSD', wireless: 'Wi-Fi 6, Bluetooth', ports: 'USB-C, USB-A, HDMI, RJ45, 3.5mm audio', extras: '720p camera, stereo speakers, RGB backlit keyboard', power: '90Wh battery; adapter rating varies by regional SKU' }]
   });
   addGamingFamily({
-    brand: 'Acer', model: 'Nitro V 15 (ANV15-51)', photo: 'assets/computers/gaming/acer-nitro.webp',
+    brand: 'Acer', model: 'Nitro V 15 (ANV15-51)', photo: 'assets/computers/gaming/acer-nitro-v-anv15-51.jpg',
     variants: [
       { gpu: 'RTX 3050', sku: 'ANV15-51-532J', cpu: 'Intel Core i5-13420H, 8 cores, up to 4.60GHz', graphics: 'GeForce RTX 3050 Laptop GPU · 6GB GDDR6', display: '15.6-inch FHD IPS, 144Hz', memory: '8GB DDR5; two slots; family supports up to 32GB', storage: '512GB PCIe NVMe SSD', wireless: 'Wi-Fi 6, Gigabit Ethernet, Bluetooth 5.1 or later', ports: 'Thunderbolt 4 USB-C, 3 USB-A, HDMI, RJ45, audio', extras: '720p webcam, stereo speakers with DTS:X Ultra, backlit keyboard', power: '57Wh battery; 135W adapter; 2.11kg' },
       { gpu: 'RTX 4050', sku: 'ANV15-51-73B9', cpu: 'Intel Core i7-13620H, 10 cores, up to 4.9GHz', graphics: 'GeForce RTX 4050 Laptop GPU · 6GB GDDR6', display: '15.6-inch FHD IPS, 144Hz', memory: '16GB DDR5; two slots; up to 32GB', storage: '512GB PCIe NVMe SSD', wireless: 'Wi-Fi 6, Gigabit Ethernet, Bluetooth 5.1 or later', ports: 'Thunderbolt 4 USB-C, 3 USB-A, HDMI, RJ45, audio', extras: '720p webcam, stereo speakers, backlit keyboard', power: 'Battery configuration varies by SKU; 135W adapter; approximately 2.11kg' }
@@ -1123,11 +1125,11 @@
     variants: [{ gpu: 'RTX 5070 Ti', sku: 'AN16-A91-R6YF', cpu: 'AMD Ryzen 9 9955HX3D, 16 cores / 32 threads', graphics: 'GeForce RTX 5070 Ti Laptop GPU · 12GB GDDR7 · up to 150W', display: '16-inch WQXGA (2560 × 1600) IPS, 240Hz, 100% DCI-P3, G-SYNC, Advanced Optimus', memory: '32GB DDR5-5600; maximum supported 32GB', storage: '1TB PCIe 4.0 NVMe SSD', wireless: 'Wi-Fi 6E, Bluetooth 5.3; 5 Gigabit Ethernet', ports: '2 USB4, 2 USB-A 3.2 Gen 2, USB-A 2.0, HDMI, RJ45, microSD, audio', extras: 'Microphone, two speakers, 4-zone RGB keyboard', power: '92Wh battery; 330W adapter; 2.40kg' }]
   });
   addGamingFamily({
-    brand: 'Acer Predator', model: 'Predator Helios 18 AI (PH18-73, 2025)', photo: 'assets/computers/gaming/acer-predator.png',
+    brand: 'Acer Predator', model: 'Predator Helios 18 AI (PH18-73, 2025)', photo: 'assets/computers/gaming/acer-predator-helios-18-ai.png',
     variants: [{ gpu: 'RTX 5090', sku: 'PH18-73 series', cpu: 'Up to Intel Core Ultra 9 275HX, 24 cores', graphics: 'GeForce RTX 5090 Laptop GPU · 24GB GDDR7 · up to 175W', display: '18-inch 16:10 Mini LED, up to 4K 120Hz / FHD 240Hz dual-mode, HDR 1000, 100% DCI-P3', memory: 'Up to 192GB DDR5-6400', storage: 'Up to 6TB PCIe Gen 5 NVMe across three M.2 slots', wireless: 'Killer Wi-Fi 7, Bluetooth 5.4, Killer Ethernet', ports: '2 Thunderbolt 5, 3 USB-A, HDMI 2.1, SD reader, RJ45, 3.5mm audio', extras: 'FHD IR webcam, 6-speaker DTS:X Ultra audio, per-key RGB MagKey keyboard', power: '99Wh battery; 400W adapter; approximately 3.2kg' }]
   });
   addGamingFamily({
-    brand: 'Lenovo LOQ', model: 'LOQ 15IRX9 (Intel)', photo: 'assets/computers/gaming/lenovo-legion.jpg',
+    brand: 'Lenovo LOQ', model: 'LOQ 15IRX9 (Intel)', photo: 'assets/computers/gaming/lenovo-loq-15irx9.png',
     variants: [
       { gpu: 'RTX 3050', sku: '83DV010DSA', cpu: 'Intel Core i5-13450HX, 10 cores / 16 threads', graphics: 'GeForce RTX 3050 Laptop GPU · 6GB GDDR6 · 95W', display: '15.6-inch FHD IPS, 144Hz, 300 nits, 100% sRGB, G-SYNC', memory: '12GB DDR5-4800 (1 × 12GB); two SO-DIMM slots, up to 32GB', storage: '512GB PCIe 4.0 NVMe SSD; two M.2 slots', wireless: 'Wi-Fi 6, Bluetooth 5.2', ports: 'USB-C, 3 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '720p webcam with e-shutter, stereo Nahimic speakers, white backlit keyboard', power: '60Wh battery; 170W adapter; approximately 2.4kg' },
       { gpu: 'RTX 4060', sku: '83DV015BIN configuration', cpu: 'Intel Core i7-13650HX, 14 cores / 20 threads', graphics: 'GeForce RTX 4060 Laptop GPU · 8GB GDDR6 · up to 115W (adapter dependent)', display: '15.6-inch FHD IPS, 144Hz, 300 nits, 100% sRGB, G-SYNC', memory: '24GB DDR5-4800 (2 × 12GB); two SO-DIMM slots, up to 32GB', storage: '1TB PCIe 4.0 NVMe SSD; two M.2 slots', wireless: 'Wi-Fi 6, Bluetooth 5.2', ports: 'USB-C, 3 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '720p webcam with e-shutter, stereo Nahimic speakers, white backlit keyboard', power: '60Wh battery; 230W adapter for full 115W GPU power; approximately 2.4kg' }
@@ -1146,11 +1148,11 @@
     variants: [{ gpu: 'RTX 5060', sku: '15-fa2000na / BN8C7EA', cpu: 'Intel Core 5 210H, 8 cores (HP UK configuration)', graphics: 'GeForce RTX 5060 Laptop GPU · 8GB GDDR7', display: '15.6-inch FHD IPS, 144Hz, anti-glare, 300 nits', memory: '16GB DDR5 (SKU-specific capacity and speed)', storage: '512GB PCIe NVMe SSD', wireless: 'Wi-Fi 6, Bluetooth; Gigabit Ethernet', ports: 'USB-C, USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: 'HD webcam, stereo speakers, full-size backlit keyboard', power: '200W adapter; battery capacity varies by SKU; approximately 2.3kg' }]
   });
   addGamingFamily({
-    brand: 'MSI', model: 'Katana 15 B13V', photo: 'assets/computers/gaming/msi.png',
+    brand: 'MSI', model: 'Katana 15 B13V', photo: 'assets/computers/gaming/msi-katana-15-b13v.png',
     variants: ['RTX 4050', 'RTX 4060', 'RTX 4070'].map((gpu, index) => ({ gpu, sku: ['B13VEK', 'B13VFK', 'B13VGK'][index], cpu: 'Up to 13th Gen Intel Core i7 (exact processor depends on SKU)', graphics: `GeForce ${gpu} Laptop GPU · ${{ 'RTX 4050': '6GB GDDR6', 'RTX 4060': '8GB GDDR6', 'RTX 4070': '8GB GDDR6' }[gpu]} · up to 105W`, display: '15.6-inch FHD IPS-Level, 144Hz', memory: 'DDR5-5200; two slots; up to 64GB', storage: 'Two M.2 PCIe Gen 4 NVMe slots; shipped SSD capacity varies by SKU', wireless: 'Wi-Fi 6, Bluetooth 5.2, Gigabit LAN', ports: 'USB-C, 3 USB-A, HDMI, RJ45, 3.5mm audio', extras: '720p webcam, two speakers, 4-zone RGB keyboard', power: 'Battery and adapter depend on exact SKU; approximately 2.25kg' }))
   });
   addGamingFamily({
-    brand: 'MSI', model: 'Raider 18 HX AI (A2XW, 2025)', photo: 'assets/computers/gaming/msi.png',
+    brand: 'MSI', model: 'Raider 18 HX AI (A2XW, 2025)', photo: 'assets/computers/gaming/msi-raider-18-hx-ai.jpg',
     variants: [{ gpu: 'RTX 5090', sku: 'A2XWJG-215TR', cpu: 'Intel Core Ultra 9 285HX, 24 cores / 24 threads, up to 5.5GHz', graphics: 'GeForce RTX 5090 Laptop GPU · 24GB GDDR7 · up to 175W; up to 260W combined CPU/GPU power', display: '18-inch UHD+ Mini LED (3840 × 2400), 120Hz, HDR 1000, 100% DCI-P3', memory: '64GB DDR5 (2 × 32GB); two slots, up to 96GB', storage: '2TB PCIe Gen 5 NVMe SSD + 2TB PCIe Gen 4 NVMe SSD', wireless: 'Wi-Fi 7, Bluetooth 5.4, Gigabit Ethernet', ports: '2 Thunderbolt 5, USB-A, HDMI 2.1, RJ45, SD reader, 3.5mm audio', extras: 'FHD webcam, six Dynaudio speakers, SteelSeries per-key RGB keyboard', power: '99.9Wh battery; high-wattage adapter; approximately 3.6kg' }]
   });
   addGamingFamily({
@@ -1179,14 +1181,14 @@
   });
   // Additional distinct ASUS TUF and MSI families, with separate GPU cards.
   addGamingFamily({
-    brand: 'ASUS TUF', model: 'TUF Gaming A14 (FA401, 2025)', photo: 'assets/computers/gaming/asus-tuf.jpg',
+    brand: 'ASUS TUF', model: 'TUF Gaming A14 (FA401, 2025)', photo: 'assets/computers/gaming/asus-tuf-a14-fa401-2025.jpg',
     variants: [
       { gpu: 'RTX 5050', sku: 'FA401KH', cpu: 'AMD Ryzen AI 7 350, 8 cores / 16 threads, up to 5.0GHz; XDNA NPU up to 50 TOPS', graphics: 'GeForce RTX 5050 Laptop GPU, 8GB GDDR7, up to 105W', display: '14-inch 2.5K (2560 x 1600) IPS, 165Hz, 100% sRGB, G-SYNC, MUX Switch, Advanced Optimus', memory: '16GB LPDDR5X-7500 onboard', storage: '1TB PCIe 4.0 NVMe SSD; two M.2 slots', wireless: 'Wi-Fi 6E, Bluetooth (regional configuration varies)', ports: 'USB4 Type-C, USB-C 3.2 Gen 2, 2 USB-A, HDMI 2.1, microSD, 3.5mm audio', extras: '1080p camera, stereo speakers, backlit keyboard', power: '73Wh battery; adapter varies by region; compact 14-inch chassis' },
       { gpu: 'RTX 5060', sku: 'FA401KM', cpu: 'AMD Ryzen AI 7 350, 8 cores / 16 threads, up to 5.0GHz; XDNA NPU up to 50 TOPS', graphics: 'GeForce RTX 5060 Laptop GPU, 8GB GDDR7, up to 105W', display: '14-inch 2.5K (2560 x 1600) IPS, 165Hz, 100% sRGB, G-SYNC, MUX Switch, Advanced Optimus', memory: '16GB LPDDR5X-7500 onboard', storage: '1TB PCIe 4.0 NVMe SSD; two M.2 slots', wireless: 'Wi-Fi 6E, Bluetooth (regional configuration varies)', ports: 'USB4 Type-C, USB-C 3.2 Gen 2, 2 USB-A, HDMI 2.1, microSD, 3.5mm audio', extras: '1080p camera, stereo speakers, backlit keyboard', power: '73Wh battery; adapter varies by region; compact 14-inch chassis' }
     ]
   });
   addGamingFamily({
-    brand: 'ASUS TUF', model: 'TUF Gaming F16 (FX608, 2025)', photo: 'assets/computers/gaming/asus-tuf.jpg',
+    brand: 'ASUS TUF', model: 'TUF Gaming F16 (FX608, 2025)', photo: 'assets/computers/gaming/asus-tuf-f16-fx608.png',
     variants: [
       { gpu: 'RTX 5050', sku: 'FX608JH / FX608JHR', cpu: 'Intel Core i5-13450HX or Core i7-14650HX, depending on exact SKU', graphics: 'GeForce RTX 5050 Laptop GPU, 8GB GDDR7, up to 115W', display: '16-inch WUXGA IPS, 165Hz, G-SYNC, MUX Switch, Advanced Optimus', memory: '8GB or 16GB DDR5 SO-DIMM; two slots, up to 64GB', storage: 'PCIe 4.0 NVMe SSD; dual M.2 slots', wireless: 'Wi-Fi 6, Bluetooth (SKU dependent)', ports: 'Thunderbolt 4 / USB-C, USB-C, 2 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: 'HD camera, stereo speakers, RGB backlit keyboard', power: '90Wh battery; adapter rating varies by SKU; approximately 2.2kg' },
       { gpu: 'RTX 5060', sku: 'FX608LM / FX608JMI', cpu: 'Intel Core Ultra 9 275HX or Core i5-14450HX, depending on exact SKU', graphics: 'GeForce RTX 5060 Laptop GPU, 8GB GDDR7, up to 115W', display: '16-inch WQXGA IPS (2560 x 1600), 165Hz, G-SYNC, MUX Switch, Advanced Optimus', memory: '16GB DDR5-5600 SO-DIMM; two slots, up to 64GB', storage: 'PCIe 4.0 NVMe SSD; dual M.2 slots', wireless: 'Wi-Fi 6E, Bluetooth (SKU dependent)', ports: 'Thunderbolt 4 / USB-C, USB-C, 2 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: 'HD camera, stereo speakers, RGB backlit keyboard', power: '90Wh battery; adapter rating varies by SKU; approximately 2.2kg' },
@@ -1194,7 +1196,7 @@
     ]
   });
   addGamingFamily({
-    brand: 'ASUS TUF', model: 'TUF Gaming A18 (FA808, 2025)', photo: 'assets/computers/gaming/asus-tuf.jpg',
+    brand: 'ASUS TUF', model: 'TUF Gaming A18 (FA808, 2025)', photo: 'assets/computers/gaming/asus-tuf-a18-fa808.webp',
     variants: [
       { gpu: 'RTX 5050', sku: 'FA808UH', cpu: 'AMD Ryzen 7 260, 8 cores / 16 threads, up to 5.1GHz', graphics: 'GeForce RTX 5050 Laptop GPU, 8GB GDDR7, up to 115W', display: '18-inch FHD+ IPS (1920 x 1200), 144Hz, 100% sRGB, G-SYNC, MUX Switch, Advanced Optimus', memory: 'DDR5 SO-DIMM; two slots, capacity depends on configuration', storage: 'PCIe 4.0 NVMe SSD; two M.2 slots', wireless: 'Wi-Fi 6E, Bluetooth (regional configuration varies)', ports: 'USB-C, USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '1080p camera, stereo speakers, RGB backlit keyboard', power: '90Wh battery; adapter varies by SKU; large 18-inch chassis' },
       { gpu: 'RTX 5060', sku: 'FA808UM', cpu: 'AMD Ryzen 7 260, 8 cores / 16 threads, up to 5.1GHz', graphics: 'GeForce RTX 5060 Laptop GPU, 8GB GDDR7, up to 115W', display: '18-inch FHD+ IPS (1920 x 1200), 144Hz, 100% sRGB, G-SYNC, MUX Switch, Advanced Optimus', memory: 'DDR5 SO-DIMM; two slots, capacity depends on configuration', storage: 'PCIe 4.0 NVMe SSD; two M.2 slots', wireless: 'Wi-Fi 6E, Bluetooth (regional configuration varies)', ports: 'USB-C, USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '1080p camera, stereo speakers, RGB backlit keyboard', power: '90Wh battery; adapter varies by SKU; large 18-inch chassis' },
@@ -1202,11 +1204,11 @@
     ]
   });
   addGamingFamily({
-    brand: 'MSI', model: 'Crosshair 16 HX AI (D2XW)', photo: 'assets/computers/gaming/msi.png',
+    brand: 'MSI', model: 'Crosshair 16 HX AI (D2XW)', photo: 'assets/computers/gaming/msi-crosshair-16-hx-ai.png',
     variants: ['RTX 5060', 'RTX 5070'].map((gpu, index) => ({ gpu, sku: index ? 'D2XWGKG' : 'D2XWFKG', cpu: 'Intel Core Ultra 200HX series (processor varies by regional SKU)', graphics: `GeForce ${gpu} Laptop GPU, 8GB GDDR7, up to 115W Maximum Graphics Power with Dynamic Boost`, display: '16-inch QHD+ IPS-Level (2560 x 1600), 240Hz, 100% DCI-P3', memory: 'DDR5-6400 supported; two slots, up to 96GB', storage: 'PCIe Gen 4 and Gen 5 M.2 SSD slots; shipped capacity varies by SKU', wireless: 'Wi-Fi 6E, Bluetooth 5.3, Gigabit Ethernet', ports: 'Thunderbolt 4, 3 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '720p webcam, dual 2W speakers, 24-zone RGB keyboard', power: '90Wh battery; 240W adapter; 2.5kg' }))
   });
   addGamingFamily({
-    brand: 'MSI', model: 'Cyborg 15 C2W', photo: 'assets/computers/gaming/msi.png',
+    brand: 'MSI', model: 'Cyborg 15 C2W', photo: 'assets/computers/gaming/msi-cyborg-15-c2w.png',
     variants: [
       { gpu: 'RTX 5050', sku: 'C2WEO / C2WE', cpu: 'Intel Core 200H series; processor varies by SKU', graphics: 'GeForce RTX 5050 Laptop GPU, 8GB GDDR7, up to 70W Dynamic Boost', display: '15.6-inch FHD IPS-Level, 144Hz, 100% sRGB', memory: 'DDR4-3200 or DDR5-5600 by SKU; two slots, up to 96GB', storage: 'One PCIe Gen 4 NVMe M.2 slot; capacity varies by SKU', wireless: 'Wi-Fi 6E, Bluetooth 5.3 or 5.4, Gigabit Ethernet', ports: 'USB-C with DisplayPort and power delivery, 2 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '720p webcam, dual 2W speakers, white backlit keyboard', power: '60Wh battery; 150W adapter; 1.98kg' },
       { gpu: 'RTX 5060', sku: 'C2WFO / C2WF', cpu: 'Intel Core 200H series; processor varies by SKU', graphics: 'GeForce RTX 5060 Laptop GPU, 8GB GDDR7', display: '15.6-inch FHD IPS-Level, 144Hz, 100% sRGB', memory: 'DDR4-3200 or DDR5-5600 by SKU; two slots, up to 96GB', storage: 'One PCIe Gen 4 NVMe M.2 slot; capacity varies by SKU', wireless: 'Wi-Fi 6E, Bluetooth 5.4, Gigabit Ethernet', ports: 'USB-C with DisplayPort and power delivery, 2 USB-A, HDMI 2.1, RJ45, 3.5mm audio', extras: '720p webcam, dual 2W speakers, white backlit keyboard', power: '60Wh battery; 150W adapter; 1.98kg' }
