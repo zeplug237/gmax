@@ -205,7 +205,7 @@
         'Includes dry grinding mill attachment for spices & coffee',
         'Non-slip rubber suction feet & safety interlock base'
       ],
-      photo: 'assets/appliances/hisense-h15tbsss2.jpg',
+      photo: 'assets/appliances/hisense-h15tbsss2-correct.jpg',
       badge: '1.5L Glass'
     },
     {
@@ -362,7 +362,7 @@
         'Defrost by weight setting for frozen fish and poultry',
         'White enamel coated body with tinted viewing window'
       ],
-      photo: 'assets/appliances/innova-im15tm.jpg',
+      photo: 'assets/appliances/innova-i-20.jpg',
       badge: 'Manual 20L'
     },
     {
@@ -377,7 +377,7 @@
         'Stainless steel inner cavity for hygienic cooking and easy wiping',
         'Child safety keypad lock'
       ],
-      photo: 'assets/appliances/innova-i8hc.jpg',
+      photo: 'assets/appliances/innova-i-25.jpg',
       badge: '28L Inox Grill'
     },
 
@@ -394,7 +394,7 @@
         'Rust-proof plastic resin cabinet suitable for humid wash areas',
         'Low water and electricity consumption'
       ],
-      photo: 'assets/appliances/innova-in5017.jpg',
+      photo: 'assets/appliances/innova-i8hc.jpg',
       badge: 'Twin-Tub 5kg'
     },
     {
@@ -409,7 +409,7 @@
         '8 wash programs including Heavy Duty and Blanket',
         'Delay start timer and automatic error diagnosis'
       ],
-      photo: 'assets/appliances/innova-in6402.jpg',
+      photo: 'assets/appliances/innova-in6402-washer.jpg',
       badge: 'Auto Top 7kg'
     },
     {
@@ -424,7 +424,7 @@
         'Tempered glass damper lid with slow-fall closing',
         'Magic filter collects lint and debris at all water levels'
       ],
-      photo: 'assets/appliances/innova-in9502.jpg',
+      photo: 'assets/appliances/innova-washer-10kg.jpg',
       badge: 'Heavy 10kg'
     },
 
@@ -441,7 +441,7 @@
         'Double glass oven door with heat shield handle',
         'White protective enamel finish with metal lid cover'
       ],
-      photo: 'assets/appliances/innova-i-20.jpg',
+      photo: 'assets/appliances/innova-cooker-in50gs.jpg',
       badge: '50×50 White'
     },
     {
@@ -456,7 +456,7 @@
         'Automatic push-button electronic spark ignition',
         'Removable wire oven racks and deep drip pan'
       ],
-      photo: 'assets/appliances/innova-i-25.jpg',
+      photo: 'assets/appliances/innova-cooker-50x50-inox.jpg',
       badge: '50×50 Inox'
     },
     {
@@ -471,7 +471,7 @@
         'Tinted tempered glass folding cover',
         'Enamelled cast-iron style pan supports & mechanical timer'
       ],
-      photo: 'assets/appliances/innova-i-2bg.jpg',
+      photo: 'assets/appliances/innova-cooker-in6402.jpg',
       badge: '60×60 Rotisserie'
     },
 
@@ -503,7 +503,7 @@
         'Dual speed selection for soft berries and hard root vegetables',
         'Detachable 2L large pulp container and 1L juice jug'
       ],
-      photo: 'assets/appliances/innova-juicer.jpg',
+      photo: 'assets/appliances/innova-in-je800.jpg',
       badge: '800W Wide Chute'
     },
 
@@ -568,7 +568,7 @@
         'Adjustable wire grill shelves & bottom vegetable tray',
         'High-efficiency tropical compressor (T-Class rating)'
       ],
-      photo: 'assets/appliances/oscar-osc-19pp.jpg',
+      photo: 'assets/appliances/oscar-osc-m155.jpg',
       badge: '118L Single Door'
     },
     {
@@ -598,7 +598,7 @@
         'Egg tray and bottle rack accessories included',
         'Low energy draw: A+ equivalent energy conservation'
       ],
-      photo: 'assets/appliances/oscar-osc-32pp.jpg',
+      photo: 'assets/appliances/oscar-osc-m280d.jpg',
       badge: '205L Family'
     },
     {
@@ -613,7 +613,7 @@
         'Quiet operation (39 dB) with R600a eco gas',
         'Premium dark Inox titanium exterior finish'
       ],
-      photo: 'assets/appliances/oscar-osc-36ps-d.jpg',
+      photo: 'assets/appliances/oscar-osc-257r.jpg',
       badge: 'Water Dispenser'
     },
 
@@ -630,7 +630,7 @@
         'Push-button door release mechanism',
         'Enamelled interior cavity for effortless cleaning'
       ],
-      photo: 'assets/appliances/oscar-osc-m155.jpg',
+      photo: 'assets/appliances/oscar-micro-20l.jpg',
       badge: 'Manual 20L'
     },
     {
@@ -645,7 +645,7 @@
         'Auto defrost by weight and time',
         'Mirror door finish with silver handle'
       ],
-      photo: 'assets/appliances/oscar-osc-m280d.jpg',
+      photo: 'assets/appliances/oscar-micro-28l.jpg',
       badge: 'Digital Grill 28L'
     },
 
@@ -662,7 +662,7 @@
         'Separate timers for washing (15 min) and spin drying (5 min)',
         'Compact profile suitable for balcony or outdoor veranda'
       ],
-      photo: 'assets/appliances/oscar-osc-8p022kv.jpg',
+      photo: 'assets/appliances/oscar-machine-8kg.jpg',
       badge: 'Twin-Tub 8kg'
     },
     {
@@ -741,7 +741,7 @@
         'Dry mill attachment for grinding egusi, crayfish and peppers',
         '3 speeds + pulse push button control'
       ],
-      photo: 'assets/appliances/oscar-osc-257r.jpg',
+      photo: 'assets/appliances/oscar-osc-19pp.jpg',
       badge: '2-in-1 400W'
     },
     {
@@ -756,7 +756,7 @@
         'Stepless variable speed dial with instant pulse lever',
         'Thermal overload motor auto-cutoff protection'
       ],
-      photo: 'assets/appliances/oscar-da1000.jpg',
+      photo: 'assets/appliances/oscar-osc-32pp.jpg',
       badge: 'Commercial 1000W'
     },
     {

@@ -854,6 +854,253 @@
         'Ports & noise: AC sockets, USB-C, USB-A & 12V DC · Quiet operation (<45dB) · approx. 19 kg'
       ]
     },
+    // SPEAKERS · JBL and Harman Kardon
+    {
+      brand: 'JBL', category: 'Speakers', model: 'Go 4', badge: 'Ultra-portable · IP67',
+      photo: 'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8ccb5d7c/JBL_GO_4_3_4_LEFT_BLUE_48173_x1.png?sh=1000&sw=1000',
+      summary: 'Compact Bluetooth speaker with JBL Pro Sound, a carry loop and waterproof, dustproof construction.',
+      gallery: [
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8ccb5d7c/JBL_GO_4_3_4_LEFT_BLUE_48173_x1.png?sh=1000&sw=1000',label:'Three-quarter view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwadee7948/JBL_GO_4_FRONT_BLUE_48187_x1.png?sh=1000&sw=1000',label:'Front view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw6a049613/JBL_GO_4_BACK_BLUE_48202_x1.png?sh=1000&sw=1000',label:'Back view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2ec73bf4/JBL_GO_4_LEFT_BLUE_48259_x1.png?sh=1000&sw=1000',label:'Left view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4ce2122c/JBL_GO_4_RIGHT_BLUE_48259_x1.png?sh=1000&sw=1000',label:'Right view'}
+      ],
+      specs: ['Output: 4.2 W','Battery life: up to 7 hours, plus up to 2 hours with Playtime Boost','Water and dust resistance: IP67','Bluetooth 5.3; Auracast multi-speaker connection']
+    },
+    {
+      brand: 'JBL', category: 'Speakers', model: 'Flip 7', badge: 'Portable · IP68',
+      photo: 'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0cfa2872/JBL_FLIP_7_HERO_BLACK_060_x2.png?sh=1000&sw=1000',
+      summary: 'Portable waterproof and drop-proof Bluetooth speaker with JBL Pro Sound and AI Sound Boost.',
+      gallery: [
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0cfa2872/JBL_FLIP_7_HERO_BLACK_060_x2.png?sh=1000&sw=1000',label:'Hero view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw601988bb/JBL_FLIP_7_BACK_BLACK_042_x1.png?sh=1000&sw=1000',label:'Back view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwdd19cfa6/JBL_FLIP_7_RIGHT_BLACK_135_x1.png?sh=1000&sw=1000',label:'Side view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw63e8a380/JBL_FLIP_7_TOP_BLACK_192_x1.png?sh=1000&sw=1000',label:'Top view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwa1289926/JBL_FLIP_7_DETAIL_CLIP_BLACK_175_x1.png?sh=1000&sw=1000',label:'Carry detail'}
+      ],
+      specs: ['Output: 35 W RMS (25 W woofer + 10 W tweeter)','Battery life: up to 14 hours, plus up to 2 hours with Playtime Boost','Water, dust and drop resistance: IP68','Bluetooth 5.4; Auracast; USB-C lossless audio']
+    },
+    {
+      brand: 'JBL', category: 'Speakers', model: 'Charge 6', badge: 'Portable · Powerbank · IP68',
+      photo: 'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwa6318660/LS_JBL_CHARGE_6_BLACK_HERO_071_x1.png?sh=1000&sw=1000',
+      summary: 'Portable JBL Pro Sound speaker with a built-in powerbank and waterproof, dustproof and drop-proof protection.',
+      gallery: [
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwa6318660/LS_JBL_CHARGE_6_BLACK_HERO_071_x1.png?sh=1000&sw=1000',label:'Hero view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2dd689f1/LS_JBL_CHARGE_6_BLACK_FRONT_023_x1.png?sh=1000&sw=1000',label:'Front view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw85c52eb0/LS_JBL_CHARGE_6_BLACK_BACK_024_x1.png?sh=1000&sw=1000',label:'Back view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwa374a926/LS_JBL_CHARGE_6_BLACK_LEFT_116_x1.png?sh=1000&sw=1000',label:'Left view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwdb0173dd/LS_JBL_CHARGE_6_BLACK_RIGHT_157_x1.png?sh=1000&sw=1000',label:'Right view'}
+      ],
+      specs: ['Battery life: up to 24 hours, plus up to 4 hours with Playtime Boost','Water, dust and drop resistance: IP68','Built-in powerbank for charging a phone','Bluetooth; Auracast multi-speaker connection']
+    },
+    {
+      brand: 'JBL', category: 'Speakers', model: 'Xtreme 5', badge: 'Portable large-format · IP68',
+      photo: 'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwfec9b09f/LS_JBL_XTREME_5_HERO_BLACK_0023_x5.png?sh=1000&sw=1000',
+      summary: 'Rugged portable JBL speaker with a shoulder strap, AI Sound Boost and an ambient light feature.',
+      gallery: [
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwfec9b09f/LS_JBL_XTREME_5_HERO_BLACK_0023_x5.png?sh=1000&sw=1000',label:'Hero view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwd9b76f3f/LS_JBL_XTREME_5_FRONT_BLACK_0019_x2.png?sh=1000&sw=1000',label:'Front view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7bbbca18/LS_JBL_XTREME_5_3_4_RIGHT_BLACK_0060_x3.png?sh=1000&sw=1000',label:'Three-quarter view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7f15efaf/LS_JBL_XTREME_5_SIDE_BLACK_0115_x1.png?sh=1000&sw=1000',label:'Side view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw9adb1938/LS_JBL_XTREME_5_TOP_BLACK_0003_x1.png?sh=1000&sw=1000',label:'Top view'}
+      ],
+      specs: ['Battery life: up to 28 hours','Water, dust and drop resistance: IP68','Shoulder strap, ambient lighting and built-in powerbank','JBL Auracast multi-speaker connection']
+    },
+    {
+      brand: 'JBL', category: 'Speakers', model: 'PartyBox Encore Essential 2', badge: 'Portable party speaker · 100 W RMS',
+      photo: 'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0905d334/LS_JBL_PARTYBOX_ENCORE_ESSENTIAL_2_HERO_0031_x2.png?sh=1000&sw=1000',
+      summary: 'Portable party speaker with JBL Pro Sound, dynamic lighting, microphone and guitar inputs.',
+      gallery: [
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0905d334/LS_JBL_PARTYBOX_ENCORE_ESSENTIAL_2_HERO_0031_x2.png?sh=1000&sw=1000',label:'Hero view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw128709cc/LS_JBL_PARTYBOX_ENCORE_ESSENTIAL_2_FRONT_0006_x2.png?sh=1000&sw=1000',label:'Front view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw716e535e/LS_JBL_PARTYBOX_ENCORE_ESSENTIAL_2_LEFT_0035_x1.png?sh=1000&sw=1000',label:'Left view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8bf4c3a0/LS_JBL_PARTYBOX_ENCORE_ESSENTIAL_2_RIGHT_0038_x1.png?sh=1000&sw=1000',label:'Right view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwa119c708/LS_JBL_PARTYBOX_ENCORE_ESSENTIAL_2_TOP_0044_x2.png?sh=1000&sw=1000',label:'Top view'}
+      ],
+      specs: ['Output: 100 W RMS','Battery life: up to 15 hours','IPX4 splash-resistant','Microphone and guitar inputs; lightshow; Auracast']
+    },
+    {
+      brand: 'JBL', category: 'Speakers', model: 'Xtreme 4', badge: 'Xtreme Series · IP67',
+      photo: 'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwca9663e5/JBL_XTREME_4_HERO_BLACK_47136_X2_%281%29.png?sh=1000&sw=1000',
+      summary: 'Portable JBL Pro Sound speaker with AI Sound Boost, a shoulder strap and built-in powerbank.',
+      gallery: [
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwca9663e5/JBL_XTREME_4_HERO_BLACK_47136_X2_%281%29.png?sh=1000&sw=1000',label:'Hero view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw1be2eeb8/JBL_XTREME_4_FRONT_BLACK_47225_X2.png?sh=1000&sw=1000',label:'Front view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw9fed1991/JBL_XTREME_4_BACK_BLACK_47229_X2.png?sh=1000&sw=1000',label:'Back view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwcf6543ea/JBL_XTREME_4_LEFT_BLACK_47240_X2.png?sh=1000&sw=1000',label:'Left view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw51012ea8/JBL_XTREME_4_RIGHT_BLACK_47234_X2.png?sh=1000&sw=1000',label:'Right view'}
+      ],
+      specs: ['Battery life: up to 24 hours, plus up to 6 hours with Playtime Boost','IP67 waterproof and dustproof','Built-in powerbank; replaceable battery sold separately','Bluetooth 5.3; Auracast; JBL Portable app']
+    },
+    {
+      brand: 'JBL', category: 'Speakers', model: 'Flip 6', badge: 'Flip Series · IP67',
+      photo: 'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw561380a8/1_JBL_FLIP6_HERO_BLUE_29399_x1.png?sh=1000&sw=1000',
+      summary: 'Portable waterproof Bluetooth speaker with JBL Original Pro Sound and a two-way driver design.',
+      gallery: [
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw561380a8/1_JBL_FLIP6_HERO_BLUE_29399_x1.png?sh=1000&sw=1000',label:'Hero view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwbee1078a/3_JBL_FLIP6_FRONT_BLUE_29503_x1.png?sh=1000&sw=1000',label:'Front view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw64be1c94/5_JBL_FLIP6_BACK_BLUE_29415_x1.png?sh=1000&sw=1000',label:'Back view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4eb7cd77/JBL_FLIP6_LEFT_BLUE_29518_x1.png?sh=1000&sw=1000',label:'Left view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw6a024ffa/4_JBL_FLIP6_RIGHT_BLUE_29528_x1.png?sh=1000&sw=1000',label:'Right view'}
+      ],
+      specs: ['Output: 30 W RMS','Battery life: up to 12 hours','IP67 waterproof and dustproof','Bluetooth 5.1; JBL PartyBoost pairing']
+    },
+    {
+      brand: 'JBL', category: 'Speakers', model: 'Boombox 4', badge: 'Boombox Series · Portable high output',
+      photo: 'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwe154c3b4/LS_JBL_BOOMBOX_4_HERO_BLACK_0019_x4.png?sh=1000&sw=1000',
+      summary: 'Large portable speaker with JBL Pro Sound, AI Sound Boost, a top handle and replaceable battery.',
+      gallery: [
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwe154c3b4/LS_JBL_BOOMBOX_4_HERO_BLACK_0019_x4.png?sh=1000&sw=1000',label:'Hero view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwbede8a54/LS_JBL_BOOMBOX_4_FRONT_BLACK_0022_x1.png?sh=1000&sw=1000',label:'Front view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwa9a9d510/LS_JBL_BOOMBOX_4_BACK_BLACK_0045_x1.png?sh=1000&sw=1000',label:'Back view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4796fece/LS_JBL_BOOMBOX_4_LEFT_BLACK_0051_x1.png?sh=1000&sw=1000',label:'Left view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwec39ce6e/LS_JBL_BOOMBOX_4_TOP_BLACK_0094_x1.png?sh=1000&sw=1000',label:'Top view'}
+      ],
+      specs: ['Battery life: up to 28 hours, plus up to 6 hours with Playtime Boost','Waterproof and dustproof design','Replaceable battery sold separately','Bluetooth 5.4; Auracast; USB-C lossless audio']
+    },
+    {
+      brand: 'JBL', category: 'Speakers', model: 'PartyBox Club 120', badge: 'PartyBox Series · 160 W',
+      photo: 'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw314fe640/JBL_PARTYYBOX_CLUB_120_HERO_2_48508_x2.png?sh=1000&sw=1000',
+      summary: 'Portable party speaker with JBL Pro Sound, a lightshow, foldable handle and replaceable battery.',
+      gallery: [
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw314fe640/JBL_PARTYYBOX_CLUB_120_HERO_2_48508_x2.png?sh=1000&sw=1000',label:'Hero view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2d9cbc70/JBL_PARTYYBOX_CLUB_120_FRONT_48472_x1.png?sh=1000&sw=1000',label:'Front view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwa4204e45/JBL_PARTYYBOX_CLUB_120_BACK_48517_x1.png?sh=1000&sw=1000',label:'Back view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwe4d987da/JBL_PARTYYBOX_CLUB_120_LEFT_48483_x1.png?sh=1000&sw=1000',label:'Left view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw5064a91a/JBL_PARTYYBOX_CLUB_120_RIGHT_48481_x1.png?sh=1000&sw=1000',label:'Right view'}
+      ],
+      specs: ['Output: 160 W RMS','Battery life: up to 12 hours','IPX4 splashproof; replaceable battery','Dual microphone and guitar inputs; Auracast; lightshow']
+    },
+    {
+      brand: 'JBL', category: 'Speakers', model: 'PartyBox Stage 320', badge: 'PartyBox Series · 240 W · Wheels',
+      photo: 'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw5bbcbe7f/JBL_PARTYBOX_STAGE_320_HERO_2_47988_x3.png?sh=1000&sw=1000',
+      summary: 'High-output party speaker with an adaptive lightshow, telescopic handle, wheels and replaceable battery.',
+      gallery: [
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw5bbcbe7f/JBL_PARTYBOX_STAGE_320_HERO_2_47988_x3.png?sh=1000&sw=1000',label:'Hero view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7edfa887/JBL_PARTYBOX_STAGE_320_FRONT_47941_x1.png?sh=1000&sw=1000',label:'Front view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw9d3e81de/JBL_PARTYBOX_STAGE_320_BACK_47979_x1.png?sh=1000&sw=1000',label:'Back view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwa66ba1d4/JBL_PARTYBOX_STAGE_320_LEFT_47973_x1.png?sh=1000&sw=1000',label:'Left view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwd655fdc5/JBL_PARTYBOX_STAGE_320_RIGHT_47971_x1.png?sh=1000&sw=1000',label:'Right view'}
+      ],
+      specs: ['Output: 240 W RMS','Battery life: up to 18 hours','IPX4 splashproof; wheels and telescopic handle','Dual microphone and guitar inputs; Auracast; replaceable battery']
+    },
+    {
+      brand: 'JBL', category: 'Speakers', model: 'Charge 5', badge: 'Charge Series · Powerbank · IP67',
+      photo: 'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw65eaac1a/JBL_CHARGE5_HERO_BLACK_0046_x1.png?sh=1000&sw=1000',
+      summary: 'Portable waterproof speaker with JBL Original Pro Sound and a built-in phone powerbank.',
+      gallery: [
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw65eaac1a/JBL_CHARGE5_HERO_BLACK_0046_x1.png?sh=1000&sw=1000',label:'Hero view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwf8c92306/JBL_CHARGE5_FRONT_BLACK_0072_x1.png?sh=1000&sw=1000',label:'Front view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8353cb14/JBL_CHARGE5_BACK_CLOSED_BLACK_0127_x1.png?sh=1000&sw=1000',label:'Back view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwb285d7b5/JBL_CHARGE5_LEFT_RIGHT_BLACK_0119_x1.png?sh=1000&sw=1000',label:'Side view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw04f48357/JBL_CHARGE5_TOP_BLACK_0182_x1.png?sh=1000&sw=1000',label:'Top view'}
+      ],
+      specs: ['Battery life: up to 20 hours','IP67 waterproof and dustproof','Built-in powerbank for mobile device charging','Bluetooth 5.1; JBL PartyBoost pairing']
+    },
+    {
+      brand: 'JBL', category: 'Speakers', model: 'Boombox 3', badge: 'Boombox Series · IP67 · Powerbank',
+      photo: 'https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw10cb1df1/1_JBL_BOOMBOX_3_HERO_BLACK_33216_x2.png?sh=1000&sw=1000',
+      summary: 'Large portable JBL Original Pro Sound speaker with deep bass, an integrated handle and a phone powerbank.',
+      gallery: [
+        {src:'https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw10cb1df1/1_JBL_BOOMBOX_3_HERO_BLACK_33216_x2.png?sh=1000&sw=1000',label:'Hero view'},
+        {src:'https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwf898eb35/2_JBL_BOOMBOX_3_FRONT_33203_x2.png?sh=1000&sw=1000',label:'Front view'},
+        {src:'https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwd9ab3f5a/3_JBL_BOOMBOX_3_BACK_33206_x2.png?sh=1000&sw=1000',label:'Back view'},
+        {src:'https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwf378cd13/JBL_BOOMBOX_3_LEFT_BLACK_33248_x2.png?sh=1000&sw=1000',label:'Left view'},
+        {src:'https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwb02612d2/5_JBL_BOOMBOX_3_RIGHT_BLACK_33243_x2.png?sh=1000&sw=1000',label:'Right view'}
+      ],
+      specs: ['Output: up to 180 W RMS on AC power; 136 W RMS on battery','Battery life: up to 24 hours','IP67 waterproof and dustproof','Built-in powerbank; Bluetooth 5.3; JBL PartyBoost']
+    },
+    {
+      brand: 'JBL', category: 'Speakers', model: 'PartyBox Encore 2', badge: 'PartyBox Series · 100 W · Wireless Mic',
+      photo: 'https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw64994278/LS_JBL_PARTYBOX_ENCORE_2_MIC_035_x2.png?sh=1000&sw=1000',
+      summary: 'Portable party speaker with JBL AI Sound Boost, a dynamic lightshow and an included wireless microphone.',
+      gallery: [
+        {src:'https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw64994278/LS_JBL_PARTYBOX_ENCORE_2_MIC_035_x2.png?sh=1000&sw=1000',label:'Hero view with microphone'},
+        {src:'https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc1897350/LS_JBL_PARTYBOX_ENCORE_2_CONNECTIONS_043_x2.png?sh=1000&sw=1000',label:'Connections view'},
+        {src:'https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw09174b86/LS_JBL_PARTYBOX_ENCORE_2_LEFT_046_x1.png?sh=1000&sw=1000',label:'Left view'},
+        {src:'https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwaa617e38/LS_JBL_PARTYBOX_ENCORE_2_TOP_063_x2.png?sh=1000&sw=1000',label:'Top view'},
+        {src:'https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwa888da54/LS_JBL_PARTYBOX_ENCORE_2_BOTTOM_068_x1.png?sh=1000&sw=1000',label:'Bottom view'}
+      ],
+      specs: ['Output: 100 W RMS','Battery life: up to 15 hours','IPX4 splashproof; spare battery available separately','Wireless microphone included; guitar input; Auracast']
+    },
+    {
+      brand: 'JBL', category: 'Speakers', model: 'PartyBox On-the-Go 2 Plus', badge: 'PartyBox Series · 100 W · Karaoke',
+      photo: 'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwf0195647/LS_JBL_PARTYBOX_OTG_2_PLUS_3_4_RIGHT_0086_x6.png?sh=1000&sw=1000',
+      summary: 'Portable party speaker with a wireless microphone, karaoke vocal effects, shoulder strap and lightshow.',
+      gallery: [
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwf0195647/LS_JBL_PARTYBOX_OTG_2_PLUS_3_4_RIGHT_0086_x6.png?sh=1000&sw=1000',label:'Three-quarter view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwd4cd341e/LS_JBL_PARTYBOX_OTG_2_PLUS_FRONT_0038_x2.png?sh=1000&sw=1000',label:'Front view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw6e142d8b/LS_JBL_PARTYBOX_OTG_2_PLUS_BACK_0051_x3.png?sh=1000&sw=1000',label:'Back view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw42d83490/LS_JBL_PARTYBOX_OTG_2_PLUS_LEFT_0058_x2.png?sh=1000&sw=1000',label:'Left view'},
+        {src:'https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw9636ff38/LS_JBL_PARTYBOX_OTG_2_PLUS_TOP_0100_x4.png?sh=1000&sw=1000',label:'Top view'}
+      ],
+      specs: ['Output: 100 W RMS','Battery life: up to 15 hours','IPX4 splashproof; wireless microphone included','EasySing AI vocal removal; shoulder strap; Auracast']
+    },
+    {
+      brand: 'Harman Kardon', category: 'Speakers', model: 'Luna 2', badge: 'Portable Bluetooth speaker · IP67 · Auracast',
+      photo: 'https://www.harmankardon.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwa474c27e/HK_LUNA_2_HERO_BLACK_OCEAN_0016_x7.png?sh=1000&sw=1000',
+      summary: 'Portable Harman Kardon speaker with AI Sound Boost, ambient lighting, stereo pairing and an IP67-rated build.',
+      gallery: [
+        {src:'https://www.harmankardon.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwa474c27e/HK_LUNA_2_HERO_BLACK_OCEAN_0016_x7.png?sh=1000&sw=1000',label:'Hero view'},
+        {src:'https://www.harmankardon.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw08807800/HK_LUNA_2_FRONT_BLACK_0024_x2-%281%29.png?sh=1000&sw=1000',label:'Front view'},
+        {src:'https://www.harmankardon.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwffdb69e3/HK_LUNA_2_BACK_BLACK_0031_x2-%281%29.png?sh=1000&sw=1000',label:'Back view'},
+        {src:'https://www.harmankardon.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4572c8d6/HK_LUNA_2SIDE_BLACK_0056_x2-%281%29.png?sh=1000&sw=1000',label:'Side view'},
+        {src:'https://www.harmankardon.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwe80f7b70/HK_LUNA_2_DETAIL_2_BLACK_0080_x2-%281%29.png?sh=1000&sw=1000',label:'Top view'}
+      ],
+      specs: ['Rated output: 1 × 25 W RMS + 1 × 15 W RMS','Up to 12 hours of playtime','IP67 waterproof and dustproof','Bluetooth 5.4; Auracast multi-speaker connection; USB-C']
+    },
+    {
+      brand: 'Harman Kardon', category: 'Speakers', model: 'Aura Studio 5', badge: '360° home speaker · Ambient light · Auracast',
+      photo: 'https://global.harmankardon.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw751d734d/LS_HK_AURA_STUDIO_5_HERO_BT_AURORA_0093_x11.png?sh=1000&sw=1000',
+      summary: 'Three-way Bluetooth home speaker with a transparent illuminated dome, 360-degree ambient light and room-filling audio.',
+      gallery: [
+        {src:'https://global.harmankardon.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw751d734d/LS_HK_AURA_STUDIO_5_HERO_BT_AURORA_0093_x11.png?sh=1000&sw=1000',label:'Hero view'},
+        {src:'https://global.harmankardon.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2d245c5d/LS_HK_AURA_STUDIO_5_BACK_BLACK_BASE_0091_x3_%281%29.png?sh=1000&sw=1000',label:'Back view'},
+        {src:'https://global.harmankardon.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw26eafb6e/HK_AURA_STUDIO_5_TOP_0154_x3.png?sh=1000&sw=1000',label:'Top view'},
+        {src:'https://global.harmankardon.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw422cc5f4/LS_HK_AURA_STUDIO_5_BOTTOM_0146_x1_%281%29.png?sh=1000&sw=1000',label:'Bottom view'},
+        {src:'https://global.harmankardon.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwe7a257cd/HK_Aura%20Studio_5_Black_XRay_Detailshot6_1605x1605px.png?sh=1000&sw=1000',label:'Internal speaker detail'}
+      ],
+      specs: ['Output: 2 × 20 W + 1 × 20 W + 1 × 100 W RMS','Three-way design with six mid-high drivers and a subwoofer','Bluetooth 5.4; Auracast; USB-C','Customizable 360-degree ambient lightshow']
+    },
+    {
+      brand: 'Harman Kardon', category: 'Speakers', model: 'Onyx Studio 9', badge: 'Portable stereo home speaker · 50 W RMS',
+      photo: 'https://www.harmankardon.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0e794e83/HK_ONYX_STUDIO_9_GREY_HERO_070_x1_%281%29.png?sh=1000&sw=1000',
+      summary: 'Portable stereo Bluetooth home speaker with Constant Sound Field, automatic self-tuning and an integrated handle.',
+      gallery: [
+        {src:'https://www.harmankardon.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0e794e83/HK_ONYX_STUDIO_9_GREY_HERO_070_x1_%281%29.png?sh=1000&sw=1000',label:'Hero view'},
+        {src:'https://www.harmankardon.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwe1fb0e97/HK_ONYX_STUDIO_9_GREY_FRONT_072_x1_%281%29.png?sh=1000&sw=1000',label:'Front view'},
+        {src:'https://www.harmankardon.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4b2fc72b/HK_ONYX_STUDIO_9_GREY_BACK_013_x1_%281%29.png?sh=1000&sw=1000',label:'Back view'},
+        {src:'https://www.harmankardon.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwb47a3ff9/HK_ONYX_STUDIO_9_GREY_LEFT_028_x2_%281%29.png?sh=1000&sw=1000',label:'Left view'},
+        {src:'https://www.harmankardon.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwecb3637f/HK_ONYX_STUDIO_9_GREY_RIGHT_024_x2_%281%29.png?sh=1000&sw=1000',label:'Right view'}
+      ],
+      specs: ['Rated output: 50 W RMS','Three-channel design with Constant Sound Field','Up to 8 hours battery playtime; automatic self-tuning','Bluetooth; Auracast; USB device charging']
+    },
+    // SOUNDCORE BY ANKER
+    {
+      brand: 'Soundcore by Anker', category: 'Speakers', model: 'Select 4 Go', badge: 'Compact · IP67 · Floats',
+      photo: 'https://cdn.shopify.com/s/files/1/0516/3761/6830/files/20260427-162225_3840x.png?v=1777278474',
+      summary: 'Compact waterproof Bluetooth speaker with a carry strap, floatable design and personal listening size.',
+      specs: ['Output: 5 W','Battery life: up to 20 hours','IP67 waterproof and dustproof; floats on water','Bluetooth 5.4; stereo pairing with another compatible Select 4 Go']
+    },
+    {
+      brand: 'Soundcore by Anker', category: 'Speakers', model: 'Motion X600', badge: 'Hi-Res spatial audio · IPX7',
+      photo: 'https://cdn.shopify.com/s/files/1/0516/3761/6830/files/A313011-Motion_X600-2000x2000-01_b358575d-bb05-4087-810a-20bf60c33757_3840x.png?v=1751538487',
+      summary: 'Portable high-fidelity speaker with spatial audio, LDAC support and a 5-driver arrangement.',
+      specs: ['Output: 50 W','Battery life: up to 12 hours','IPX7 water resistance','Bluetooth 5.3; LDAC; AUX input; stereo pairing with another Motion X600']
+    },
+    {
+      brand: 'Soundcore by Anker', category: 'Speakers', model: 'Boom 2', badge: 'Outdoor bass speaker · 80 W max · IPX7',
+      photo: 'https://cdn.shopify.com/s/files/1/0516/3761/6830/files/main-image-composed_1_3840x.png?v=1784198663',
+      summary: 'Outdoor portable Bluetooth speaker with BassUp 2.0, RGB lighting and a built-in powerbank.',
+      specs: ['Output: up to 80 W with BassUp','Battery life: up to 24 hours','IPX7 waterproof and floatable','Bluetooth 6; TWS and Auracast; USB device charging']
+    },
+    {
+      brand: 'Soundcore by Anker', category: 'Speakers', model: 'Boom 2 Plus', badge: 'Outdoor bass speaker · 140 W max · IPX7',
+      photo: 'https://cdn.shopify.com/s/files/1/0516/3761/6830/files/A3134011-Boom_2_plus-2000x2000-01_f04b6056-48c8-4755-9c6c-ab2a297eed2e_3840x.png?v=1751539017',
+      summary: 'Higher-output portable speaker with dual woofers, BassUp 2.0 and a shoulder strap for outdoor listening.',
+      specs: ['Output: up to 140 W with BassUp','Battery life: up to 20 hours','IPX7 waterproof','Bluetooth 6; TWS and Auracast; USB-C device charging']
+    },
     // Monitors
     {
       brand: 'Samsung', category: 'Monitors', model: '32-inch CR50 Curved Monitor (LC32R500)',
@@ -930,8 +1177,8 @@
     "'": '&#39;'
   }[ch]));
 
-  const categories = ['All accessories', 'Headsets', 'Chargers', 'Power Banks', 'Power Stations', 'Monitors'];
-  const brands = ['All brands', 'Soundcore', 'Sony', 'oraimo', 'Anker', 'Apple', 'Samsung', 'HiTHIUM', 'ColaSolar', 'EcoFlow', 'itel', 'MSI', 'Dell', 'Generic', 'LG'];
+  const categories = ['All accessories', 'Headsets', 'Speakers', 'Chargers', 'Power Banks', 'Power Stations', 'Monitors'];
+  const brands = ['All brands', 'Soundcore', 'Soundcore by Anker', 'JBL', 'Harman Kardon', 'Sony', 'oraimo', 'Anker', 'Apple', 'Samsung', 'HiTHIUM', 'ColaSolar', 'EcoFlow', 'itel', 'MSI', 'Dell', 'Generic', 'LG'];
 
   let selectedCategory = 'All accessories';
   let selectedBrand = 'All brands';

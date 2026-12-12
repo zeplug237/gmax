@@ -32,4 +32,7 @@
     item.textContent = spec;
     specsList.append(item);
   });
+  window.renderProductReasons(document.getElementById('macbook-spec-reasons-anchor'), {
+    kind: 'macbook', title: product.model, summary: product.summary, specs: product.specs
+  });
 })();

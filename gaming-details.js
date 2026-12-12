@@ -36,6 +36,12 @@
     row.append(term, detail);
     specList.append(row);
   });
+  window.renderProductReasons(document.getElementById('gaming-detail-reasons-anchor'), {
+    kind: 'gaming',
+    title: model,
+    summary: summary.map(([label, value]) => `${label}: ${value}`).join(' · '),
+    specs
+  });
 
   const orderParams = new URLSearchParams({ kind: 'computer', gaming: '1', brand, model, options: gpu });
   document.getElementById('gaming-order-now').href = `order.html?${orderParams.toString()}`;

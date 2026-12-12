@@ -11,7 +11,9 @@ if (nav) {
         { label: 'Switches', desc: 'Unmanaged & PoE Gigabit network switches', href: 'category.html?section=networking&category=Switch' },
         { label: 'Access points', desc: 'Indoor, outdoor and long-range Wi-Fi access points', href: 'networking.html?category=Access%20point#network-products' },
         { label: 'Repeaters', desc: 'TP-Link and Xiaomi Wi-Fi range extenders', href: 'networking.html?category=Repeater#network-products' },
-        { label: 'Starlink', desc: 'Starlink kits, cables, mounts & power supplies', href: 'category.html?section=networking&brand=Starlink' }
+        { label: 'Starlink', desc: 'Starlink kits, cables, mounts & power supplies', href: 'category.html?section=networking&brand=Starlink' },
+        { label: 'MikroTik routers', desc: 'MikroTik router models and specifications', href: 'networking.html?brand=MikroTik#network-products' },
+        { label: 'WiFiZone', desc: 'Hotspot bundles, voucher access and venue setup options', href: 'networking.html#wifizone' }
       ]
     },
     'phones.html': {
@@ -64,10 +66,11 @@ if (nav) {
     },
     'accessories.html': {
       title: 'Accessories',
-      subtitle: 'Browse headsets, monitors, chargers, power banks and portable power stations.',
+      subtitle: 'Browse headsets, speakers, chargers, power banks, power stations, monitors and more.',
       allLabel: 'View all Accessories',
       items: [
         { label: 'Headsets', desc: 'Soundcore by Anker, Sony WH-1000XM3 to XM6 & oraimo', href: 'category.html?section=accessories&category=Headsets' },
+        { label: 'Speakers', desc: 'JBL, Harman Kardon Onyx Studio 9 & Soundcore by Anker speakers', href: 'category.html?section=accessories&category=Speakers' },
         { label: 'Monitors', desc: 'Browse every monitor together: Samsung, MSI, Dell, LG & more', href: 'category.html?section=accessories&category=Monitors' },
         { label: 'Chargers', desc: 'Anker 45W–160W GaN, iPhone (Apple) & Samsung chargers', href: 'category.html?section=accessories&category=Chargers' },
         { label: 'Power Banks', desc: 'Anker 737, Prime, Zolo, MagGo & oraimo PowerJet', href: 'category.html?section=accessories&category=Power%20Banks' },
@@ -81,7 +84,7 @@ if (nav) {
   const headerEl = document.querySelector('.site-header');
   const isMobileViewport = () =>
     typeof window !== 'undefined' && typeof window.matchMedia === 'function'
-      ? window.matchMedia('(max-width: 760px)').matches
+      ? window.matchMedia('(max-width: 980px)').matches
       : false;
 
   const syncNavTop = () => {

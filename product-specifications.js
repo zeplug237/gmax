@@ -12,8 +12,8 @@
     tv: { scripts: ['smart-tvs-catalog.js'], back: ['smart-tvs.html#smart-tv-catalog', 'Back to Smart TVs'] },
     appliance: { scripts: ['home-living-catalog.js'], back: ['household-appliances.html#home-appliances', 'Back to Appliances'] },
     living: { scripts: ['home-living-catalog.js'], back: ['household-appliances.html#living-room-catalog', 'Back to Home & Living'] },
-    accessories: { scripts: ['accessories-catalog.js?v=3'], back: ['accessories.html#accessories-catalog', 'Back to Accessories'] },
-    networking: { scripts: ['networking-products.js?v=7'], back: ['networking.html#network-products', 'Back to Networking'] }
+    accessories: { scripts: ['accessories-catalog.js?v=7'], back: ['accessories.html#accessories-catalog', 'Back to Accessories'] },
+    networking: { scripts: ['networking-products.js?v=11'], back: ['networking.html#network-products', 'Back to Networking'] }
   };
 
   function showError(message) {
@@ -206,9 +206,11 @@
       order.href = detail.orderUrl;
       if (kind === 'tv') {
         const fullSpecifications = content.querySelector('.macbook-spec-list');
-        fullSpecifications?.after(order);
+        const reasons = document.getElementById('product-detail-reasons-anchor');
+        (reasons || fullSpecifications)?.after(order);
         order.classList.add('tv-spec-order');
       }
+      if (kind === 'networking') order.classList.add('network-spec-order');
       if (kind === 'phone') {
         const colorField = document.getElementById('phone-color-field');
         const colorSelect = document.getElementById('phone-color-select');
@@ -243,6 +245,9 @@
         item.textContent = value;
         specs.append(item);
       }
+      window.renderProductReasons(document.getElementById('product-detail-reasons-anchor'), {
+        kind, title: detail.title, summary: detail.summary, specs: detail.specs
+      });
       content.hidden = false;
     } catch (loadError) {
       console.error(loadError);
