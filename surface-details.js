@@ -40,9 +40,14 @@
     }
     specList.append(row);
   });
-  window.renderProductReasons(document.getElementById('surface-detail-reasons-anchor'), {
+  const productReasons = window.renderProductReasons(document.getElementById('surface-detail-reasons-anchor'), {
     kind: 'surface', title: model, summary: params.get('summary') || '', specs
   });
+  const detailLayout = document.querySelector('.gaming-detail-layout');
+  if (productReasons && detailLayout) detailLayout.after(productReasons);
+  const orderAction = document.querySelector('.surface-order-action');
+  const photo = document.querySelector('.gaming-detail-photo');
+  if (orderAction && photo) photo.append(orderAction);
 
   const options = params.get('orderOptions') || '';
   const orderParams = new URLSearchParams({ kind: 'computer', surface: '1', brand: 'Microsoft Surface', model });

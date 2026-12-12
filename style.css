@@ -400,7 +400,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #d7fa62;outline-offset:3p
 .gaming-detail-page{padding:42px 0 72px;background:var(--paper,#f7f8f4);min-height:75vh}
 .gaming-detail-page>.container>.eyebrow{margin-bottom:20px}
 .gaming-detail-layout{display:grid;grid-template-columns:minmax(280px,.82fr) minmax(0,1.18fr);gap:32px;align-items:start}
-.gaming-detail-photo{margin:0;min-height:360px;padding:26px;display:grid;place-items:center;background:#fff;border:1px solid #e2e8df;border-radius:10px}
+.gaming-detail-photo{margin:0;min-height:360px;padding:26px;display:grid;grid-template-columns:minmax(0,1fr);place-items:center;background:#fff;border:1px solid #e2e8df;border-radius:10px}
 .gaming-detail-photo img{display:block;width:100%;height:310px;object-fit:contain}
 .gaming-detail-info{padding:12px 0}
 .gaming-detail-info h1{margin:8px 0 12px;color:var(--ink);font:800 clamp(28px,4vw,42px)/1.1 var(--display);letter-spacing:-.04em}
@@ -423,6 +423,8 @@ a:focus-visible,button:focus-visible{outline:3px solid #d7fa62;outline-offset:3p
 .gaming-detail-order-action .button{min-width:190px;justify-content:center}
 .surface-order-action{display:flex;justify-content:center;margin:30px auto 0}
 .surface-order-action .button{min-width:190px;justify-content:center}
+.gaming-detail-photo .gaming-detail-order-action,.gaming-detail-photo .surface-order-action{width:100%;margin:14px 0 0;justify-content:center}
+.gaming-detail-layout+.product-reasons{width:100%;margin:24px 0 0}
 .gaming-spec-list{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));align-items:stretch}
 .gaming-compact-card{display:grid;grid-template-rows:180px minmax(0,1fr);position:relative;isolation:isolate;overflow:hidden;min-width:0;border:1px solid #e2e8df;border-radius:8px;background:#fff;box-shadow:0 2px 8px rgba(32,51,47,.025);transition:border-color .2s,box-shadow .2s}
 .gaming-compact-card:hover{border-color:#cdd4c8;box-shadow:0 8px 20px rgba(32,51,47,.07)}
@@ -580,3 +582,4 @@ a:focus-visible,button:focus-visible{outline:3px solid #d7fa62;outline-offset:3p
 .network-buy-button,.appliance-order-button,.phone-order-button,.product-spec-button,.tv-order-button{box-sizing:border-box;min-width:0;max-width:100%;height:auto;line-height:1.4;white-space:normal;overflow-wrap:anywhere;flex-shrink:0}
 .tv-order-button:not(.gaming-availability-button){white-space:normal}
 .network-buy-button:hover,.appliance-order-button:hover,.phone-order-button:hover,.product-spec-button:hover,.tv-order-button:hover{transform:none}
+@media(max-width:760px){.network-buy-button,.appliance-order-button,.phone-order-button,.product-spec-button,.tv-order-button{margin-inline:auto;align-self:center;justify-self:center;text-align:center;justify-content:center}.gaming-detail-order-action,.surface-order-action{justify-content:center}}

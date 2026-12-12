@@ -36,12 +36,17 @@
     row.append(term, detail);
     specList.append(row);
   });
-  window.renderProductReasons(document.getElementById('gaming-detail-reasons-anchor'), {
+  const productReasons = window.renderProductReasons(document.getElementById('gaming-detail-reasons-anchor'), {
     kind: 'gaming',
     title: model,
     summary: summary.map(([label, value]) => `${label}: ${value}`).join(' · '),
     specs
   });
+  const detailLayout = document.querySelector('.gaming-detail-layout');
+  if (productReasons && detailLayout) detailLayout.after(productReasons);
+  const orderAction = document.querySelector('.gaming-detail-order-action');
+  const photo = document.querySelector('.gaming-detail-photo');
+  if (orderAction && photo) photo.append(orderAction);
 
   const orderParams = new URLSearchParams({ kind: 'computer', gaming: '1', brand, model, options: gpu });
   document.getElementById('gaming-order-now').href = `order.html?${orderParams.toString()}`;

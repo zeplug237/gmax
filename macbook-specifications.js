@@ -27,6 +27,16 @@
   order.href = window.buildMacbookOrderUrl(product);
   const gallery = document.querySelector('#macbook-spec-gallery-anchor + .product-detail-gallery');
   if (gallery) gallery.append(order);
+  const content = document.getElementById('macbook-spec-content');
+  const detailColumn = content.firstElementChild;
+  const mobileSpecsLayout = window.matchMedia('(max-width: 680px)');
+  const placeGalleryForViewport = () => {
+    if (!gallery) return;
+    if (mobileSpecsLayout.matches) detailColumn.before(gallery);
+    else content.append(gallery);
+  };
+  placeGalleryForViewport();
+  mobileSpecsLayout.addEventListener('change', placeGalleryForViewport);
 
   const specsList = document.getElementById('macbook-spec-items');
   product.specs.forEach(spec => {
