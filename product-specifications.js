@@ -248,6 +248,24 @@
       window.renderProductReasons(document.getElementById('product-detail-reasons-anchor'), {
         kind, title: detail.title, summary: detail.summary, specs: detail.specs
       });
+      const mobileSpecsLayout = window.matchMedia('(max-width: 680px)');
+      const placeGalleryForViewport = () => {
+        if (mobileSpecsLayout.matches && kind === 'tv') {
+          document.getElementById('product-detail-title').after(gallery);
+          gallery.after(order);
+        } else if (mobileSpecsLayout.matches) {
+          order.parentNode.insertBefore(gallery, order);
+        } else {
+          content.append(gallery);
+          if (kind === 'tv') {
+            const fullSpecifications = content.querySelector('.macbook-spec-list');
+            const reasons = document.getElementById('product-detail-reasons-anchor');
+            (reasons || fullSpecifications)?.after(order);
+          }
+        }
+      };
+      placeGalleryForViewport();
+      mobileSpecsLayout.addEventListener('change', placeGalleryForViewport);
       content.hidden = false;
     } catch (loadError) {
       console.error(loadError);
