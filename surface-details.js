@@ -46,8 +46,8 @@
   const detailLayout = document.querySelector('.gaming-detail-layout');
   if (productReasons && detailLayout) detailLayout.after(productReasons);
   const orderAction = document.querySelector('.surface-order-action');
-  const photo = document.querySelector('.gaming-detail-photo');
-  if (orderAction && photo) photo.append(orderAction);
+  const photoFigure = document.querySelector('.gaming-detail-photo');
+  if (orderAction && photoFigure) photoFigure.append(orderAction);
 
   const options = params.get('orderOptions') || '';
   const orderParams = new URLSearchParams({ kind: 'computer', surface: '1', brand: 'Microsoft Surface', model });

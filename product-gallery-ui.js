@@ -101,7 +101,6 @@
       if (selectedPhotos.length > 1) thumbs.append(button);
       if (index === 0) select(photo, button);
     });
-    window.enableProductGalleryCarousel(thumbs);
     anchor.hidden = true;
     anchor.after(figure);
   };
