@@ -25,6 +25,8 @@
 
   const order = document.getElementById('macbook-spec-order');
   order.href = window.buildMacbookOrderUrl(product);
+  const gallery = document.querySelector('#macbook-spec-gallery-anchor + .product-detail-gallery');
+  if (gallery) gallery.append(order);
 
   const specsList = document.getElementById('macbook-spec-items');
   product.specs.forEach(spec => {

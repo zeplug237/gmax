@@ -201,6 +201,7 @@
       } else {
         selectPhoto(uniquePhotos[0], null);
       }
+      window.enableProductGalleryCarousel?.(thumbs);
 
       const order = document.getElementById('product-detail-order');
       order.href = detail.orderUrl;
@@ -245,23 +246,24 @@
         item.textContent = value;
         specs.append(item);
       }
-      window.renderProductReasons(document.getElementById('product-detail-reasons-anchor'), {
+      const productReasons = window.renderProductReasons(document.getElementById('product-detail-reasons-anchor'), {
         kind, title: detail.title, summary: detail.summary, specs: detail.specs
       });
+      if (productReasons) content.append(productReasons);
       const mobileSpecsLayout = window.matchMedia('(max-width: 680px)');
+      const detailColumn = content.firstElementChild;
       const placeGalleryForViewport = () => {
         if (mobileSpecsLayout.matches && kind === 'tv') {
           document.getElementById('product-detail-title').after(gallery);
-          gallery.after(order);
+          gallery.append(order);
         } else if (mobileSpecsLayout.matches) {
-          order.parentNode.insertBefore(gallery, order);
+          const fullSpecifications = content.querySelector('.macbook-spec-list');
+          detailColumn.insertBefore(order, fullSpecifications);
+          detailColumn.insertBefore(gallery, order);
         } else {
           content.append(gallery);
-          if (kind === 'tv') {
-            const fullSpecifications = content.querySelector('.macbook-spec-list');
-            const reasons = document.getElementById('product-detail-reasons-anchor');
-            (reasons || fullSpecifications)?.after(order);
-          }
+          gallery.append(order);
+          if (productReasons) gallery.after(productReasons);
         }
       };
       placeGalleryForViewport();

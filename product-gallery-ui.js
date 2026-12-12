@@ -1,4 +1,35 @@
 (() => {
+  window.enableProductGalleryCarousel = function (thumbs) {
+    if (!thumbs || thumbs.children.length < 2 || !thumbs.parentElement) return;
+    const controls = document.createElement('div');
+    controls.className = 'product-gallery-controls';
+    const viewport = document.createElement('div');
+    viewport.className = 'product-gallery-thumbnails-viewport';
+    const previous = document.createElement('button');
+    previous.type = 'button';
+    previous.className = 'product-gallery-scroll product-gallery-scroll-previous';
+    previous.setAttribute('aria-label', 'Show previous product photos');
+    previous.textContent = '‹';
+    const next = document.createElement('button');
+    next.type = 'button';
+    next.className = 'product-gallery-scroll product-gallery-scroll-next';
+    next.setAttribute('aria-label', 'Show next product photos');
+    next.textContent = '›';
+    const parent = thumbs.parentElement;
+    parent.insertBefore(controls, thumbs);
+    viewport.append(thumbs);
+    controls.append(previous, viewport, next);
+    const sync = () => {
+      previous.disabled = viewport.scrollLeft <= 1;
+      next.disabled = viewport.scrollLeft + viewport.clientWidth >= viewport.scrollWidth - 1;
+    };
+    previous.addEventListener('click', () => viewport.scrollBy({ left: -Math.max(90, viewport.clientWidth * 0.75), behavior: 'smooth' }));
+    next.addEventListener('click', () => viewport.scrollBy({ left: Math.max(90, viewport.clientWidth * 0.75), behavior: 'smooth' }));
+    viewport.addEventListener('scroll', sync, { passive: true });
+    window.addEventListener('resize', sync);
+    requestAnimationFrame(sync);
+  };
+
   window.renderProductGallery = function (anchor, title, photos) {
     if (!anchor || !Array.isArray(photos) || photos.length < 1) return;
     if (anchor.classList.contains('gaming-detail-photo')) {
@@ -32,6 +63,7 @@
         if (index === 0) select(photo, button);
       });
       anchor.append(caption, thumbs);
+      window.enableProductGalleryCarousel(thumbs);
       return;
     }
     const figure = document.createElement('figure');
@@ -69,6 +101,7 @@
       if (selectedPhotos.length > 1) thumbs.append(button);
       if (index === 0) select(photo, button);
     });
+    window.enableProductGalleryCarousel(thumbs);
     anchor.hidden = true;
     anchor.after(figure);
   };

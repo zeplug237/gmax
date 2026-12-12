@@ -64,7 +64,7 @@
 .macbook-spec-list li{padding:10px 0;border-bottom:1px solid #edf0e9;color:#506760;font-size:12px;line-height:1.6}
 .macbook-spec-error{padding:18px;background:#fff;border:1px solid #e1e8df;color:#8b3b32}
 .macbook-spec-error[hidden]{display:none}
-@media(max-width:680px){.macbook-spec-page{padding:20px 14px 40px}.macbook-spec-content{grid-template-columns:1fr}.macbook-spec-list{grid-column:auto}.macbook-spec-photo img{height:250px}}
+@media(max-width:680px){.macbook-spec-page{padding:20px 14px 40px}.macbook-spec-content{grid-template-columns:1fr}.macbook-spec-list{grid-column:auto;grid-row:auto}.macbook-spec-content .product-detail-gallery{grid-column:auto;grid-row:auto}.macbook-spec-photo img{height:250px}}
 .product-photo-link{display:block;width:100%;height:100%;color:inherit;text-decoration:none}
 .product-photo-link:focus-visible{outline:3px solid #173d35;outline-offset:-3px}
 .product-photo-link img{cursor:pointer}
@@ -79,6 +79,10 @@
 .product-spec-content .phone-order-button.network-spec-order{display:flex;width:min(260px,100%);max-width:none;margin:20px auto;justify-content:center;text-align:center}
 .product-spec-content #product-detail-order{display:flex;width:min(260px,100%);max-width:none;margin:20px auto;justify-content:center;text-align:center}
 .product-reasons{grid-column:1/-1;margin-top:18px;padding:22px;background:#fff;border:1px solid #e1e8df;border-radius:4px}
+.product-spec-content>.product-reasons{grid-column:1/-1;grid-row:2;width:100%}
+.macbook-spec-content .product-detail-gallery{grid-column:2;grid-row:1}
+.macbook-spec-content>.macbook-spec-list{grid-column:1/-1;grid-row:2}
+.macbook-spec-content>.product-reasons{grid-column:1/-1;grid-row:3}
 .product-reasons h2{margin:0;font:700 22px/1.2 var(--display);color:var(--ink)}
 .product-reasons-intro{margin:6px 0 16px;color:#667772;font-size:12px}
 .product-reasons-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
@@ -97,8 +101,13 @@
 .product-gallery-view{display:grid;place-items:center;min-height:260px}
 .product-gallery-main{display:block;width:100%;height:300px;object-fit:contain}
 .product-gallery-caption{margin-top:5px;color:#72827e;font-size:11px;text-align:center}
-.product-gallery-thumbnails{display:flex;justify-content:center;gap:8px;margin-top:12px;flex-wrap:wrap}
-.product-gallery-thumb{width:74px;height:64px;padding:3px;background:#fff;border:1px solid #dce4dc;border-radius:3px;cursor:pointer}
+.product-gallery-controls{display:flex;align-items:center;gap:7px;width:100%;max-width:440px;margin:12px auto 0}
+.product-gallery-thumbnails-viewport{flex:1;min-width:0;overflow-x:auto;overscroll-behavior-inline:contain;scrollbar-width:none;scroll-behavior:smooth}
+.product-gallery-thumbnails-viewport::-webkit-scrollbar{display:none}
+.product-gallery-thumbnails{display:flex;justify-content:flex-start;gap:8px;width:max-content;min-width:100%;margin:0;flex-wrap:nowrap}
+.product-gallery-scroll{display:grid;place-items:center;flex:none;width:30px;height:42px;padding:0;border:1px solid #dce4dc;border-radius:4px;background:#fff;color:#193d46;font:700 23px/1 var(--font);cursor:pointer}
+.product-gallery-scroll:disabled{opacity:.35;cursor:default}
+.product-gallery-thumb{flex:0 0 auto;width:74px;height:64px;padding:3px;background:#fff;border:1px solid #dce4dc;border-radius:3px;cursor:pointer;scroll-snap-align:start}
 .product-gallery-thumb[aria-pressed="true"]{border:2px solid #173d35}
 .product-gallery-thumb:focus-visible{outline:2px solid #173d35;outline-offset:2px}
 .product-gallery-thumb img{width:100%;height:100%;object-fit:contain}
@@ -117,6 +126,7 @@
 .product-3d-hint{margin:5px 0 0;text-align:center;color:#72827e;font-size:8px;line-height:1.4}
 @media(prefers-reduced-motion:reduce){.product-spec-image-3d .product-3d-stage img{transition:none}}
 @media(max-width:680px){.product-spec-content .macbook-spec-photo{grid-column:auto;grid-row:auto}.product-spec-content .macbook-spec-list{grid-row:auto}.product-spec-content .phone-order-button{max-width:none}}
+@media(max-width:680px){.product-spec-content>.product-reasons{grid-column:1;grid-row:auto}}
 @media(max-width:680px){.product-reasons{padding:16px}.product-reasons-list{grid-template-columns:1fr}}
 @media(max-width:680px){.product-gallery-view{min-height:210px}.product-gallery-main{height:220px}.product-gallery-thumb{width:62px;height:54px}}
 @media(max-width:680px){.product-spec-photo-pair{gap:7px;padding:8px}.product-spec-photo-pair .product-spec-image img{height:190px}.product-spec-photo-pair .product-spec-image-3d .product-3d-stage img{height:190px}}
@@ -524,8 +534,9 @@ a:focus-visible,button:focus-visible{outline:3px solid #d7fa62;outline-offset:3p
 
 .starlink-disc img{position:relative;z-index:2;display:block;width:82%;height:82%;object-fit:contain}
 
-/* Computer details: boxed angle previews beneath the main product photo. */
-.gaming-detail-photo .product-gallery-thumbnails,.macbook-spec-content .product-gallery-thumbnails{display:grid;grid-template-columns:repeat(auto-fit,minmax(64px,76px));justify-content:center;gap:9px;width:100%;max-width:440px;margin:16px auto 0}
+/* Computer details: one-line, scrollable angle previews beneath the main product photo. */
+.gaming-detail-photo .product-gallery-controls,.macbook-spec-content .product-gallery-controls{margin-top:16px}
+.gaming-detail-photo .product-gallery-thumbnails,.macbook-spec-content .product-gallery-thumbnails{display:flex;grid-template-columns:none;justify-content:flex-start;gap:9px;width:max-content;min-width:100%;max-width:none;margin:0;flex-wrap:nowrap}
 .gaming-detail-photo .product-gallery-thumb,.macbook-spec-content .product-gallery-thumb{display:grid;place-items:center;width:76px;height:68px;padding:5px;border:1px solid #dce4dc;border-radius:5px;background:#fff;box-shadow:0 2px 6px rgba(16,43,53,.08)}
 .gaming-detail-photo .product-gallery-thumb:hover,.macbook-spec-content .product-gallery-thumb:hover{border-color:#8aa57e;box-shadow:0 4px 10px rgba(16,43,53,.12)}
 .gaming-detail-photo .product-gallery-thumb img,.macbook-spec-content .product-gallery-thumb img{display:block;width:100%;height:100%;object-fit:contain}
@@ -566,3 +577,6 @@ a:focus-visible,button:focus-visible{outline:3px solid #d7fa62;outline-offset:3p
 .home-search-form:focus-within{border-color:#193d46;box-shadow:none}
 .home-search-input:focus-visible{outline:0;outline-offset:0}
 @media(max-width:980px){.main-nav{position:fixed;top:var(--gmax-nav-top,68px);right:0;bottom:auto;left:auto;width:50vw;height:auto;min-height:0;max-height:calc(100vh - var(--gmax-nav-top,68px));padding:8px 12px 10px;background:#fff;box-shadow:-10px 14px 28px rgba(16,43,53,.16);border-left:1px solid #dfe5df;border-bottom:1px solid #dfe5df;border-radius:0 0 0 8px;overflow-y:auto;z-index:58}.main-nav>a{padding:10px 6px}.main-nav .nav-contact{margin-top:8px;margin-bottom:0;padding:10px 12px}.nav-drill-panel{right:0;left:auto;width:50vw;max-height:calc(100vh - var(--gmax-nav-top,68px));border-left:1px solid #cfd9d1;border-bottom:1px solid #cfd9d1;border-radius:0 0 0 8px;padding:8px 12px 10px;box-shadow:-12px 16px 32px rgba(16,43,53,.22)}}
+.network-buy-button,.appliance-order-button,.phone-order-button,.product-spec-button,.tv-order-button{box-sizing:border-box;min-width:0;max-width:100%;height:auto;line-height:1.4;white-space:normal;overflow-wrap:anywhere;flex-shrink:0}
+.tv-order-button:not(.gaming-availability-button){white-space:normal}
+.network-buy-button:hover,.appliance-order-button:hover,.phone-order-button:hover,.product-spec-button:hover,.tv-order-button:hover{transform:none}
