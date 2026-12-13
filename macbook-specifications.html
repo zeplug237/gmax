@@ -8,15 +8,49 @@
   <meta name="supported-color-schemes" content="only light">
   <meta name="darkreader-lock">
   <title>MacBook specifications | GMAX Center CMR</title>
-  <link rel="stylesheet" href="style.css?v=34">
+  <link rel="stylesheet" href="style.css?v=35">
+  <script src="script.js?v=19" defer></script>
   <script src="computers-catalog.js?v=3" defer></script>
-  <script src="product-gallery-ui.js?v=6" defer></script>
+  <script src="product-gallery-ui.js?v=8" defer></script>
   <script src="product-galleries.js?v=5" defer></script>
   <script src="product-reasons.js?v=2" defer></script>
   <script src="macbook-specifications.js?v=10" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Local help with tech, connectivity and home essentials.</span>
+      <a href="https://wa.me/23780320923" target="_blank" rel="noopener">Talk to a technician</a>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html"><img class="brand-logo" src="assets/gmax-logo.svg" alt="GMAX Center CMR"></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span></button>
+      <nav id="main-nav" class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="networking.html">Networking</a>
+        <a href="phones.html">Phones</a>
+        <a href="tablets.html">iPads &amp; Tablets</a>
+        <a class="active" href="computers.html">Computers</a>
+        <a href="smart-tvs.html">Smart TVs</a>
+        <a href="household-appliances.html">Home &amp; Living</a>
+        <a href="accessories.html">Accessories</a>
+        <a class="nav-contact" href="https://wa.me/23780320923" target="_blank" rel="noopener">Contact us</a>
+      </nav>
+    </div>
+  </header>
+  <section class="home-search-strip" aria-label="Search products">
+    <div class="container home-search-wrap">
+      <form class="home-search-form" id="home-search-form" role="search">
+        <span class="home-search-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.5 15.5 4.2 4.2"/></svg></span>
+        <input id="home-search-input" class="home-search-input" type="search" placeholder="What are you looking for?" aria-label="What are you looking for?" autocomplete="off">
+        <button type="submit" class="home-search-submit">Search</button>
+      </form>
+      <div class="home-search-results" id="home-search-results" hidden></div>
+    </div>
+  </section>
   <main tabindex="-1" id="main-content" class="macbook-spec-page">
     <a class="macbook-spec-back" href="computers.html#macbook-catalog">Back to MacBooks</a>
     <p id="macbook-spec-error" class="macbook-spec-error" hidden>This MacBook model could not be found. Return to the catalog and choose a model.</p>
