@@ -581,3 +581,26 @@ a:focus-visible,button:focus-visible{outline:3px solid #d7fa62;outline-offset:3p
 .tv-order-button:not(.gaming-availability-button){white-space:normal}
 .network-buy-button:hover,.appliance-order-button:hover,.phone-order-button:hover,.product-spec-button:hover,.tv-order-button:hover{transform:none}
 @media(max-width:760px){.network-buy-button,.appliance-order-button,.phone-order-button,.product-spec-button,.tv-order-button{margin-inline:auto;align-self:center;justify-self:center;text-align:center;justify-content:center}.gaming-detail-order-action,.surface-order-action{justify-content:center}}
+@media(max-width:760px){.macbook-spec-page .phone-order-button{display:flex;width:min(260px,100%);max-width:none;margin:14px auto 0;justify-content:center;text-align:center}.gaming-detail-order-action .button,.surface-order-action .button{margin-inline:auto;text-align:center}}
+@media(max-width:680px){.macbook-spec-page,.gaming-detail-page{width:100%;max-width:100%;overflow-x:clip}.macbook-spec-content,.product-spec-content,.product-spec-content>div,.product-spec-content>section,.gaming-detail-page>.container,.gaming-detail-layout,.gaming-detail-info,.gaming-detail-specs,.gaming-detail-spec-row,.macbook-spec-list,.product-reasons{min-width:0;max-width:100%}.macbook-spec-content h1,.macbook-spec-content p,.macbook-spec-list li,.product-spec-content h1,.product-spec-content p,.product-spec-content li,.product-spec-content label,.gaming-detail-info h1,.gaming-detail-info p,.gaming-detail-spec-row dt,.gaming-detail-spec-row dd,.product-reasons h2,.product-reasons p,.product-reason{overflow-wrap:anywhere;word-break:normal}.gaming-detail-spec-row{grid-template-columns:minmax(0,.35fr) minmax(0,1fr);gap:10px}.product-spec-content .product-detail-gallery,.macbook-spec-content .macbook-spec-photo{min-width:0;max-width:100%}}
+.gaming-compact-card .gaming-compact-photo{background:var(--paper,#f8f8f3)!important}
+.gaming-detail-page .gaming-detail-photo{background:transparent!important;border-color:transparent;box-shadow:none}
+.gaming-compact-card .gaming-compact-photo img,.gaming-detail-page .gaming-detail-photo>img,.gaming-detail-page .gaming-detail-photo .product-gallery-main,.gaming-detail-page .gaming-detail-photo .product-gallery-thumb img{mix-blend-mode:multiply}
+.gaming-detail-page .gaming-detail-photo .product-gallery-thumb{background:transparent}
+
+/* Keep every page inside narrow phone viewports and let long product copy wrap. */
+@media(max-width:760px){
+  html,body{width:100%;max-width:100%;overflow-x:clip}
+  body{overflow-wrap:anywhere}
+  *,*::before,*::after{min-width:0}
+  img,svg,video,canvas,iframe{max-width:100%}
+  main,.container,.container>*,section,article,aside,figure,form,ul,ol,dl{max-width:100%}
+  h1,h2,h3,h4,p,li,dt,dd,a,button,label,small,strong,em,span,figcaption{overflow-wrap:anywhere;word-break:normal}
+  input,select,textarea,button{max-width:100%}
+}
+@media(max-width:360px){
+  .network-product-grid,.appliance-grid,.phone-grid,.tablet-grid,.service-grid{grid-template-columns:minmax(0,1fr)}
+  .gaming-spec-list,#computer-grid.appliance-grid,#surface-grid.appliance-grid{grid-template-columns:minmax(0,1fr)}
+  .home-search-form{gap:5px;padding-inline:8px}
+  .home-search-submit{padding-inline:8px}
+}
