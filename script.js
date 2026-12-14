@@ -449,7 +449,7 @@ if (homeHeroArt) {
       cta: 'Explore',
       items: [
         { name: 'MacBook\nNeo & Air', specs: 'A18 Pro / M4\n13.0" – 15.3"', tag: 'NEW 2026', photo: 'assets/macbooks/macbook-neo-13-2026.png' },
-        { name: 'MacBook Pro\n14" & 16" M5', specs: 'Liquid XDR\nUp to 128GB', tag: 'PRO M5/M6', photo: 'assets/macbooks/macbook-pro-14-m5-2025.jpg' }
+        { name: 'MacBook Pro\n14" & 16" M5', specs: 'Liquid XDR\nUp to 128GB', tag: 'PRO M5/M6', photo: 'assets/macbooks/macbook-pro-14-m1-2021.jpg' }
       ]
     },
     {
