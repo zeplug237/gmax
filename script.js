@@ -645,7 +645,7 @@ if (homeHeroArt) {
       };
       outgoing.addEventListener('animationend', cleanup, { once: true });
       setTimeout(cleanup, 760);
-    }, 6000);
+    }, 3000);
   }
 }
 const servicePhotos = [
