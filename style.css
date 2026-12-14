@@ -588,6 +588,17 @@ a:focus-visible,button:focus-visible{outline:3px solid #d7fa62;outline-offset:3p
 .gaming-compact-card .gaming-compact-photo img,.gaming-detail-page .gaming-detail-photo>img,.gaming-detail-page .gaming-detail-photo .product-gallery-main,.gaming-detail-page .gaming-detail-photo .product-gallery-thumb img{mix-blend-mode:multiply}
 .gaming-detail-page .gaming-detail-photo .product-gallery-thumb{background:transparent}
 
+@media(max-width:600px){
+  .hero-promo-stage,.hero-promo-banner,.promo-stage,.promo-products,.promo-item,.promo-item-body,.promo-item-photo{min-width:0;max-width:100%}
+  .hero-promo-banner{overflow:hidden}
+  .promo-products{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .promo-item-body{display:flex;flex-direction:column;align-items:stretch}
+  .promo-item-photo{order:-1;box-sizing:border-box;width:100%;height:88px;min-height:88px;overflow:hidden}
+  .promo-item-photo img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center}
+}
+.hero-promo-banner.is-leaving-left{animation-duration:.62s}
+.hero-promo-banner.is-entering-right{animation-duration:.62s}
+
 /* Keep every page inside narrow phone viewports and let long product copy wrap. */
 @media(max-width:760px){
   html,body{width:100%;max-width:100%;overflow-x:clip}

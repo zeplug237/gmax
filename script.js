@@ -401,15 +401,15 @@ if (homeHeroArt) {
       ]
     },
     {
-      brand: 'TP-LINK · ACCESS POINTS',
+      brand: 'TP-LINK · WI-FI 6 ROUTERS',
       kicker: 'NETWORK GEAR',
-      headline: 'WI-FI 7 &\nOMADA APs',
-      noteLabel: 'Home & Pro',
-      noteText: 'Access points & PoE gear',
+      headline: 'WI-FI 6 &\nOMADA APs',
+      noteLabel: 'Home Wi-Fi',
+      noteText: 'Dual-band router & Omada APs',
       href: 'networking.html#network-products',
       cta: 'Explore',
       items: [
-        { name: 'Archer\nBE550 Wi-Fi 7', specs: 'Tri-band 9.2G\n5 × 2.5G ports', tag: 'WI-FI 7', photo: 'assets/networking/tp-link-archer-be550.webp' },
+        { name: 'Archer\nAX73 Wi-Fi 6', specs: 'AX5400 dual-band\n6 antennas', tag: 'WI-FI 6', photo: 'assets/networking/tp-link-archer-ax73.jpg' },
         { name: 'Omada AP &\nPoE Switch', specs: 'Outdoor EAP\n& CPE bridges', tag: 'OMADA', photo: 'assets/networking/tp-link-omada-eap650-d120-outdoor.jpg' }
       ]
     },
@@ -644,8 +644,8 @@ if (homeHeroArt) {
         incoming.classList.remove('is-entering-right');
       };
       outgoing.addEventListener('animationend', cleanup, { once: true });
-      setTimeout(cleanup, 650);
-    }, 4500);
+      setTimeout(cleanup, 760);
+    }, 6000);
   }
 }
 const servicePhotos = [
