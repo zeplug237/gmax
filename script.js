@@ -218,7 +218,7 @@ if (nav) {
   const scheduleDesktopClose = () => {
     if (desktopPinnedByClick) return;
     clearTimeout(desktopCloseTimer);
-    desktopCloseTimer = setTimeout(closeDesktopDropdown, 160);
+    desktopCloseTimer = setTimeout(closeDesktopDropdown, 280);
   };
 
   backdrop.addEventListener('click', closeMobileMenuAll);
@@ -239,9 +239,11 @@ if (nav) {
     const href = (link.getAttribute('href') || '').split('#')[0].split('?')[0];
     const config = navSubmenus[href];
     if (!config) {
-      link.addEventListener('mouseenter', () => {
+      const closeOnPointerEntry = () => {
         if (!isMobileViewport() && !desktopDropdown.hidden) closeDesktopDropdown();
-      });
+      };
+      link.addEventListener('pointerenter', closeOnPointerEntry);
+      link.addEventListener('focus', closeOnPointerEntry);
       return;
     }
 
@@ -249,10 +251,12 @@ if (nav) {
     link.setAttribute('aria-haspopup', 'true');
     link.setAttribute('aria-expanded', 'false');
 
-    link.addEventListener('mouseenter', () => {
+    const showDesktopMenu = () => {
       if (isMobileViewport() || nav.classList.contains('open')) return;
       openDesktopDropdown(href, config, link, false);
-    });
+    };
+    link.addEventListener('pointerenter', showDesktopMenu);
+    link.addEventListener('focus', showDesktopMenu);
 
     link.addEventListener('click', event => {
       event.preventDefault();
@@ -1051,4 +1055,43 @@ if (homeSearchForm && homeSearchInput && homeSearchResults) {
     if (event.key === 'Escape') homeSearchResults.hidden = true;
   });
 }
+
+(() => {
+  const orderButtonSelector = '.network-buy-button,.appliance-order-button,.phone-order-button,.product-spec-button,.tv-order-button,.gaming-detail-order-action .button,.surface-order-action .button';
+  const reduceMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)');
+
+  const showOrderBubble = (button, clientX, clientY) => {
+    if (reduceMotion?.matches) return;
+    const rect = button.getBoundingClientRect();
+    const diameter = Math.max(36, Math.hypot(rect.width, rect.height) * 1.5);
+    const x = Number.isFinite(clientX) ? clientX : rect.left + rect.width / 2;
+    const y = Number.isFinite(clientY) ? clientY : rect.top + rect.height / 2;
+    const bubble = document.createElement('span');
+    bubble.className = 'order-bubble-ripple';
+    bubble.setAttribute('aria-hidden', 'true');
+    bubble.style.width = `${diameter}px`;
+    bubble.style.height = `${diameter}px`;
+    bubble.style.left = `${x - rect.left - diameter / 2}px`;
+    bubble.style.top = `${y - rect.top - diameter / 2}px`;
+    button.append(bubble);
+    window.setTimeout(() => bubble.remove(), 650);
+  };
+
+  document.addEventListener('pointerdown', event => {
+    if (event.button !== 0) return;
+    const button = event.target.closest?.(orderButtonSelector);
+    if (button) showOrderBubble(button, event.clientX, event.clientY);
+  });
+
+  document.addEventListener('click', event => {
+    const button = event.target.closest?.(orderButtonSelector);
+    if (!button || event.defaultPrevented) return;
+    if (event.detail === 0) showOrderBubble(button);
+
+    const link = button.matches('a[href]') ? button : button.closest('a[href]');
+    if (!link || link.target === '_blank' || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || reduceMotion?.matches) return;
+    event.preventDefault();
+    window.setTimeout(() => window.location.assign(link.href), 180);
+  });
+})();
 
