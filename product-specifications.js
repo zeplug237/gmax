@@ -141,6 +141,11 @@
 
     back.href = config.back[0];
     back.textContent = config.back[1];
+    const navTarget = config.back[0].split('#')[0];
+    document.querySelectorAll('#main-nav > a').forEach(link => {
+      const linkTarget = (link.getAttribute('href') || '').split('#')[0].split('?')[0];
+      link.classList.toggle('active', linkTarget === navTarget);
+    });
 
     try {
       for (const script of config.scripts) await loadScript(script);
@@ -193,6 +198,7 @@
           thumb.src = photo.src;
           thumb.alt = '';
           thumb.loading = 'lazy';
+          thumb.decoding = 'async';
           button.append(thumb);
           button.addEventListener('click', () => selectPhoto(photo, button));
           thumbs.append(button);

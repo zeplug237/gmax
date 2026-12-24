@@ -1228,7 +1228,7 @@
         <figure class="appliance-photo">
           <a class="product-photo-link" href="${detailUrl}" target="_blank" rel="noopener" aria-label="Open full specifications for ${safe(item.brand + ' ' + item.model)}">
             <div class="appliance-image">
-              <img src="${safe(item.photo)}" alt="${safe(item.brand + ' ' + item.model)}" loading="lazy" onerror="this.remove()">
+              <img src="${safe(item.photo)}" alt="${safe(item.brand + ' ' + item.model)}" loading="lazy" decoding="async" onerror="this.remove()">
             </div>
           </a>
         </figure>

@@ -358,7 +358,7 @@ function photoMarkup(photo, className) {
   const figure = document.createElement('figure');
   figure.className = className;
   const img = document.createElement('img');
-  img.src = photo.src; img.alt = photo.alt; img.loading = 'lazy';
+  img.src = photo.src; img.alt = photo.alt; img.loading = 'lazy'; img.decoding = 'async';
   figure.append(img);
   return figure;
 }
@@ -606,6 +606,7 @@ if (homeHeroArt) {
       img.src = item.photo;
       img.alt = item.name.replace('\n', ' ');
       img.loading = 'eager';
+      img.decoding = 'async';
       imgWrap.append(img);
 
       body.append(specBox, imgWrap);
@@ -672,7 +673,7 @@ document.querySelectorAll('.inner-art').forEach(art => {
 const heroPhoto = pageKey === 'networking' ? sitePhotos.network : pageKey === 'phones' ? sitePhotos.phone : pageKey === 'computers' ? sitePhotos.computer : pageKey === 'smart-tvs' ? sitePhotos.tv : pageKey === 'household-appliances' ? sitePhotos.living : pageKey === 'contact' ? sitePhotos.network : null;
 document.querySelectorAll('.page-hero').forEach(hero => {
   if (heroPhoto) {
-    const image = document.createElement('img'); image.className = 'page-hero-photo'; image.src = heroPhoto.src; image.alt = heroPhoto.alt; image.loading = 'eager';
+    const image = document.createElement('img'); image.className = 'page-hero-photo'; image.src = heroPhoto.src; image.alt = heroPhoto.alt; image.loading = 'eager'; image.decoding = 'async';
     hero.prepend(image);
   }
 });
@@ -735,7 +736,7 @@ if (homeSearchForm && homeSearchInput && homeSearchResults) {
     if (catalogLoadPromise) return catalogLoadPromise;
     const data = window.GMAX_PRODUCT_DATA || {};
     const tasks = [];
-    if (!data.networking) tasks.push(loadCatalogScript('networking-products.js'));
+    if (!data.networking) tasks.push(loadCatalogScript('networking-products.js?v=11'));
     if (!data.phone) {
       tasks.push(
         (window.GMAX_PHONE_IMAGES ? Promise.resolve() : loadCatalogScript('phone-images.js'))
@@ -743,10 +744,10 @@ if (homeSearchForm && homeSearchInput && homeSearchResults) {
       );
     }
     if (!data.tablet) tasks.push(loadCatalogScript('tablets-catalog.js'));
-    if (!data.macbook || !data.surface || !data.gaming) tasks.push(loadCatalogScript('computers-catalog.js'));
+    if (!data.macbook || !data.surface || !data.gaming) tasks.push(loadCatalogScript('computers-catalog.js?v=4'));
     if (!data.tv) tasks.push(loadCatalogScript('smart-tvs-catalog.js'));
     if (!data.appliance || !data.living) tasks.push(loadCatalogScript('home-living-catalog.js'));
-    if (!data.accessories) tasks.push(loadCatalogScript('accessories-catalog.js'));
+    if (!data.accessories) tasks.push(loadCatalogScript('accessories-catalog.js?v=7'));
 
     catalogLoadPromise = Promise.all(tasks).then(() => {
       cachedProductIndex = null;
@@ -984,7 +985,7 @@ if (homeSearchForm && homeSearchInput && homeSearchResults) {
     const itemsHtml = shown.map(item => `
       <a class="home-search-result" href="${item.href}">
         <span class="home-search-result-main">
-          ${item.photo ? `<img class="home-search-thumb" src="${escapeHtml(item.photo)}" alt="" loading="lazy">` : ''}
+          ${item.photo ? `<img class="home-search-thumb" src="${escapeHtml(item.photo)}" alt="" loading="lazy" decoding="async">` : ''}
           <span>
             <strong>${escapeHtml(item.title)}</strong>
             <small>${escapeHtml(item.subtitle)}</small>
@@ -1027,12 +1028,19 @@ if (homeSearchForm && homeSearchInput && homeSearchResults) {
     return renderHomeSearchResults(homeSearchInput.value, maxItems);
   }
 
+  let searchDebounceTimer = 0;
   homeSearchInput.addEventListener('focus', () => {
-    ensureAllCatalogsLoaded();
     if (homeSearchInput.value.trim()) updateSearch(8);
   });
   homeSearchInput.addEventListener('input', () => {
-    updateSearch(8);
+    clearTimeout(searchDebounceTimer);
+    if (!homeSearchInput.value.trim()) {
+      homeSearchResults.hidden = true;
+      homeSearchResults.innerHTML = '';
+      return;
+    }
+    ensureAllCatalogsLoaded();
+    searchDebounceTimer = setTimeout(() => updateSearch(8), 140);
   });
   homeSearchForm.addEventListener('submit', async event => {
     event.preventDefault();

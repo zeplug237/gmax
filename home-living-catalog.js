@@ -1138,7 +1138,7 @@
         <figure class="appliance-photo">
           <a class="product-photo-link" href="${detailUrl}" target="_blank" rel="noopener" aria-label="Open full specifications for ${safe(product.brand + ' ' + product.model)}">
             <div class="appliance-image">
-            <img src="${safe(product.photo)}" alt="${safe(product.brand + ' ' + product.model)}" loading="lazy" onerror="this.remove()">
+            <img src="${safe(product.photo)}" alt="${safe(product.brand + ' ' + product.model)}" loading="lazy" decoding="async" onerror="this.remove()">
             </div>
           </a>
         </figure>
@@ -1234,7 +1234,7 @@
         <figure class="appliance-photo">
           <a class="product-photo-link" href="${detailUrl}" target="_blank" rel="noopener" aria-label="Open full specifications for ${safe(item.name)}">
             <div class="appliance-image">
-            <img src="${safe(item.photo)}" alt="${safe(item.name)}" loading="lazy" onerror="this.remove()">
+            <img src="${safe(item.photo)}" alt="${safe(item.name)}" loading="lazy" decoding="async" onerror="this.remove()">
             </div>
           </a>
         </figure>

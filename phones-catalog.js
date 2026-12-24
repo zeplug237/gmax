@@ -1,6 +1,6 @@
 (() => {
   const phones = [];
-  const add = (brand, model, storage, display, chipset, camera) => phones.push({brand, model, storage, display, chipset, camera});
+  const add = (brand, model, storage, display, chipset, camera, year) => phones.push({brand, model, storage, display, chipset, camera, year});
 
   // Samsung Galaxy S base, Plus and Ultra models. Chipsets can differ by sales region.
   const galaxy = [
@@ -73,7 +73,7 @@
         const summary = `${p.display} · ${p.chipset} · ${p.camera} rear camera`;
         return `<article class="phone-card product-card">
           <figure class="phone-card-photo"><a class="product-photo-link" href="${detailUrl}" target="_blank" rel="noopener" aria-label="Open full specifications for ${safe(p.model)}">
-            <img src="${safe(photo.src)}" alt="${safe(photo.alt)}" loading="lazy">
+            <img src="${safe(photo.src)}" alt="${safe(photo.alt)}" loading="lazy" decoding="async">
           </a></figure>
           <div class="product-card-content"><h4>${safe(p.model)}</h4><p class="product-card-summary">${safe(summary)}</p>
             <a class="phone-order-button product-spec-button" href="${detailUrl}" target="_blank" rel="noopener">ORDER NOW</a>

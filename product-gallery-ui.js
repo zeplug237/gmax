@@ -57,6 +57,7 @@
         thumb.src = photo.src;
         thumb.alt = '';
         thumb.loading = 'lazy';
+        thumb.decoding = 'async';
         button.append(thumb);
         button.addEventListener('click', () => select(photo, button));
         if (selectedPhotos.length > 1) thumbs.append(button);
@@ -72,6 +73,7 @@
     view.className = 'product-gallery-view';
     const image = document.createElement('img');
     image.className = 'product-gallery-main';
+    image.decoding = 'async';
     const caption = document.createElement('figcaption');
     caption.className = 'product-gallery-caption';
     view.append(image, caption);
@@ -96,6 +98,7 @@
       thumb.src = photo.src;
       thumb.alt = '';
       thumb.loading = 'lazy';
+      thumb.decoding = 'async';
       button.append(thumb);
       button.addEventListener('click', () => select(photo, button));
       if (selectedPhotos.length > 1) thumbs.append(button);

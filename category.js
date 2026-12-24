@@ -57,7 +57,7 @@
         fullLabel: 'View all Networking & Starlink',
         navHref: 'networking.html',
         gridClass: 'network-product-grid',
-        scripts: ['networking-products.js']
+        scripts: ['networking-products.js?v=11']
       };
     }
 
@@ -71,7 +71,7 @@
         fullLabel: 'View all Phones',
         navHref: 'phones.html',
         gridClass: 'phone-grid',
-        scripts: ['phone-images.js', 'phones-catalog.js']
+        scripts: ['phone-images.js', 'phones-catalog.js?v=2']
       };
     }
 
@@ -98,7 +98,7 @@
         fullLabel: 'View all Computers',
         navHref: 'computers.html',
         gridClass: 'appliance-grid',
-        scripts: ['computers-catalog.js']
+        scripts: ['computers-catalog.js?v=4']
       };
     }
 
@@ -111,7 +111,7 @@
         fullLabel: 'View all Computers',
         navHref: 'computers.html',
         gridClass: 'appliance-grid',
-        scripts: ['computers-catalog.js']
+        scripts: ['computers-catalog.js?v=4']
       };
     }
 
@@ -124,7 +124,7 @@
         fullLabel: 'View all Computers',
         navHref: 'computers.html',
         gridClass: 'gaming-spec-list',
-        scripts: ['computers-catalog.js']
+        scripts: ['computers-catalog.js?v=4']
       };
     }
 
@@ -152,7 +152,7 @@
         fullLabel: 'View all Accessories',
         navHref: 'accessories.html',
         gridClass: 'appliance-grid',
-        scripts: ['accessories-catalog.js']
+        scripts: ['accessories-catalog.js?v=7']
       };
     }
 
@@ -183,7 +183,7 @@
             subGroup: categoryFilter ? brand : category,
             searchText: `${brand} ${model} ${category} ${summary} ${(specs || []).join(' ')}`.toLowerCase(),
             html: `<article class="network-product-card product-card">
-              <figure class="network-product-photo"><a class="product-photo-link" href="${detailUrl}" target="_blank" rel="noopener" aria-label="Open full specifications for ${safe(brand + ' ' + model)}"><div class="network-product-image"><img src="${safe(photo)}" alt="${safe(brand + ' ' + model)}" loading="lazy"></div></a></figure>
+              <figure class="network-product-photo"><a class="product-photo-link" href="${detailUrl}" target="_blank" rel="noopener" aria-label="Open full specifications for ${safe(brand + ' ' + model)}"><div class="network-product-image"><img src="${safe(photo)}" alt="${safe(brand + ' ' + model)}" loading="lazy" decoding="async"></div></a></figure>
               <div class="network-product-info"><h3>${safe(brand + ' ' + model)}</h3><p class="network-product-speed">${safe(summary)}</p><a class="network-buy-button product-spec-button" href="${detailUrl}" target="_blank" rel="noopener">ORDER NOW</a></div>
             </article>`
           };
@@ -204,7 +204,7 @@
             subGroup: p.year,
             searchText: `${p.brand} ${p.model} ${p.year} ${p.display} ${p.chipset} ${p.camera} ${(p.storage || []).join(' ')}`.toLowerCase(),
             html: `<article class="phone-card product-card">
-              <figure class="phone-card-photo"><a class="product-photo-link" href="${detailUrl}" target="_blank" rel="noopener" aria-label="Open full specifications for ${safe(p.model)}"><img src="${safe(photo.src)}" alt="${safe(photo.alt)}" loading="lazy"></a></figure>
+              <figure class="phone-card-photo"><a class="product-photo-link" href="${detailUrl}" target="_blank" rel="noopener" aria-label="Open full specifications for ${safe(p.model)}"><img src="${safe(photo.src)}" alt="${safe(photo.alt)}" loading="lazy" decoding="async"></a></figure>
               <div class="product-card-content"><h4>${safe(p.model)}</h4><p class="product-card-summary">${safe(summary)}</p><a class="phone-order-button product-spec-button" href="${detailUrl}" target="_blank" rel="noopener">ORDER NOW</a></div>
             </article>`
           };
@@ -222,7 +222,7 @@
           const detailUrl = `product-specifications.html?kind=tablet&id=${idx}`;
           const summary = `${t.display} · ${t.chipset} · ${t.camera} rear camera`;
           const photoMarkup = photo
-            ? `<img class="tablet-product-photo" src="${safe(photo.src)}" alt="${safe(t.model)} product photo" loading="lazy">`
+            ? `<img class="tablet-product-photo" src="${safe(photo.src)}" alt="${safe(t.model)} product photo" loading="lazy" decoding="async">`
             : `<div class="tablet-illustration ${t.brand === 'Apple' ? 'tablet-apple' : 'tablet-samsung'}"><div class="tablet-device"><span class="tablet-camera-dot"></span><div class="tablet-screen"><span>${safe(t.brand === 'Apple' ? 'APPLE' : 'SAMSUNG')}</span><b>${safe(t.family)}</b><small>${safe(t.year)}</small></div></div></div>`;
           return {
             subGroup: t.family,
@@ -241,7 +241,7 @@
         subGroup: mac.line,
         searchText: `${mac.line} ${mac.chipFamily} ${mac.model} ${mac.year} ${mac.size} ${mac.screenExact} ${mac.summary} ${mac.badge} ${(mac.specs || []).join(' ')}`.toLowerCase(),
         html: `<article class="appliance-card tv-card macbook-product-card">
-          <figure class="appliance-photo"><a class="macbook-spec-toggle" href="macbook-specifications.html?model=${idx}" target="_blank" rel="noopener" aria-label="Open specifications for ${safe(mac.model)} in a new tab"><div class="appliance-image"><img src="${safe(mac.photo)}" alt="${safe(mac.model)}" loading="lazy" onerror="this.remove()"></div></a></figure>
+          <figure class="appliance-photo"><a class="macbook-spec-toggle" href="macbook-specifications.html?model=${idx}" target="_blank" rel="noopener" aria-label="Open specifications for ${safe(mac.model)} in a new tab"><div class="appliance-image"><img src="${safe(mac.photo)}" alt="${safe(mac.model)}" loading="lazy" decoding="async" onerror="this.remove()"></div></a></figure>
           <div class="appliance-card-content"><h3>${safe(mac.model)}</h3><p class="appliance-summary">${safe(mac.summary)}</p><a class="tv-order-button product-spec-button" href="macbook-specifications.html?model=${idx}" target="_blank" rel="noopener">ORDER NOW</a></div>
         </article>`
       }));
@@ -265,7 +265,7 @@
           subGroup: item.family,
           searchText: `${item.family} ${item.model} ${item.summary} ${(item.specs || []).join(' ')}`.toLowerCase(),
           html: `<article class="appliance-card surface-machine-card">
-            <a class="appliance-photo surface-photo-link" href="${detailsUrl}" aria-label="View ${safe(item.model)} specifications"><div class="appliance-image"><img src="${safe(item.photo)}" alt="Microsoft ${safe(item.model)}" loading="lazy"></div></a>
+            <a class="appliance-photo surface-photo-link" href="${detailsUrl}" aria-label="View ${safe(item.model)} specifications"><div class="appliance-image"><img src="${safe(item.photo)}" alt="Microsoft ${safe(item.model)}" loading="lazy" decoding="async"></div></a>
             <div class="appliance-card-content"><div class="appliance-brand-line"><span>Microsoft</span><small>${safe(item.family)}</small></div><h3>${safe(item.model)}</h3><p class="appliance-summary">${safe(summary)}</p><a class="tv-order-button product-spec-button catalog-centered-button" href="${detailsUrl}">ORDER NOW</a></div>
           </article>`
         };
@@ -287,7 +287,7 @@
           subGroup: item.brand,
           searchText: `${item.brand} ${item.model} ${item.gpu} ${(item.specs || []).map(s => s.join(' ')).join(' ')}`.toLowerCase(),
           html: `<article class="gaming-compact-card">
-            <a class="gaming-compact-photo" href="${availabilityUrl}" aria-label="View ${safe(item.model)} ${safe(item.gpu)} specifications"><img src="${safe(item.photo)}" alt="${safe(item.model)}" loading="lazy"></a>
+            <a class="gaming-compact-photo" href="${availabilityUrl}" aria-label="View ${safe(item.model)} ${safe(item.gpu)} specifications"><img src="${safe(item.photo)}" alt="${safe(item.model)}" loading="lazy" decoding="async"></a>
             <div class="gaming-compact-info"><div class="appliance-brand-line"><span>${safe(item.brand)}</span></div><h3>${safe(item.model)}</h3><p class="gaming-compact-summary">${safe(summary)}</p><a class="tv-order-button product-spec-button gaming-availability-button" href="${availabilityUrl}">CHECK FOR AVAILABILITY</a></div>
           </article>`
         };
@@ -305,7 +305,7 @@
             subGroup: tv.series,
             searchText: `${tv.brand} ${tv.series} ${tv.model} ${tv.size} ${tv.summary} ${(tv.specs || []).join(' ')}`.toLowerCase(),
             html: `<article class="appliance-card tv-card product-card">
-              <figure class="appliance-photo"><a class="product-photo-link" href="${detailUrl}" target="_blank" rel="noopener" aria-label="Open full specifications for ${safe(tv.brand + ' ' + tv.model)}"><div class="appliance-image"><img src="${safe(tv.photo)}" alt="${safe(tv.brand + ' ' + tv.model)}" loading="lazy" onerror="this.remove()"></div></a></figure>
+              <figure class="appliance-photo"><a class="product-photo-link" href="${detailUrl}" target="_blank" rel="noopener" aria-label="Open full specifications for ${safe(tv.brand + ' ' + tv.model)}"><div class="appliance-image"><img src="${safe(tv.photo)}" alt="${safe(tv.brand + ' ' + tv.model)}" loading="lazy" decoding="async" onerror="this.remove()"></div></a></figure>
               <div class="appliance-card-content"><h3>${safe(tv.brand + ' ' + tv.model)}</h3><p class="appliance-summary">${safe(tv.summary)}</p><a class="tv-order-button product-spec-button" href="${detailUrl}" target="_blank" rel="noopener">ORDER NOW</a></div>
             </article>`
           };
@@ -325,7 +325,7 @@
               : item.category,
             searchText: `${item.brand} ${item.category} ${item.model} ${item.badge || ''} ${item.summary} ${(item.specs || []).join(' ')}`.toLowerCase(),
             html: `<article class="appliance-card product-card">
-              <figure class="appliance-photo"><a class="product-photo-link" href="${detailUrl}" target="_blank" rel="noopener" aria-label="Open full specifications for ${safe(item.brand + ' ' + item.model)}"><div class="appliance-image"><img src="${safe(item.photo)}" alt="${safe(item.brand + ' ' + item.model)}" loading="lazy" onerror="this.remove()"></div></a></figure>
+              <figure class="appliance-photo"><a class="product-photo-link" href="${detailUrl}" target="_blank" rel="noopener" aria-label="Open full specifications for ${safe(item.brand + ' ' + item.model)}"><div class="appliance-image"><img src="${safe(item.photo)}" alt="${safe(item.brand + ' ' + item.model)}" loading="lazy" decoding="async" onerror="this.remove()"></div></a></figure>
               <div class="appliance-card-content"><h3>${safe(item.brand + ' ' + item.model)}</h3><p class="appliance-summary">${safe(item.summary)}</p><a class="appliance-order-button product-spec-button" href="${detailUrl}" target="_blank" rel="noopener">ORDER NOW</a></div>
             </article>`
           };
@@ -339,7 +339,7 @@
         subGroup: product.category,
         searchText: `${product.brand} ${product.category} ${product.model} ${product.summary} ${product.badge || ''} ${(product.specs || []).join(' ')}`.toLowerCase(),
         html: `<article class="appliance-card product-card">
-          <figure class="appliance-photo"><a class="product-photo-link" href="${detailUrl}" target="_blank" rel="noopener" aria-label="Open full specifications for ${safe(product.brand + ' ' + product.model)}"><div class="appliance-image"><img src="${safe(product.photo)}" alt="${safe(product.brand + ' ' + product.model)}" loading="lazy" onerror="this.remove()"></div></a></figure>
+          <figure class="appliance-photo"><a class="product-photo-link" href="${detailUrl}" target="_blank" rel="noopener" aria-label="Open full specifications for ${safe(product.brand + ' ' + product.model)}"><div class="appliance-image"><img src="${safe(product.photo)}" alt="${safe(product.brand + ' ' + product.model)}" loading="lazy" decoding="async" onerror="this.remove()"></div></a></figure>
           <div class="appliance-card-content"><h3>${safe(product.brand + ' ' + product.model)}</h3><p class="appliance-summary">${safe(product.summary)}</p><a class="appliance-order-button product-spec-button" href="${detailUrl}" target="_blank" rel="noopener">ORDER NOW</a></div>
         </article>`
       };

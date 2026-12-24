@@ -237,7 +237,7 @@
       footerBack.textContent = 'Back to Accessories';
       footerBack.href = 'accessories.html';
     }
-    const categories = ['Headsets', 'Chargers', 'Power Banks', 'Power Stations'];
+    const categories = ['Headsets', 'Speakers', 'Monitors', 'Chargers', 'Power Banks', 'Power Stations'];
     const currentCat = params.get('category') || 'Headsets';
     categories.forEach(cat => appendUniqueOption(cat, cat.toLowerCase() === currentCat.toLowerCase()));
     appendUniqueOption(currentCat, true);

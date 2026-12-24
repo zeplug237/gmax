@@ -122,7 +122,7 @@
     count.textContent = `${visible.length} products`;
     grid.innerHTML = visible.map(p => {
       const detailUrl = `product-specifications.html?kind=networking&id=${products.indexOf(p)}`;
-      return `<article class="network-product-card product-card"><figure class="network-product-photo"><a class="product-photo-link" href="${detailUrl}" target="_blank" rel="noopener" aria-label="Open full specifications for ${safe(p[0] + ' ' + p[1])}"><div class="network-product-image"><img src="${safe(p[5])}" alt="${safe(p[0] + ' ' + p[1])}" loading="lazy"></div></a></figure><div class="network-product-info"><h3>${safe(p[0] + ' ' + p[1])}</h3><p class="network-product-speed">${safe(p[3])}</p><a class="network-buy-button product-spec-button" href="${detailUrl}" target="_blank" rel="noopener">ORDER NOW</a></div></article>`;
+      return `<article class="network-product-card product-card"><figure class="network-product-photo"><a class="product-photo-link" href="${detailUrl}" target="_blank" rel="noopener" aria-label="Open full specifications for ${safe(p[0] + ' ' + p[1])}"><div class="network-product-image"><img src="${safe(p[5])}" alt="${safe(p[0] + ' ' + p[1])}" loading="lazy" decoding="async"></div></a></figure><div class="network-product-info"><h3>${safe(p[0] + ' ' + p[1])}</h3><p class="network-product-speed">${safe(p[3])}</p><a class="network-buy-button product-spec-button" href="${detailUrl}" target="_blank" rel="noopener">ORDER NOW</a></div></article>`;
     }).join('');
     let empty = document.getElementById('no-network-results');
     if (!empty) {

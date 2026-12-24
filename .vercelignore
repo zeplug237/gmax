@@ -1,0 +1,5 @@
+.git
+scripts
+*.md
+assets/**/*.md
+file.jpe

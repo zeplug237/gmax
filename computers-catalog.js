@@ -749,7 +749,7 @@
         <figure class="appliance-photo">
           <a class="macbook-spec-toggle" href="macbook-specifications.html?model=${macbookProducts.indexOf(mac)}" target="_blank" rel="noopener" aria-label="Open specifications for ${safe(mac.model)} in a new tab">
             <div class="appliance-image">
-              <img src="${safe(mac.photo)}" alt="${safe(mac.model)}" loading="lazy" onerror="this.remove()">
+              <img src="${safe(mac.photo)}" alt="${safe(mac.model)}" loading="lazy" decoding="async" onerror="this.remove()">
             </div>
           </a>
         </figure>
@@ -878,7 +878,7 @@
         const detailsUrl = `surface-details.html?${detailQuery.toString()}`;
         const summary = item.specs.slice(0, 3).join(' · ');
         return `<article class="appliance-card surface-machine-card">
-          <a class="appliance-photo surface-photo-link" href="${detailsUrl}" aria-label="View ${safe(item.model)} specifications"><div class="appliance-image"><img src="${safe(item.photo)}" alt="Microsoft ${safe(item.model)}" loading="lazy"></div></a>
+          <a class="appliance-photo surface-photo-link" href="${detailsUrl}" aria-label="View ${safe(item.model)} specifications"><div class="appliance-image"><img src="${safe(item.photo)}" alt="Microsoft ${safe(item.model)}" loading="lazy" decoding="async"></div></a>
           <div class="appliance-card-content">
             <div class="appliance-brand-line"><span>Microsoft</span><small>${safe(item.family)}</small></div>
             <h3>${safe(item.model)}</h3>
@@ -1259,7 +1259,7 @@
         const summary = [shortSpec(visibleItem, 'Processor', 40), visibleItem.gpu, shortSpec(visibleItem, 'Memory', 32), shortSpec(visibleItem, 'Storage', 30)].filter(Boolean).join(' / ');
         const availabilityUrl = detailsHref(visibleItem);
         return `<article class="gaming-compact-card">
-          <a class="gaming-compact-photo" href="${availabilityUrl}" aria-label="View ${safe(visibleItem.model)} ${safe(visibleItem.gpu)} specifications"><img src="${safe(visibleItem.photo)}" alt="${safe(visibleItem.model)}" loading="lazy"></a>
+          <a class="gaming-compact-photo" href="${availabilityUrl}" aria-label="View ${safe(visibleItem.model)} ${safe(visibleItem.gpu)} specifications"><img src="${safe(visibleItem.photo)}" alt="${safe(visibleItem.model)}" loading="lazy" decoding="async"></a>
           <div class="gaming-compact-info">
             <div class="appliance-brand-line"><span>${safe(visibleItem.brand)}</span></div>
             <h3>${safe(visibleItem.model)}</h3>
