@@ -152,7 +152,7 @@
         fullLabel: 'View all Accessories',
         navHref: 'accessories.html',
         gridClass: 'appliance-grid',
-        scripts: ['accessories-catalog.js?v=7']
+        scripts: ['accessories-catalog.js?v=8']
       };
     }
 

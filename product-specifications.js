@@ -12,7 +12,7 @@
     tv: { scripts: ['smart-tvs-catalog.js'], back: ['smart-tvs.html#smart-tv-catalog', 'Back to Smart TVs'] },
     appliance: { scripts: ['home-living-catalog.js'], back: ['household-appliances.html#home-appliances', 'Back to Appliances'] },
     living: { scripts: ['home-living-catalog.js'], back: ['household-appliances.html#living-room-catalog', 'Back to Home & Living'] },
-    accessories: { scripts: ['accessories-catalog.js?v=7'], back: ['accessories.html#accessories-catalog', 'Back to Accessories'] },
+    accessories: { scripts: ['accessories-catalog.js?v=8'], back: ['accessories.html#accessories-catalog', 'Back to Accessories'] },
     networking: { scripts: ['networking-products.js?v=11'], back: ['networking.html#network-products', 'Back to Networking'] }
   };
 

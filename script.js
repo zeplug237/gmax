@@ -73,7 +73,7 @@ if (nav) {
         { label: 'Speakers', desc: 'JBL, Harman Kardon Onyx Studio 9 & Soundcore by Anker speakers', href: 'category.html?section=accessories&category=Speakers' },
         { label: 'Monitors', desc: 'Browse every monitor together: Samsung, MSI, Dell, LG & more', href: 'category.html?section=accessories&category=Monitors' },
         { label: 'Chargers', desc: 'Anker 45W–160W GaN, iPhone (Apple) & Samsung chargers', href: 'category.html?section=accessories&category=Chargers' },
-        { label: 'Power Banks', desc: 'Anker 737, Prime, Zolo, MagGo & oraimo PowerJet', href: 'category.html?section=accessories&category=Power%20Banks' },
+        { label: 'Power Banks', desc: 'Anker 737, Prime, Zolo, MagGo, oraimo PowerJet & itel Power Go', href: 'category.html?section=accessories&category=Power%20Banks' },
         { label: 'Power Stations', desc: 'HiTHIUM HeroEE, ColaSolar, EcoFlow, Anker SOLIX C1000 & itel Power Tank', href: 'category.html?section=accessories&category=Power%20Stations' }
       ]
     }
@@ -747,7 +747,7 @@ if (homeSearchForm && homeSearchInput && homeSearchResults) {
     if (!data.macbook || !data.surface || !data.gaming) tasks.push(loadCatalogScript('computers-catalog.js?v=4'));
     if (!data.tv) tasks.push(loadCatalogScript('smart-tvs-catalog.js'));
     if (!data.appliance || !data.living) tasks.push(loadCatalogScript('home-living-catalog.js'));
-    if (!data.accessories) tasks.push(loadCatalogScript('accessories-catalog.js?v=7'));
+    if (!data.accessories) tasks.push(loadCatalogScript('accessories-catalog.js?v=8'));
 
     catalogLoadPromise = Promise.all(tasks).then(() => {
       cachedProductIndex = null;

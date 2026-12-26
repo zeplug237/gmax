@@ -459,7 +459,7 @@
     },
 
     // =========================================================================
-    // POWER BANKS — ANKER & ORAIMO POWERJET
+    // POWER BANKS — ANKER, ORAIMO POWERJET & ITEL POWER GO
     // =========================================================================
     {
       brand: 'Anker',
@@ -530,6 +530,40 @@
         'Port outputs: Type-C1 up to 100W PD (laptops) · Type-C2 up to 30W · USB-A up to 22.5W (QC 3.0 / VOOC / SCP)',
         'Self-recharge: Type-C1 100W Max input — full recharge in ~1.5 hours with 100W adapter',
         'Display & safety: Smart LED digital wattage screen + multi-layer automotive-grade cell protection'
+      ]
+    },
+    {
+      brand: 'itel',
+      category: 'Power Banks',
+      model: 'Power Go (100,000mAh · 320Wh · 130W · IESS-320T)',
+      badge: '100,000mAh · 65W PD',
+      photo: 'assets/accessories/itel-power-go.png',
+      summary: 'High-capacity 100,000mAh (320Wh) LiFePO4 power bank with 130W total output, 65W USB-C PD laptop charging, 8 ports and built-in 2W LED light.',
+      specs: [
+        'Model code: IESS-320T · Capacity: 100,000mAh (320Wh)',
+        'Battery chemistry: Class-A LiFePO4 · 3,000+ charge cycles',
+        'Total output: 130W continuous (260W surge peak) across 8 output ports',
+        'Port outputs: USB-C1 up to 65W PD (laptops) · USB-C2 up to 20W · 4 × USB-A up to 20W max · 2 × DC 12V/2A',
+        'Recharging input: Up to 100W max via USB-C or DC/solar PV input (11–24V / 5A)',
+        'Features: Smart digital display, intelligent BMS protection & built-in 2W emergency LED light',
+        'Size & weight: 190 × 65 × 190 mm · ~3.5 kg with carry strap'
+      ]
+    },
+    {
+      brand: 'itel',
+      category: 'Power Banks',
+      model: 'Power Go Pro (100,000mAh · 320Wh · 200W AC · IESS-320ACT)',
+      badge: '100,000mAh · 200W AC',
+      photo: 'assets/accessories/itel-power-go-pro.png',
+      summary: 'Upgraded 100,000mAh (320Wh) LiFePO4 power bank with a 200W pure sine-wave AC outlet (400W peak), 65W USB-C PD, 9 ports and 100W fast recharge.',
+      specs: [
+        'Model code: IESS-320ACT · Capacity: 100,000mAh (320Wh)',
+        'Battery chemistry: Class-A LiFePO4 · 3,000+ to 6,000+ cycles (up to 10-year lifespan)',
+        'AC output: 200W continuous Pure Sine Wave (400W peak surge) · 220–240V AC, 50Hz',
+        'DC / USB outputs (9 total ports): USB-C up to 65W PD · 3 × USB-A (20W total) · 4 × DC5521 (12V/4A)',
+        'Recharging input: Up to 100W max via USB-C or DC5525 adapter / solar panel input',
+        'Features: Digital LCD display, quiet operation (up to 30 dB) & multi-level LED emergency light with SOS mode',
+        'Size & weight: Approx. 190 × 95 × 225 mm · ~3.2–3.5 kg with carry strap'
       ]
     },
 
