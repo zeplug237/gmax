@@ -8849,3 +8849,245 @@ button:focus-visible {
 :where(.network-buy-button,.appliance-order-button,.phone-order-button,.product-spec-button,.tv-order-button,.gaming-detail-order-action .button,.surface-order-action .button){position:relative;overflow:hidden;isolation:isolate}
 .order-bubble-ripple{position:absolute;z-index:-1;display:block;border:1px solid rgba(255,255,255,.85);border-radius:50%;background:radial-gradient(circle,rgba(215,250,98,.62),rgba(215,250,98,.26) 48%,rgba(215,250,98,0) 74%);box-shadow:0 0 18px rgba(215,250,98,.24);pointer-events:none;animation:gmax-order-bubble .58s cubic-bezier(.16,1,.3,1) both}
 @media(prefers-reduced-motion:reduce){.order-bubble-ripple{display:none;animation:none!important}}
+
+/* Mobile viewport fit: prevent horizontal overflow and sideways shifting */
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+  overscroll-behavior-x: none
+}
+
+@media(max-width:980px) {
+  main,
+  .site-footer,
+  .home-search-strip,
+  .page-hero,
+  .page-cta,
+  .cta-section,
+  .starlink-band,
+  .feature-strip,
+  .wifizone-section,
+  .phone-catalog-section,
+  .network-products-section,
+  .home-catalog-section,
+  .contact-section,
+  .order-page,
+  .macbook-spec-page,
+  .gaming-detail-page {
+    max-width: 100%;
+    overflow-x: clip
+  }
+
+  .container {
+    max-width: 100%;
+    min-width: 0
+  }
+
+  .site-header .nav-wrap {
+    gap: 10px;
+    min-width: 0
+  }
+
+  .brand {
+    min-width: 0;
+    max-width: calc(100% - 52px)
+  }
+
+  .brand-logo {
+    max-width: 100%;
+    height: auto
+  }
+
+  .menu-toggle {
+    flex: none
+  }
+
+  .main-nav,
+  .nav-drill-panel {
+    max-width: 100%;
+    overflow-x: hidden;
+    overflow-wrap: break-word
+  }
+
+  img {
+    max-width: 100%
+  }
+
+  .hero-grid > *,
+  .intro-grid > *,
+  .service-grid > *,
+  .starlink-grid > *,
+  .process-grid > *,
+  .inner-layout > *,
+  .feature-grid > *,
+  .contact-grid > *,
+  .order-layout > *,
+  .macbook-spec-content > *,
+  .gaming-detail-layout > *,
+  .wifizone-grid > *,
+  .wifizone-how li,
+  .wifizone-guide-grid > *,
+  .promo-left,
+  .promo-stage,
+  .promo-item,
+  .service-card,
+  .service-visual,
+  .phone-card,
+  .tablet-card,
+  .appliance-card,
+  .network-product-card,
+  .gaming-compact-card,
+  .wifizone-card,
+  .footer-brand,
+  .footer-links,
+  .footer-links > div,
+  .catalog-controls > *,
+  .appliance-controls > *,
+  .network-product-controls > * {
+    min-width: 0;
+    max-width: 100%
+  }
+
+  .service-card,
+  .service-visual,
+  .tablet-card,
+  .phone-card,
+  .appliance-card,
+  .network-product-card,
+  .gaming-compact-card,
+  .wifizone-card {
+    overflow-x: clip
+  }
+
+  .home-search-result-main {
+    min-width: 0
+  }
+
+  .home-search-result strong,
+  .home-search-result small,
+  .macbook-spec-list li,
+  .gaming-detail-spec-row dd,
+  .product-reason p {
+    overflow-wrap: anywhere
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  p,
+  li,
+  dt,
+  dd,
+  .breadcrumbs,
+  .catalog-note,
+  .wifizone-note,
+  .wifizone-payment,
+  .wifizone-detail,
+  .appliance-stock-note,
+  .network-stock-note {
+    overflow-wrap: break-word
+  }
+}
+
+@media(max-width:760px) {
+  .hero-grid,
+  .intro-grid,
+  .inner-layout,
+  .feature-grid,
+  .contact-grid,
+  .order-layout,
+  .gaming-detail-layout {
+    grid-template-columns: minmax(0, 1fr)
+  }
+
+  .catalog-status,
+  .topbar-inner,
+  .footer-links,
+  .footer-bottom {
+    flex-wrap: wrap;
+    gap: 8px 16px
+  }
+
+  .footer-links {
+    padding-right: 0
+  }
+
+  .gaming-detail-spec-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px
+  }
+
+  .whatsapp-float {
+    max-width: calc(100% - 24px);
+    right: 12px;
+    bottom: 12px
+  }
+
+  .home-search-input,
+  .contact-form input,
+  .contact-form select,
+  .contact-form textarea,
+  .catalog-search input,
+  .network-product-search input,
+  .appliance-search input,
+  .phone-color-field select {
+    font-size: 16px
+  }
+}
+
+@media(max-width:680px) {
+  .macbook-spec-content,
+  .product-reasons-list {
+    grid-template-columns: minmax(0, 1fr)
+  }
+
+  .product-gallery-controls {
+    max-width: 100%
+  }
+}
+
+@media(max-width:600px) {
+  .starlink-grid,
+  .hero-promo-banner,
+  .promo-item-body,
+  .wifizone-grid,
+  .wifizone-how ol,
+  .wifizone-guide-grid,
+  #gaming-grid.gaming-spec-list {
+    grid-template-columns: minmax(0, 1fr)
+  }
+
+  .catalog-note {
+    flex-wrap: wrap
+  }
+
+  .footer-links {
+    gap: 20px 28px
+  }
+
+  .brand-logo {
+    width: min(196px, 100%)
+  }
+
+  .brand-footer .brand-logo {
+    width: min(204px, 100%)
+  }
+}
+
+@media(max-width:390px) {
+  .service-grid {
+    grid-template-columns: minmax(0, 1fr)
+  }
+
+  .brand-logo {
+    width: min(172px, 100%)
+  }
+
+  .catalog-status {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px
+  }
+}
