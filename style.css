@@ -9091,3 +9091,278 @@ body {
     gap: 4px
   }
 }
+
+/* Color & Used Origin (USA / UK / Europe) side-by-side controls on spec pages */
+.spec-options-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 14px 18px;
+  margin: 16px 0 0;
+  max-width: 100%
+}
+
+.spec-options-row .phone-color-field {
+  flex: 1 1 200px;
+  min-width: 0;
+  max-width: 280px;
+  margin: 0
+}
+
+.phone-color-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0
+}
+
+.phone-color-control select {
+  flex: 1 1 auto;
+  min-width: 0
+}
+
+.phone-color-swatch {
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  border-radius: 6px;
+  border: 1px solid rgba(16, 43, 53, .22);
+  box-shadow: inset 0 0 0 2px #fff;
+  background: #e6eae6
+}
+
+.phone-color-palette {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding-top: 2px
+}
+
+.phone-color-palette[hidden] {
+  display: none
+}
+
+.color-swatch-btn {
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1.5px solid rgba(16, 43, 53, .24);
+  cursor: pointer;
+  background: #d5dbd6;
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease
+}
+
+.color-swatch-btn:hover {
+  transform: scale(1.12)
+}
+
+.color-swatch-btn.active {
+  border-color: #102b35;
+  box-shadow: 0 0 0 2px #fff, 0 0 0 4px #102b35
+}
+
+.color-swatch-btn:focus-visible {
+  outline: 2px solid #87a923;
+  outline-offset: 2px
+}
+
+/* Live product photo color preview overlay & badge */
+.product-gallery-view {
+  position: relative;
+  overflow: hidden
+}
+
+.product-color-tint {
+  position: absolute;
+  inset: 0;
+  mix-blend-mode: color;
+  opacity: .76;
+  pointer-events: none;
+  z-index: 1;
+  transition: background .2s ease
+}
+
+.product-color-tint[hidden] {
+  display: none
+}
+
+.product-gallery-thumb {
+  position: relative;
+  overflow: hidden
+}
+
+.product-thumb-tint {
+  position: absolute;
+  inset: 0;
+  mix-blend-mode: color;
+  opacity: .76;
+  pointer-events: none
+}
+
+.product-thumb-tint[hidden] {
+  display: none
+}
+
+/* Remove all backgrounds on mobile phone full specification photos */
+.is-phone-spec .product-detail-gallery,
+.is-phone-spec .macbook-spec-photo,
+.is-phone-spec .product-gallery-view,
+.is-phone-spec .product-gallery-main,
+.is-phone-spec .product-gallery-thumb,
+.is-phone-spec .product-gallery-thumb img {
+  background: transparent
+}
+
+.is-phone-spec .product-detail-gallery,
+.is-phone-spec .macbook-spec-photo {
+  border: 0;
+  box-shadow: none;
+  padding: 0
+}
+
+.is-phone-spec .product-gallery-thumb {
+  border-color: rgba(16, 43, 53, .16)
+}
+
+.is-phone-spec .product-gallery-thumb[aria-pressed="true"] {
+  border: 2px solid #173d35
+}
+
+.is-cors-cutout {
+  mix-blend-mode: multiply
+}
+
+.product-color-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .94);
+  border: 1px solid #d5ddd6;
+  box-shadow: 0 4px 12px rgba(16, 43, 53, .12);
+  color: #102b35;
+  font-size: 11px;
+  font-weight: 700;
+  max-width: calc(100% - 16px)
+}
+
+.product-color-badge[hidden] {
+  display: none
+}
+
+.product-color-badge i {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid rgba(16, 43, 53, .28);
+  flex: none
+}
+
+.product-color-badge button {
+  margin-left: 2px;
+  padding: 2px 7px;
+  border: 0;
+  border-radius: 999px;
+  background: #edf1ea;
+  color: #193d46;
+  font: 700 10px/1.2 var(--font);
+  cursor: pointer
+}
+
+.product-color-badge button:hover {
+  background: #102b35;
+  color: #d7fa62
+}
+
+.phone-origin-field {
+  display: grid;
+  gap: 6px;
+  flex: 1 1 240px;
+  min-width: 0;
+  max-width: 100%;
+  margin: 0
+}
+
+.phone-origin-field[hidden] {
+  display: none
+}
+
+.phone-origin-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #102b35
+}
+
+.origin-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  min-width: 0
+}
+
+.origin-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 42px;
+  padding: 8px 11px;
+  border: 1px solid #dfe5df;
+  border-radius: 4px;
+  background: #fff;
+  color: #102b35;
+  font: 600 12px/1.2 var(--font);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background .18s ease, border-color .18s ease, color .18s ease
+}
+
+.origin-option:hover {
+  border-color: #193d46;
+  background: #f5f7f0
+}
+
+.origin-option.active {
+  background: #102b35;
+  border-color: #102b35;
+  color: #d7fa62
+}
+
+.origin-flag {
+  display: block;
+  width: 20px;
+  height: 13px;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(16, 43, 53, .14);
+  flex: none
+}
+
+@media(max-width:600px) {
+  .spec-options-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px
+  }
+
+  .spec-options-row .phone-color-field {
+    max-width: 100%;
+    flex-basis: auto
+  }
+
+  .phone-origin-field {
+    flex-basis: auto
+  }
+
+  .origin-option {
+    flex: 1 1 auto;
+    justify-content: center;
+    padding: 8px 10px;
+    font-size: 11.5px;
+    min-height: 40px
+  }
+}

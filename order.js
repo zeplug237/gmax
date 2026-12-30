@@ -17,6 +17,7 @@
   const category = params.get('category') || '';
   const passedSize = params.get('size') || '';
   const preferredColor = params.get('color') || '';
+  const preferredOrigin = params.get('origin') || '';
 
   const orderLabel = document.querySelector('label[for="order-storage"]');
   const modelLabel = document.querySelector('label[for="order-model"]');
@@ -298,6 +299,7 @@
       `${surfaceOrder ? 'Configuration' : gamingOrder ? 'Preferred graphics card (subject to model availability)' : macbookOrder ? 'Configuration (RAM & SSD)' : tvOrder ? 'Screen size' : livingOrder ? 'Category' : applianceOrder ? 'Category' : networkingOrder ? 'Equipment type' : 'Storage'}: ${data.get('storage')}`
     ];
     if (preferredColor) lines.push(`Preferred color: ${preferredColor}`);
+    if (preferredOrigin) lines.push(`Origin / condition: ${preferredOrigin}`);
 
     const email = data.get('email');
     if (email) {
