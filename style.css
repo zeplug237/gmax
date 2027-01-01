@@ -9173,11 +9173,37 @@ body {
   overflow: hidden
 }
 
+.product-gallery-media {
+  position: relative;
+  display: block;
+  width: 100%;
+  line-height: 0
+}
+
+.product-gallery-media.is-fallback-phone {
+  isolation: isolate;
+  mix-blend-mode: multiply;
+  background: #fff
+}
+
+.product-gallery-media.is-fallback-phone .product-gallery-main.is-fallback-gray,
+.product-gallery-thumb.is-fallback-phone img.is-fallback-gray {
+  filter: grayscale(1) contrast(1.06);
+  mix-blend-mode: normal
+}
+
+.is-phone-spec .product-gallery-thumb.is-fallback-phone,
+.product-gallery-thumb.is-fallback-phone {
+  isolation: isolate;
+  mix-blend-mode: multiply;
+  background: #fff
+}
+
 .product-color-tint {
   position: absolute;
   inset: 0;
   mix-blend-mode: color;
-  opacity: .76;
+  opacity: 1;
   pointer-events: none;
   z-index: 1;
   transition: background .2s ease
@@ -9194,10 +9220,14 @@ body {
 
 .product-thumb-tint {
   position: absolute;
-  inset: 0;
+  inset: 3px;
   mix-blend-mode: color;
-  opacity: .76;
+  opacity: 1;
   pointer-events: none
+}
+
+.macbook-spec-content .product-thumb-tint {
+  inset: 5px
 }
 
 .product-thumb-tint[hidden] {

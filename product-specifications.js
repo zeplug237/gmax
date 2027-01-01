@@ -186,6 +186,8 @@
       gallery.hidden = false;
 
       // Live color preview & phone background-removal helpers
+      const mediaLayer = document.createElement('div');
+      mediaLayer.className = 'product-gallery-media';
       const tintOverlay = document.createElement('div');
       tintOverlay.className = 'product-color-tint';
       tintOverlay.setAttribute('aria-hidden', 'true');
@@ -200,9 +202,14 @@
       badgeReset.textContent = 'Original';
       badgeReset.setAttribute('aria-label', 'Show original product photo');
       colorBadge.append(badgeDot, badgeText, badgeReset);
-      if (galleryView) galleryView.append(tintOverlay, colorBadge);
+      if (galleryView) {
+        galleryView.insertBefore(mediaLayer, hero);
+        mediaLayer.append(hero, tintOverlay);
+        galleryView.append(colorBadge);
+      }
 
       const recolorCache = new Map();
+      const phoneColorPhotos = (isPhoneSpec && window.GMAX_PHONE_COLOR_PHOTOS && window.GMAX_PHONE_COLOR_PHOTOS[detail.title]) || {};
       let activeOriginalSrc = '';
       let activePreviewColor = '';
       let activePreviewCss = '';
@@ -366,6 +373,53 @@
         if (rgb) {
           const [tR, tG, tB] = rgb;
           const tLum = 0.299 * tR + 0.587 * tG + 0.114 * tB;
+          const tSat = Math.max(tR, tG, tB) - Math.min(tR, tG, tB);
+
+          // Build foreground body luminance histogram so dark & light phones BOTH land on the exact target color
+          const lumHist = new Uint32Array(256);
+          let bodyCount = 0;
+          for (let p = 0; p < total; p++) {
+            if (bgMask[p]) continue;
+            const i = p * 4;
+            if (d[i + 3] < 140) continue;
+            const lum255 = Math.min(255, Math.max(0, Math.round(0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2])));
+            // Ignore pitch-black lens holes & pure white specular glints when measuring body midtone
+            if (lum255 >= 8 && lum255 <= 246) {
+              lumHist[lum255]++;
+              bodyCount++;
+            }
+          }
+          if (bodyCount < 32) {
+            lumHist.fill(0);
+            bodyCount = 0;
+            for (let p = 0; p < total; p++) {
+              if (bgMask[p]) continue;
+              const i = p * 4;
+              if (d[i + 3] < 140) continue;
+              const lum255 = Math.min(255, Math.max(0, Math.round(0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2])));
+              lumHist[lum255]++;
+              bodyCount++;
+            }
+          }
+
+          let p10 = 32, medLum = 128, p90 = 224;
+          if (bodyCount > 0) {
+            let acc = 0;
+            let got10 = false, got50 = false, got90 = false;
+            for (let k = 0; k < 256; k++) {
+              acc += lumHist[k];
+              if (!got10 && acc >= bodyCount * 0.10) { p10 = k; got10 = true; }
+              if (!got50 && acc >= bodyCount * 0.50) { medLum = k; got50 = true; }
+              if (!got90 && acc >= bodyCount * 0.90) { p90 = k; got90 = true; }
+            }
+          }
+          const p10N = p10 / 255;
+          const medN = Math.max(0.08, medLum / 255);
+          const p90N = Math.min(0.96, p90 / 255);
+          const spanDown = Math.max(0.10, medN - p10N);
+          const spanUp = Math.max(0.10, p90N - medN);
+          const darkCutoff = Math.min(0.035, Math.max(0.008, p10N * 0.55));
+          const darkRamp = Math.max(0.04, darkCutoff + 0.045);
 
           for (let p = 0; p < total; p++) {
             if (bgMask[p]) continue;
@@ -378,33 +432,37 @@
             const b = d[i + 2] / 255;
             const lum = 0.299 * r + 0.587 * g + 0.114 * b;
 
-            // Keep pure specular glare & very deep blacks (camera lenses/bezels) crisp
-            let weight = 0.82;
-            if (lum < 0.08) weight *= lum / 0.08;
-            else if (lum > 0.94) weight *= (1 - lum) / 0.06;
+            // Keep pitch-black lens holes & extreme pure white specular glints crisp, apply full exact color to the body
+            let weight = 1.0;
+            if (lum < darkRamp) {
+              weight = lum <= darkCutoff ? 0 : (lum - darkCutoff) / (darkRamp - darkCutoff);
+            } else if (lum > 0.96) {
+              weight = (1 - lum) / 0.04;
+            }
+            if (weight <= 0) continue;
 
+            // Map pixel luminance relative to the phone body's median so rel === 0 renders EXACT target RGB
             let nr, ng, nb;
-            if (tLum < 0.2) {
-              const shade = 0.22 + 0.92 * Math.pow(lum, 1.35);
-              nr = Math.min(1, tR * 0.7 + shade * 0.36);
-              ng = Math.min(1, tG * 0.7 + shade * 0.36);
-              nb = Math.min(1, tB * 0.7 + shade * 0.36);
-            } else if (tLum > 0.82) {
-              const lift = 0.42 + 0.54 * lum;
-              nr = Math.min(1, lift * (0.45 + 0.55 * tR));
-              ng = Math.min(1, lift * (0.45 + 0.55 * tG));
-              nb = Math.min(1, lift * (0.45 + 0.55 * tB));
+            if (lum <= medN) {
+              const rel = Math.max(-1, (lum - medN) / spanDown); // [-1, 0]
+              const shadowDepth = tLum < 0.20 ? 0.52 : (tSat > 0.12 ? 0.40 : 0.34);
+              const factor = Math.max(0.18, 1 + rel * shadowDepth);
+              nr = tR * factor;
+              ng = tG * factor;
+              nb = tB * factor;
             } else {
-              const shade = 0.34 + 1.05 * lum;
-              const hi = Math.max(0, (lum - 0.74) * 0.9);
-              nr = Math.min(1, tR * shade + hi);
-              ng = Math.min(1, tG * shade + hi);
-              nb = Math.min(1, tB * shade + hi);
+              const rel = Math.min(1, (lum - medN) / spanUp); // [0, 1]
+              // Smoothly lift highlights while preserving rich metallic/color saturation (no chalky washout)
+              const sheen = rel * rel * (tLum < 0.22 ? 0.26 : (tSat > 0.12 ? 0.24 : 0.30));
+              const lift = 1 + rel * (tLum < 0.22 ? 0.55 : (tLum > 0.80 ? 0.14 : 0.18));
+              nr = Math.min(1, tR * lift + (1 - tR * lift) * sheen);
+              ng = Math.min(1, tG * lift + (1 - tG * lift) * sheen);
+              nb = Math.min(1, tB * lift + (1 - tB * lift) * sheen);
             }
 
-            d[i] = Math.round(((r * (1 - weight)) + (nr * weight)) * 255);
-            d[i + 1] = Math.round(((g * (1 - weight)) + (ng * weight)) * 255);
-            d[i + 2] = Math.round(((b * (1 - weight)) + (nb * weight)) * 255);
+            d[i] = Math.min(255, Math.max(0, Math.round((r * (1 - weight) + nr * weight) * 255)));
+            d[i + 1] = Math.min(255, Math.max(0, Math.round((g * (1 - weight) + ng * weight) * 255)));
+            d[i + 2] = Math.min(255, Math.max(0, Math.round((b * (1 - weight) + nb * weight) * 255)));
           }
         }
 
@@ -439,13 +497,13 @@
             recolorCache.set(cacheKey, url);
             onResult({ url, fallback: false, corsCutout: false });
           } catch {
-            // Never paint a full-box rectangle over a phone background on CORS error
-            onResult({ url: src, fallback: !isPhoneSpec && Boolean(colorName), corsCutout: isPhoneSpec });
+            // Canvas tainted (e.g. file:// or CORS): use silhouette-safe CSS fallback (pure white stays untouched)
+            onResult({ url: src, fallback: Boolean(colorName), corsCutout: isPhoneSpec, phoneFallback: isPhoneSpec && Boolean(colorName) });
           }
         };
         probe.onerror = () => {
           if (token !== recolorToken) return;
-          onResult({ url: src, fallback: !isPhoneSpec && Boolean(colorName), corsCutout: isPhoneSpec });
+          onResult({ url: src, fallback: Boolean(colorName), corsCutout: isPhoneSpec, phoneFallback: isPhoneSpec && Boolean(colorName) });
         };
         probe.src = src;
       }
@@ -456,10 +514,12 @@
           const tTint = btn.querySelector('.product-thumb-tint');
           const src = tImg && tImg.dataset.origSrc;
           if (!tImg || !src) return;
-          renderProcessedForSrc(src, colorName, cssValue, token, ({ url, fallback, corsCutout }) => {
+          renderProcessedForSrc(src, colorName, cssValue, token, ({ url, fallback, corsCutout, phoneFallback }) => {
             if (token !== recolorToken) return;
             tImg.src = url;
             tImg.classList.toggle('is-cors-cutout', Boolean(corsCutout));
+            tImg.classList.toggle('is-fallback-gray', Boolean(phoneFallback));
+            btn.classList.toggle('is-fallback-phone', Boolean(phoneFallback));
             if (tTint) {
               tTint.style.background = cssValue || '';
               tTint.hidden = !fallback;
@@ -472,6 +532,8 @@
         activePreviewColor = '';
         activePreviewCss = '';
         tintOverlay.hidden = true;
+        mediaLayer.classList.remove('is-fallback-phone');
+        hero.classList.remove('is-fallback-gray');
         colorBadge.hidden = true;
         const token = ++recolorToken;
         if (isPhoneSpec) {
@@ -492,10 +554,14 @@
         thumbs.querySelectorAll('.product-gallery-thumb').forEach(btn => {
           const tImg = btn.querySelector('img');
           const tTint = btn.querySelector('.product-thumb-tint');
+          btn.classList.remove('is-fallback-phone');
           if (tImg && tImg.dataset.origSrc && tImg.src !== tImg.dataset.origSrc) {
             tImg.src = tImg.dataset.origSrc;
           }
-          if (tImg) tImg.classList.remove('is-cors-cutout');
+          if (tImg) {
+            tImg.classList.remove('is-cors-cutout');
+            tImg.classList.remove('is-fallback-gray');
+          }
           if (tTint) tTint.hidden = true;
         });
       }
@@ -508,14 +574,57 @@
         activePreviewColor = colorName;
         activePreviewCss = cssValue || '#d5dbd6';
         badgeDot.style.background = activePreviewCss;
-        badgeText.textContent = colorName;
         colorBadge.hidden = false;
 
         const token = ++recolorToken;
-        renderProcessedForSrc(activeOriginalSrc, colorName, activePreviewCss, token, ({ url, fallback, corsCutout }) => {
+
+        // Phones: swap to verified real per-color photo when available; otherwise show clean un-tinted photo with note (no faded tinting).
+        if (isPhoneSpec) {
+          const realPhoto = phoneColorPhotos[colorName];
+          const targetSrc = realPhoto || activeOriginalSrc;
+          badgeText.textContent = realPhoto ? colorName : `${colorName} · Color photo coming soon`;
+          tintOverlay.hidden = true;
+          mediaLayer.classList.remove('is-fallback-phone');
+          hero.classList.remove('is-fallback-gray');
+
+          // Show the swapped photo immediately for instant responsiveness, then strip white studio background if same-origin Canvas is available
+          hero.src = targetSrc;
+          hero.classList.add('is-cors-cutout');
+          renderProcessedForSrc(targetSrc, '', '', token, ({ url, corsCutout }) => {
+            if (token !== recolorToken) return;
+            hero.src = url;
+            hero.classList.toggle('is-cors-cutout', Boolean(corsCutout));
+          });
+
+          // Keep thumbnail #1 in sync with the swapped color photo and leave other angle thumbnails clean/un-tinted
+          thumbs.querySelectorAll('.product-gallery-thumb').forEach((btn, idx) => {
+            const tImg = btn.querySelector('img');
+            const tTint = btn.querySelector('.product-thumb-tint');
+            const src = tImg && tImg.dataset.origSrc;
+            if (!tImg || !src) return;
+            const thumbTarget = (idx === 0 && realPhoto) ? realPhoto : src;
+            btn.classList.remove('is-fallback-phone');
+            tImg.classList.remove('is-fallback-gray');
+            tImg.classList.add('is-cors-cutout');
+            tImg.src = thumbTarget;
+            if (tTint) tTint.hidden = true;
+            renderProcessedForSrc(thumbTarget, '', '', token, ({ url, corsCutout }) => {
+              if (token !== recolorToken) return;
+              tImg.src = url;
+              tImg.classList.toggle('is-cors-cutout', Boolean(corsCutout));
+            });
+          });
+          return;
+        }
+
+        // Headsets & Speakers: keep existing live color tint overlay on hero + thumbnails
+        badgeText.textContent = colorName;
+        renderProcessedForSrc(activeOriginalSrc, colorName, activePreviewCss, token, ({ url, fallback, corsCutout, phoneFallback }) => {
           if (token !== recolorToken) return;
           hero.src = url;
           hero.classList.toggle('is-cors-cutout', Boolean(corsCutout));
+          hero.classList.toggle('is-fallback-gray', Boolean(phoneFallback));
+          mediaLayer.classList.toggle('is-fallback-phone', Boolean(phoneFallback));
           tintOverlay.style.background = activePreviewCss;
           tintOverlay.hidden = !fallback;
         });
@@ -529,19 +638,28 @@
         hero.alt = detail.title + ' - ' + photo.label;
         caption.textContent = photo.label;
         thumbs.querySelectorAll('button').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-        if (activePreviewColor) {
+        if (activePreviewColor && !isPhoneSpec) {
           applyColorToPhoto(activePreviewColor, activePreviewCss);
         } else if (isPhoneSpec) {
+          const isFirstThumb = button ? thumbs.querySelector('.product-gallery-thumb') === button : true;
+          const realPhoto = (activePreviewColor && isFirstThumb) ? phoneColorPhotos[activePreviewColor] : '';
+          const displaySrc = realPhoto || photo.src;
           const token = ++recolorToken;
-          renderProcessedForSrc(photo.src, '', '', token, ({ url, corsCutout }) => {
+          tintOverlay.hidden = true;
+          mediaLayer.classList.remove('is-fallback-phone');
+          hero.classList.remove('is-fallback-gray');
+          hero.src = displaySrc;
+          hero.classList.add('is-cors-cutout');
+          renderProcessedForSrc(displaySrc, '', '', token, ({ url, corsCutout }) => {
             if (token !== recolorToken) return;
-            tintOverlay.hidden = true;
             hero.src = url;
             hero.classList.toggle('is-cors-cutout', Boolean(corsCutout));
           });
-          applyToThumbnails('', '', token);
+          if (!activePreviewColor) applyToThumbnails('', '', token);
         } else {
           tintOverlay.hidden = true;
+          mediaLayer.classList.remove('is-fallback-phone');
+          hero.classList.remove('is-fallback-gray');
           hero.src = photo.src;
         }
       }
@@ -593,11 +711,18 @@
         const originField = document.getElementById('phone-origin-field');
         const colorMap = kind === 'phone' ? window.GMAX_PHONE_COLORS : window.GMAX_ACCESSORY_COLORS;
         const swatchMap = window.GMAX_COLOR_SWATCHES || {};
+        const modelSwatchMap = (kind === 'phone' && window.GMAX_MODEL_COLOR_SWATCHES && window.GMAX_MODEL_COLOR_SWATCHES[detail.title]) || {};
         const availableColors = (colorMap && colorMap[detail.title]) || [];
-        const swatchValue = name => swatchMap[name] || '#d5dbd6';
+        const swatchValue = name => modelSwatchMap[name] || swatchMap[name] || '#d5dbd6';
 
         colorSelect.replaceChildren();
         if (colorPalette) colorPalette.replaceChildren();
+        if (availableColors.length > 0) {
+          const anyOpt = document.createElement('option');
+          anyOpt.value = '';
+          anyOpt.textContent = 'Any color (Optional)';
+          colorSelect.append(anyOpt);
+        }
         availableColors.forEach(color => {
           const option = document.createElement('option');
           option.value = color;
@@ -636,14 +761,19 @@
         let selectedOrigin = '';
         if (originField && supportsUsedOrigin) {
           const originButtons = Array.from(originField.querySelectorAll('.origin-option'));
-          const defaultBtn = originButtons.find(btn => btn.classList.contains('active')) || originButtons[0];
-          selectedOrigin = defaultBtn ? defaultBtn.dataset.origin || '' : '';
+          // Origin is optional — start unselected and allow clicking an active option again to clear it
+          selectedOrigin = '';
+          originButtons.forEach(item => {
+            item.classList.remove('active');
+            item.setAttribute('aria-pressed', 'false');
+          });
           originField.hidden = false;
           originButtons.forEach(btn => {
             btn.addEventListener('click', () => {
-              selectedOrigin = btn.dataset.origin || '';
+              const clicked = btn.dataset.origin || '';
+              selectedOrigin = selectedOrigin === clicked ? '' : clicked;
               originButtons.forEach(item => {
-                const active = item === btn;
+                const active = (item.dataset.origin || '') === selectedOrigin && Boolean(selectedOrigin);
                 item.classList.toggle('active', active);
                 item.setAttribute('aria-pressed', String(active));
               });

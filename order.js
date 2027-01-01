@@ -265,6 +265,89 @@
     options.forEach(size => appendUniqueOption(size));
     if (!options.length) ['64 GB', '128 GB', '256 GB', '512 GB', '1 TB', '2 TB'].forEach(size => appendUniqueOption(size));
     if (params.get('storage')) appendUniqueOption(params.get('storage'), true);
+
+    // Optional Color & Country (Origin) fields for phone orders, pre-filled from the spec page
+    const submitBtn = document.querySelector('#phone-order-form .form-submit');
+    const colorMap = window.GMAX_PHONE_COLORS || {};
+    const findModelColors = name => {
+      if (!name) return [];
+      if (colorMap[name]) return colorMap[name];
+      const lower = name.trim().toLowerCase();
+      const key = Object.keys(colorMap).find(k => k.toLowerCase() === lower);
+      return key ? colorMap[key] : [];
+    };
+    const supportsUsedOrigin = name => (
+      /^iPhone (?:1[1-6])(?: (?:mini|Plus|Pro|Pro Max))?$/i.test(name) ||
+      /^Samsung Galaxy S2[0-4](?: (?:Plus|Ultra))?$/i.test(name) ||
+      /^Google Pixel (?:[6-8](?:a| Pro)?|Fold|9(?: Pro| Pro XL)?)$/i.test(name)
+    );
+
+    const colorLabel = document.createElement('label');
+    colorLabel.htmlFor = 'order-color';
+    colorLabel.textContent = 'Color (Optional)';
+    const colorSelect = document.createElement('select');
+    colorSelect.id = 'order-color';
+    colorSelect.name = 'color';
+    colorSelect.setAttribute('aria-label', 'Color (Optional)');
+    const populateColorOptions = (name, selectedValue) => {
+      colorSelect.replaceChildren();
+      const blank = document.createElement('option');
+      blank.value = '';
+      blank.textContent = 'No preference (Optional)';
+      colorSelect.append(blank);
+      const list = [...findModelColors(name)];
+      if (selectedValue && !list.some(c => c.toLowerCase() === selectedValue.toLowerCase())) {
+        list.unshift(selectedValue);
+      }
+      list.forEach(c => {
+        const opt = document.createElement('option');
+        opt.value = c;
+        opt.textContent = c;
+        if (selectedValue && c.toLowerCase() === selectedValue.toLowerCase()) opt.selected = true;
+        colorSelect.append(opt);
+      });
+    };
+    populateColorOptions(model.value, preferredColor);
+    submitBtn.before(colorLabel, colorSelect);
+
+    const originLabel = document.createElement('label');
+    originLabel.htmlFor = 'order-origin';
+    originLabel.textContent = 'Country / Origin (Optional)';
+    const originSelect = document.createElement('select');
+    originSelect.id = 'order-origin';
+    originSelect.name = 'origin';
+    originSelect.setAttribute('aria-label', 'Country / Origin (Optional)');
+    const originBlank = document.createElement('option');
+    originBlank.value = '';
+    originBlank.textContent = 'No preference (Optional)';
+    originSelect.append(originBlank);
+    ['USA Used', 'UK Used', 'Europe Used'].forEach(originName => {
+      const opt = document.createElement('option');
+      opt.value = originName;
+      opt.textContent = originName;
+      if (preferredOrigin && originName.toLowerCase() === preferredOrigin.toLowerCase()) opt.selected = true;
+      originSelect.append(opt);
+    });
+    if (preferredOrigin && !Array.from(originSelect.options).some(o => o.value.toLowerCase() === preferredOrigin.toLowerCase())) {
+      const custom = document.createElement('option');
+      custom.value = preferredOrigin;
+      custom.textContent = preferredOrigin;
+      custom.selected = true;
+      originSelect.append(custom);
+    }
+    const syncOriginVisibility = () => {
+      const show = supportsUsedOrigin(model.value.trim()) || Boolean(preferredOrigin);
+      originLabel.hidden = !show;
+      originSelect.hidden = !show;
+      if (!show) originSelect.value = '';
+    };
+    syncOriginVisibility();
+    submitBtn.before(originLabel, originSelect);
+
+    model.addEventListener('change', () => {
+      populateColorOptions(model.value, colorSelect.value);
+      syncOriginVisibility();
+    });
   }
 
   document.getElementById('phone-order-form').addEventListener('submit', event => {
@@ -298,8 +381,10 @@
       `${surfaceOrder ? 'Surface model' : gamingOrder ? 'Gaming machine family' : macbookOrder ? 'MacBook model' : tabletOrder ? 'Tablet model' : tvOrder ? 'Smart TV model' : livingOrder ? 'Item / Model' : applianceOrder ? 'Appliance model' : networkingOrder ? 'Equipment' : 'Phone model'}: ${data.get('model')}`,
       `${surfaceOrder ? 'Configuration' : gamingOrder ? 'Preferred graphics card (subject to model availability)' : macbookOrder ? 'Configuration (RAM & SSD)' : tvOrder ? 'Screen size' : livingOrder ? 'Category' : applianceOrder ? 'Category' : networkingOrder ? 'Equipment type' : 'Storage'}: ${data.get('storage')}`
     ];
-    if (preferredColor) lines.push(`Preferred color: ${preferredColor}`);
-    if (preferredOrigin) lines.push(`Origin / condition: ${preferredOrigin}`);
+    const selectedColor = String(data.has('color') ? data.get('color') : (preferredColor || '')).trim();
+    const selectedOrigin = String(data.has('origin') ? data.get('origin') : (preferredOrigin || '')).trim();
+    if (selectedColor) lines.push(`Preferred color: ${selectedColor}`);
+    if (selectedOrigin) lines.push(`Origin / condition: ${selectedOrigin}`);
 
     const email = data.get('email');
     if (email) {
